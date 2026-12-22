@@ -2007,6 +2007,45 @@
     :root:not([data-theme="dark"]) .receipt-total,
     :root:not([data-theme="dark"]) .receipt-big { border-bottom-color: #FDE047 !important; }
     :root[data-theme="dark"] .receipt { border: 1.5px solid rgba(253, 224, 71, 0.42) !important; }
+
+    /* === 헤더 매장명 옆 슬림 지점 선택 드롭다운 (한 줄 깔끔 통합) === */
+    .store-select-wrap {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .store-select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: transparent;
+      border: 1px solid transparent;
+      border-radius: 10px;
+      padding: 4px 24px 4px 6px;
+      font-family: inherit;
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background .15s ease, border-color .15s ease;
+    }
+    .store-select:hover, .store-select:focus {
+      background: var(--surface-soft);
+      border-color: var(--line);
+      outline: none;
+    }
+    .store-select-wrap::after {
+      content: "▾";
+      position: absolute;
+      right: 7px;
+      font-size: 13px;
+      color: var(--muted);
+      pointer-events: none;
+    }
+    @media (max-width: 480px) {
+      .store-select { font-size: 15.5px; padding: 3px 20px 3px 4px; }
+      .store-select-wrap::after { right: 5px; font-size: 11px; }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2028,14 +2067,7 @@
   </script>
 </head>
 <body>
-<nav class="store-switcher" aria-label="지점 이동">
-  <a class="sw-pill" href="https://knock0921.github.io/ziphone/">🏠 통합</a>
-  <a class="sw-pill cur-sajik" href="https://knock0921.github.io/ziphone-sajik/">직폰 사직점</a>
-  <a class="sw-pill" href="https://knock0921.github.io/ziphone-guseo/">직폰 구서점</a>
-  <a class="sw-pill" href="https://knock0921.github.io/wassaphone-namgu/">와싸폰 남구점</a>
-</nav>
-
-  <!-- Top Bar -->
+<!-- Top Bar -->
   <header class="topbar">
     <div class="topbar-inner">
       <a href="#top" class="logo" onclick="switchTab('sheet')">
