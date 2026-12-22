@@ -797,6 +797,12 @@
       .mobile-bar .btn { min-height: 46px; font-size: 14px; }
     }
   </style>
+  <link rel="manifest" href="manifest.json" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="직폰 사직점" />
+  <meta name="theme-color" content="#FFD300" />
 </head>
 <body>
 
@@ -1956,6 +1962,12 @@
     renderCompare();
 
     renderItv();
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('sw.js').catch(() => {});
+      });
+    }
   </script>
 </body>
 </html>
