@@ -1539,21 +1539,22 @@
         font-size: 12.5px !important;
       }
     }
-    /* USIM tab 3-column responsive grid (reuses kids-card visual language) */
+    /* USIM tab 3-column razor-aligned grid (1 plan each, exact 오와열 symmetry) */
     .usim-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
       gap: 16px;
-      align-items: start;
-    }
-    .usim-grid .kids-specs {
-      flex: none !important;
-    }
-    .usim-grid .kids-card .btn {
-      margin-top: 0 !important;
+      align-items: stretch;
     }
     @media (max-width: 900px) {
       .usim-grid { grid-template-columns: 1fr; gap: 14px; }
+    }
+    .usim-grid .kids-specs {
+      flex: 1;
+      justify-content: center;
+    }
+    .usim-grid .kids-card .btn {
+      margin-top: auto !important;
     }
     .kids-spec-row span.usim-dc {
       color: var(--green) !important;
@@ -1809,11 +1810,8 @@
               <div class="kids-payback-big">+30만원<small>차비 지급</small></div>
             </div>
             <div class="kids-specs">
-              <div class="kids-spec-row"><span>성인</span><span>T플랜 세이브 (월 33,000원)</span></div>
+              <div class="kids-spec-row"><span>요금제</span><span>T플랜 세이브 (월 33,000원)</span></div>
               <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 24,750원</span></div>
-              <div style="border-top:1px dashed var(--line);margin:4px 0 2px;"></div>
-              <div class="kids-spec-row"><span>만12세 이하</span><span>ZEM 플랜 베스트 (월 26,000원)</span></div>
-              <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 19,500원</span></div>
             </div>
             <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">SKT 유심 문의하기</a>
           </div>
