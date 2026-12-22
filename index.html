@@ -724,6 +724,78 @@
       background: var(--yellow-soft); border: 1px solid var(--yellow-border);
       font-size: 12.5px; color: var(--ink-2); line-height: 1.65;
     }
+    /* ================= Mobile Readability & Ergonomics (<= 640px) ================= */
+    @media (max-width: 640px) {
+      body { padding-bottom: 100px; font-size: 14px; }
+      .site-header .inner { padding: 10px 14px; }
+      .logo { font-size: 16.5px; gap: 7px; }
+      .logo-badge { font-size: 11px; padding: 3px 7px; }
+
+      .hero { padding: 20px 14px 18px; }
+      .hero h1 { font-size: 24px; line-height: 1.28; letter-spacing: -0.03em; }
+      .hero p { font-size: 13.5px; line-height: 1.55; margin-top: 8px; }
+      .hero-actions { gap: 8px; margin-top: 14px; }
+      .hero-actions .btn { min-height: 44px; font-size: 13.5px; padding: 10px 14px; flex: 1 1 auto; justify-content: center; }
+      .hero-card { padding: 14px 15px; border-radius: 16px; }
+      .hero-card-title { font-size: 13.5px; }
+      .hero-check-list li { font-size: 12.5px; line-height: 1.5; }
+      .hero-card-links .btn { min-height: 40px; font-size: 12.5px; padding: 8px 10px; }
+
+      .tabs-wrap { padding: 8px 10px; }
+      .tab-bar {
+        display: flex !important;
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+        gap: 4px;
+        padding: 4px;
+      }
+      .tab-bar::-webkit-scrollbar { display: none; }
+      .tab-btn {
+        flex: 0 0 auto;
+        padding: 10px 13px !important;
+        font-size: 13px !important;
+        white-space: nowrap;
+        border-radius: 10px;
+      }
+
+      .section { padding: 18px 14px 8px; }
+      .section-head h2 { font-size: 19px; }
+      .section-head p { font-size: 13px; }
+
+      .best-grid { gap: 10px; }
+      .best-card { padding: 13px 14px; }
+      .best-price { font-size: 22px; }
+
+      .table-tools { gap: 8px; padding: 10px 12px; }
+      .legend-row { gap: 6px; font-size: 11.5px; }
+      .sheet-table th, .sheet-table td { padding: 10px 7px; font-size: 12.5px; }
+      .sheet-table th:first-child, .sheet-table td:first-child {
+        min-width: 142px;
+        max-width: 158px;
+        padding-left: 10px;
+        padding-right: 8px;
+      }
+      .sheet-model-wrap { gap: 8px; }
+      .sheet-thumb { width: 44px; height: 44px; border-radius: 9px; }
+      .sheet-model-name { font-size: 13.5px; line-height: 1.25; }
+      .sheet-model-sub { font-size: 11px; }
+      .price-pill { font-size: 12px; padding: 3px 6px; }
+      .sheet-cmp-btn { padding: 7px 9px; font-size: 12px; white-space: nowrap; }
+
+      .kids-grid { grid-template-columns: 1fr !important; gap: 14px; }
+      .kids-card { padding: 14px 15px 16px; border-radius: 18px; }
+      .kids-img-wrap { height: 156px; margin: -14px -15px 4px; }
+      .kids-name { font-size: 18px; }
+      .kids-specs { font-size: 13.5px; padding: 12px 13px; gap: 8px; }
+      .kids-price-box { min-height: auto; padding: 13px 14px; }
+      .kids-payback-big { font-size: 23px; }
+      .kids-card .btn { min-height: 46px; font-size: 14.5px; }
+
+      .cmp-card, .itv-card, .store-card, .store-cta-box { padding: 15px; border-radius: 16px; }
+      .mobile-bar .btn { min-height: 46px; font-size: 14px; }
+    }
   </style>
 </head>
 <body>
