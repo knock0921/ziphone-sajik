@@ -821,8 +821,8 @@
 
       --yellow: #ffd600;
       --yellow-hover: #ffdf33;
-      --yellow-soft: rgba(255, 214, 0, 0.11);
-      --yellow-border: rgba(255, 214, 0, 0.38);
+      --yellow-soft: #242117;
+      --yellow-border: rgba(255, 214, 0, 0.42);
       --amber-text: #fde047;
 
       --skt: #fb7185;
@@ -830,36 +830,51 @@
       --lg: #c084fc;
 
       --green: #34d399;
-      --green-bg: rgba(16, 185, 129, 0.13);
-      --green-line: rgba(52, 211, 153, 0.35);
+      --green-bg: rgba(16, 185, 129, 0.16);
+      --green-line: rgba(52, 211, 153, 0.38);
       --blue: #60a5fa;
-      --blue-bg: rgba(59, 130, 246, 0.13);
-      --blue-line: rgba(96, 165, 250, 0.35);
+      --blue-bg: rgba(59, 130, 246, 0.18);
+      --blue-line: rgba(96, 165, 250, 0.38);
       --red: #fb7185;
-      --red-bg: rgba(244, 63, 94, 0.13);
-      --red-line: rgba(251, 113, 133, 0.35);
+      --red-bg: rgba(244, 63, 94, 0.16);
+      --red-line: rgba(251, 113, 133, 0.38);
 
       --shadow-sm: 0 2px 10px rgba(0, 0, 0, 0.25);
       --shadow-md: 0 10px 28px rgba(0, 0, 0, 0.34);
       --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.42);
     }
     :root[data-theme="dark"] .topbar {
-      background: rgba(18, 19, 22, 0.92);
-      border-bottom-color: var(--line);
+      background: rgba(18, 19, 22, 0.94) !important;
+      border-bottom: 1px solid var(--line) !important;
     }
     :root[data-theme="dark"] .hero {
-      background: radial-gradient(900px 420px at 18% 0%, rgba(255, 214, 0, 0.11), transparent 65%),
-                  linear-gradient(180deg, #191a16 0%, #121316 100%);
-      border-bottom-color: var(--line);
+      background: radial-gradient(900px 420px at 18% 0%, rgba(255, 214, 0, 0.1), transparent 65%),
+                  linear-gradient(180deg, #191a16 0%, #121316 100%) !important;
+      border-bottom-color: var(--line) !important;
     }
     :root[data-theme="dark"] .hero-pill,
-    :root[data-theme="dark"] .hero-badge {
-      background: rgba(255, 214, 0, 0.14);
-      border-color: rgba(255, 214, 0, 0.38);
-      color: #fde047;
+    :root[data-theme="dark"] .hero-badge,
+    :root[data-theme="dark"] .eyebrow {
+      background: #272415 !important;
+      border-color: rgba(255, 214, 0, 0.4) !important;
+      color: #fde047 !important;
     }
     :root[data-theme="dark"] .hero h1 .hl {
-      background: linear-gradient(transparent 60%, rgba(255, 214, 0, 0.34) 60%);
+      background: linear-gradient(transparent 60%, rgba(255, 214, 0, 0.32) 60%) !important;
+    }
+    :root[data-theme="dark"] .tab-bar-wrap,
+    :root[data-theme="dark"] .tabs-wrap {
+      background: rgba(18, 19, 22, 0.96) !important;
+      border-bottom-color: var(--line) !important;
+    }
+    :root[data-theme="dark"] .tab-bar {
+      background: #1b1d22 !important;
+      border: 1px solid var(--line) !important;
+    }
+    :root[data-theme="dark"] .tab-btn { color: var(--muted) !important; }
+    :root[data-theme="dark"] .tab-btn.active {
+      background: var(--yellow) !important;
+      color: #111827 !important;
     }
     :root[data-theme="dark"] .trust-card,
     :root[data-theme="dark"] .best-card,
@@ -869,118 +884,203 @@
     :root[data-theme="dark"] .itv-card,
     :root[data-theme="dark"] .store-card,
     :root[data-theme="dark"] .cmp-controls,
-    :root[data-theme="dark"] .faq-item {
-      background: var(--surface);
-      border-color: var(--line);
+    :root[data-theme="dark"] .faq-item,
+    :root[data-theme="dark"] .receipt,
+    :root[data-theme="dark"] .panel,
+    :root[data-theme="dark"] .table-wrap {
+      background: var(--surface) !important;
+      border-color: var(--line) !important;
+      color: var(--ink) !important;
     }
-    :root[data-theme="dark"] .tabs-wrap,
-    :root[data-theme="dark"] .tab-bar {
-      background: #17191d;
-      border-color: var(--line);
+    :root[data-theme="dark"] .cmp-card.is-rank-1,
+    :root[data-theme="dark"] .cmp-card.best {
+      background: linear-gradient(180deg, rgba(16, 185, 129, 0.16) 0%, #1b1d22 140px) !important;
+      border-color: #10b981 !important;
     }
-    :root[data-theme="dark"] .tab-btn { color: var(--muted); }
-    :root[data-theme="dark"] .tab-btn.active {
-      background: var(--yellow);
-      color: #111827;
+    :root[data-theme="dark"] .addon-item {
+      background: #20232a !important;
+      border-color: var(--line) !important;
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .addon-item:has(input:checked) {
+      background: #262417 !important;
+      border-color: rgba(255, 214, 0, 0.42) !important;
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .addon-item small,
+    :root[data-theme="dark"] .addon-sub,
+    :root[data-theme="dark"] .receipt-row span:first-child {
+      color: var(--muted) !important;
+    }
+    :root[data-theme="dark"] .receipt {
+      background: #20232a !important;
+      border: 1.5px solid rgba(255, 214, 0, 0.35) !important;
+    }
+    :root[data-theme="dark"] .receipt-big,
+    :root[data-theme="dark"] .receipt-total,
+    :root[data-theme="dark"] .receipt-row span:last-child,
+    :root[data-theme="dark"] .best-name,
+    :root[data-theme="dark"] .model-name,
+    :root[data-theme="dark"] .sheet-model-name {
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .seg-3,
+    :root[data-theme="dark"] .seg-2 {
+      background: #14161a !important;
+      border: 1px solid var(--line) !important;
+    }
+    :root[data-theme="dark"] .seg-3 button,
+    :root[data-theme="dark"] .seg-2 button {
+      color: var(--muted) !important;
+    }
+    :root[data-theme="dark"] .seg-3 button.active,
+    :root[data-theme="dark"] .seg-2 button.active {
+      background: var(--yellow) !important;
+      color: #111827 !important;
     }
     :root[data-theme="dark"] .btn-yellow,
     :root[data-theme="dark"] .btn-kakao,
-    :root[data-theme="dark"] .logo-badge {
-      color: #111827;
+    :root[data-theme="dark"] .logo-badge,
+    :root[data-theme="dark"] .sheet-cmp-btn {
+      color: #111827 !important;
     }
     :root[data-theme="dark"] .btn-outline,
-    :root[data-theme="dark"] .trust-links a {
-      background: var(--surface-soft);
-      border-color: var(--line);
-      color: var(--ink);
+    :root[data-theme="dark"] .trust-links a,
+    :root[data-theme="dark"] .diff-base,
+    :root[data-theme="dark"] .reset-btn {
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
+      color: var(--ink) !important;
     }
-    :root[data-theme="dark"] .sheet-table thead th {
-      background: #23262d;
-      color: var(--ink);
-      border-bottom-color: var(--line);
+    :root[data-theme="dark"] .trust-links a:hover {
+      background: #2f333d !important;
     }
-    :root[data-theme="dark"] .sheet-table td,
-    :root[data-theme="dark"] .sheet-table th:first-child,
-    :root[data-theme="dark"] .sheet-table td:first-child {
-      background: var(--surface);
-      border-bottom-color: var(--line-soft);
-      color: var(--ink);
+    :root[data-theme="dark"] table {
+      background: var(--surface) !important;
+      color: var(--ink) !important;
     }
-    :root[data-theme="dark"] .sheet-table thead th:first-child { background: #23262d; }
+    :root[data-theme="dark"] thead th,
+    :root[data-theme="dark"] thead th:first-child {
+      background: #262932 !important;
+      color: #fde047 !important;
+      border-bottom: 1px solid var(--line) !important;
+    }
+    :root[data-theme="dark"] tbody td,
+    :root[data-theme="dark"] tbody td:first-child {
+      background: var(--surface) !important;
+      color: var(--ink) !important;
+      border-bottom: 1px solid var(--line-soft) !important;
+    }
+    :root[data-theme="dark"] tbody tr:hover td,
+    :root[data-theme="dark"] tbody tr:hover td:first-child {
+      background: #23262f !important;
+    }
     :root[data-theme="dark"] .sheet-thumb {
-      background: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #ffffff !important;
+      border: 1px solid rgba(255, 255, 255, 0.16) !important;
     }
-    :root[data-theme="dark"] .sheet-cmp-btn { color: #111827; }
     :root[data-theme="dark"] .chip {
-      background: var(--surface-soft);
-      border-color: var(--line);
-      color: var(--ink-2);
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
+      color: var(--ink-2) !important;
     }
     :root[data-theme="dark"] .chip.active {
-      background: var(--yellow);
-      border-color: var(--yellow);
-      color: #111827;
+      background: var(--yellow) !important;
+      border-color: var(--yellow) !important;
+      color: #111827 !important;
     }
     :root[data-theme="dark"] input,
     :root[data-theme="dark"] select {
-      background: var(--surface-soft);
-      border-color: var(--line);
-      color: var(--ink);
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .readonly-box,
+    :root[data-theme="dark"] .fixed-box {
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
+      color: var(--ink) !important;
     }
     :root[data-theme="dark"] .mobile-bar {
-      background: rgba(18, 19, 22, 0.94);
-      border-top-color: var(--line);
+      background: rgba(18, 19, 22, 0.95) !important;
+      border-top-color: var(--line) !important;
     }
     :root[data-theme="dark"] .kids-price-box.has-payback {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.2) 0%, rgba(5, 150, 105, 0.12) 100%);
-      border-color: #10b981;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, rgba(5, 150, 105, 0.12) 100%) !important;
+      border-color: #10b981 !important;
     }
-    :root[data-theme="dark"] .kids-payback-big { color: #34d399; }
-    :root[data-theme="dark"] .kids-price-box.has-payback .kids-price-main { color: #6ee7b7; }
+    :root[data-theme="dark"] .kids-payback-big { color: #34d399 !important; }
+    :root[data-theme="dark"] .kids-price-box.has-payback .kids-price-main { color: #6ee7b7 !important; }
     :root[data-theme="dark"] .kids-price-box:not(.has-payback) {
-      background: var(--surface-soft);
-      border-color: var(--line);
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
     }
-    :root[data-theme="dark"] .kids-price-box[style*="fecdd3"] {
-      background: rgba(244, 63, 94, 0.14) !important;
-      border-color: rgba(251, 113, 133, 0.45) !important;
+    :root[data-theme="dark"] .kids-price-box[style*="fff1f2"] {
+      background: rgba(244, 63, 94, 0.16) !important;
+      border-color: rgba(251, 113, 133, 0.5) !important;
     }
-    :root[data-theme="dark"] .kids-price-box[style*="fecdd3"] .kids-payback-big {
+    :root[data-theme="dark"] .kids-price-box[style*="fff1f2"] .kids-payback-big {
       color: #fb7185 !important;
     }
     :root[data-theme="dark"] .kids-specs,
     :root[data-theme="dark"] .common-box,
-    :root[data-theme="dark"] .itv-spec {
-      background: var(--surface-soft);
-      border-color: var(--line);
+    :root[data-theme="dark"] .itv-spec,
+    :root[data-theme="dark"] .notice-box,
+    :root[data-theme="dark"] .tip-bar,
+    :root[data-theme="dark"] .info-banner {
+      background: var(--surface-soft) !important;
+      border-color: var(--line) !important;
+      color: var(--ink-2) !important;
     }
     :root[data-theme="dark"] .rank-banner {
-      background: rgba(16, 185, 129, 0.14);
-      border-color: rgba(52, 211, 153, 0.42);
-      color: #d1fae5;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, #1b1d22 100%) !important;
+      border-color: rgba(52, 211, 153, 0.45) !important;
+      color: #d1fae5 !important;
     }
     :root[data-theme="dark"] .store-cta-box {
-      background: linear-gradient(135deg, #211f14 0%, #2a2614 100%);
-      border-color: rgba(255, 214, 0, 0.35);
+      background: linear-gradient(135deg, #211f14 0%, #2a2614 100%) !important;
+      border-color: rgba(255, 214, 0, 0.38) !important;
     }
     :root[data-theme="dark"] .toast {
-      background: #f1f3f5;
-      color: #111827;
+      background: #f1f3f5 !important;
+      color: #111827 !important;
     }
     :root[data-theme="dark"] .price-cell .price-minus,
     :root[data-theme="dark"] .p-minus {
-      background: rgba(16, 185, 129, 0.16);
-      color: #34d399;
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #34d399 !important;
     }
     :root[data-theme="dark"] .price-cell .price-zero,
     :root[data-theme="dark"] .p-zero {
-      background: rgba(59, 130, 246, 0.18);
-      color: #60a5fa;
+      background: rgba(59, 130, 246, 0.2) !important;
+      color: #60a5fa !important;
+    }
+    :root[data-theme="dark"] .price-cell .price-plus,
+    :root[data-theme="dark"] .p-plus {
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .tag-rec {
+      background: rgba(16, 185, 129, 0.18) !important;
+      color: #34d399 !important;
+    }
+    :root[data-theme="dark"] .tag-norec {
+      background: rgba(244, 63, 94, 0.18) !important;
+      color: #fb7185 !important;
+    }
+    :root[data-theme="dark"] .note-box {
+      background: #1f2228 !important;
+      border-color: var(--line) !important;
+      color: var(--ink-2) !important;
+    }
+    :root[data-theme="dark"] .mini-alert,
+    :root[data-theme="dark"] .warn-box {
+      background: rgba(59, 130, 246, 0.12) !important;
+      border-color: rgba(96, 165, 250, 0.35) !important;
+      color: #dbeafe !important;
     }
   </style>
-  <link rel="manifest" href="manifest.json?v=2" />
-  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="manifest.json?v=3" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="default" />
   <meta name="apple-mobile-web-app-title" content="직폰 사직점" />
