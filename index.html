@@ -1355,15 +1355,20 @@
         overflow: hidden;
       }
       #price-sheet tbody td:first-child {
+        grid-row: 1 !important;
         grid-column: 1 / 3 !important;
         align-items: flex-start !important;
         justify-content: center !important;
       }
       #price-sheet tbody td:last-child {
+        grid-row: 1 !important;
         grid-column: 3 / 4 !important;
         align-items: flex-end !important;
         justify-content: center !important;
       }
+      #price-sheet tbody td[data-carrier="SKT"] { grid-row: 2 !important; grid-column: 1 / 2 !important; }
+      #price-sheet tbody td[data-carrier="KT"] { grid-row: 2 !important; grid-column: 2 / 3 !important; }
+      #price-sheet tbody td[data-carrier="LG U+"] { grid-row: 2 !important; grid-column: 3 / 4 !important; }
       #price-sheet tbody td[data-carrier] {
         background: var(--surface-soft) !important;
         border-radius: 10px !important;
