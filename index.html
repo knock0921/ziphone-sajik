@@ -2046,6 +2046,7 @@
       .store-select { font-size: 15.5px; padding: 3px 20px 3px 4px; }
       .store-select-wrap::after { right: 5px; font-size: 11px; }
     }
+    .store-select option { color: #141518; background: #FFFFFF; font-weight: 700; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2070,10 +2071,10 @@
 <!-- Top Bar -->
   <header class="topbar">
     <div class="topbar-inner">
-      <a href="#top" class="logo" onclick="switchTab('sheet')">
+      <div class="logo" style="cursor:default;">
         <span class="logo-badge">휴대폰성지</span>
-        <span>직폰 사직점</span>
-      </a>
+        <span class="store-select-wrap"><select class="store-select" aria-label="지점 선택" onclick="event.stopPropagation();" onchange="event.stopPropagation();if(this.value)location.href=this.value"><option value="https://knock0921.github.io/ziphone/">🏠 통합 포털</option><option value="https://knock0921.github.io/ziphone-sajik/" selected>직폰 사직점</option><option value="https://knock0921.github.io/ziphone-guseo/">직폰 구서점</option><option value="https://knock0921.github.io/wassaphone-namgu/">와싸폰 남구점</option></select></span>
+      </div>
       <button type="button" id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">🌙 다크</button>
     </div>
   </header>
