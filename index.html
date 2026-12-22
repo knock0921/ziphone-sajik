@@ -1958,12 +1958,11 @@
       $('priceSheetBody').innerHTML = list.map(m => `
         <tr>
           <td>
-            <div class="sheet-model-wrap">
+            <div class="sheet-model-wrap" style="align-items:center;">
               ${MODEL_IMG[m.id] ? `<img class="sheet-thumb" src="${MODEL_IMG[m.id]}" alt="${m.name}" loading="lazy" />` : ''}
-              <div>
-                <span class="model-title">${m.name}</span>
-                ${m.badge ? `<span class="tag-sunyak">${m.badge}</span>` : ''}
-                <span class="tag-cat">${catNames[m.cat] || ''}</span>
+              <div style="display:flex;flex-direction:column;justify-content:center;">
+                <span class="model-title" style="margin:0;">${m.name}</span>
+                ${m.badge ? `<span class="tag-sunyak" style="margin-top:4px;align-self:flex-start;">${m.badge}</span>` : ''}
               </div>
             </div>
           </td>
