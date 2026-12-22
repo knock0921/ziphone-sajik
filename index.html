@@ -2220,7 +2220,7 @@
         internet: '기가인터넷+WiFi (Giga WiFi)', tv: 'B tv max (Smart3)', smartHome: null,
         supportText: '신세계 상품권 20만 원 + 현금 60만 원 (총 80만 원)', supportShort: '신세계 20만 + 현금 60만', supportAmt: '80만 원', supportTotal: 800000, selectedIdx: 0,
         bundles: [{ name: '요즘가족결합 기준', monthly: 52800, note: '' }],
-        downgradePlan: '광랜 100M + WiFi + B tv 이코노미(기본형)',
+        downgradePlan: '광랜 100M + WiFi + B tv 이코노미 (최저)',
         downgradeCombined: '월 31,900원',
         downgradeBase: '와이파이·셋톱 포함 · 미결합 36,300원'
       },
@@ -2232,7 +2232,7 @@
           { name: '프리미엄 가족 결합 기준', monthly: 53900, note: '' },
           { name: '프리미엄 싱글 결합 기준', monthly: 59400, note: '모바일에서 25% 할인 적용' }
         ],
-        downgradePlan: '인터넷 슬림 와이파이 100M + 지니TV 베이직(기본형)',
+        downgradePlan: '인터넷 슬림 와이파이 100M + 지니TV 베이직 (최저)',
         downgradeCombined: '월 38,500원',
         downgradeBase: '와이파이·셋톱 포함 · 미결합 41,800원'
       },
@@ -2244,7 +2244,7 @@
           { name: '투게더 결합 기준', monthly: 52800, note: '' },
           { name: '참쉬운 결합 기준', monthly: 50600, note: '' }
         ],
-        downgradePlan: '와이파이기본 광랜안심 100M + 실속형(기본형)',
+        downgradePlan: '와이파이기본 광랜안심 100M + 실속형 (최저)',
         downgradeCombined: '월 34,100원',
         downgradeBase: '미결합 39,600원 · 스마트홈 포함 시 45,100원(미결합 50,600원)'
       }
@@ -2281,11 +2281,11 @@
               ${b.note ? `<div class="itv-note-pill">✨ ${b.note}</div>` : ''}
               <div class="cmp-mini-rows" style="margin-top:10px;">
                 <div class="cmp-mini-row" style="flex-direction:column;gap:2px;">
-                  <span>1년 이후 하향 상품 (100M + 기본형)</span>
+                  <span>1년 이후 최저 상품 기준</span>
                   <span style="color:var(--ink);font-size:12.5px;">${item.downgradePlan}</span>
                 </div>
                 <div class="cmp-mini-row" style="margin-top:4px;">
-                  <span>하향 시 예상 월 요금</span>
+                  <span>최저 상품 변경 시 월 요금</span>
                   <span class="payback-txt" style="font-size:14px;">${item.downgradeCombined}</span>
                 </div>
                 <div style="font-size:11.5px;color:var(--muted);text-align:right;">${item.downgradeBase}</div>
