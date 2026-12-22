@@ -1378,6 +1378,117 @@
       #price-sheet .price-pair span { padding: 1px 4px; font-size: 12px; }
       #price-sheet .mini-btn { padding: 7px 10px; font-size: 12px; white-space: nowrap; }
     }
+
+    /* ================= All-Tab Readability & Visual Polish ================= */
+    /* Shared tabular numbers & crisp card elevation */
+    .cmp-monthly, .cmp-mini-row, .receipt-big, .receipt-total, .receipt-row,
+    .kids-spec-row, .kids-payback-big, .itv-gift-amt, .itv-cur-box, .cmp-fam-sub {
+      font-variant-numeric: tabular-nums;
+    }
+    .cmp-card, .kids-card, .cmp-fam-card {
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+    }
+    @media (hover: hover) {
+      .cmp-card:hover, .kids-card:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 12px 26px rgba(15, 23, 42, 0.08);
+      }
+      :root[data-theme="dark"] .cmp-card:hover,
+      :root[data-theme="dark"] .kids-card:hover {
+        box-shadow: 0 14px 28px rgba(0, 0, 0, 0.35);
+      }
+    }
+
+    /* 1) Compare & Calc tab: carrier top accent bar (except green recommended card) */
+    #cmpGrid .cmp-card:not(.is-rank-1):nth-child(1),
+    #itvGrid .cmp-card:nth-child(1) { border-top: 4px solid var(--skt); }
+    #cmpGrid .cmp-card:not(.is-rank-1):nth-child(2),
+    #itvGrid .cmp-card:nth-child(2) { border-top: 4px solid var(--kt); }
+    #cmpGrid .cmp-card:not(.is-rank-1):nth-child(3),
+    #itvGrid .cmp-card:nth-child(3) { border-top: 4px solid var(--lg); }
+    #cmpGrid .cmp-card .cmp-head,
+    #itvGrid .cmp-card .cmp-head {
+      padding-bottom: 10px;
+      border-bottom: 1px solid var(--line);
+      margin-bottom: 10px;
+    }
+    #cmpGrid .cmp-result,
+    #itvGrid .cmp-result {
+      padding-top: 12px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* 2) Kids phone tab: crisp spec row separators & line-height */
+    .kids-specs {
+      display: flex;
+      flex-direction: column;
+      gap: 0 !important;
+      line-height: 1.45;
+    }
+    .kids-spec-row {
+      padding: 6px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+      align-items: flex-start;
+    }
+    .kids-spec-row:last-child { border-bottom: none; padding-bottom: 2px; }
+    .kids-spec-row:first-child { padding-top: 2px; }
+    .kids-spec-row > span:first-child { min-width: 68px; flex-shrink: 0; }
+    .kids-spec-row > span:last-child { text-align: right; word-break: keep-all; }
+
+    /* 3) Internet & TV tab: high-contrast dark-mode gift box + spec dividers */
+    .itv-spec-row {
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+    }
+    .itv-spec-row:last-child { padding-bottom: 0; border-bottom: none; }
+    :root[data-theme="dark"] .itv-gift {
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, #15231e 100%) !important;
+      border-color: rgba(52, 211, 153, 0.6) !important;
+    }
+    :root[data-theme="dark"] .itv-gift-label { color: #a7f3d0 !important; }
+    :root[data-theme="dark"] .itv-gift-sub { color: #ecfdf5 !important; }
+    :root[data-theme="dark"] .itv-gift-amt { color: #34d399 !important; }
+    .itv-input-wrap:focus-within {
+      box-shadow: 0 0 0 3px rgba(255, 212, 0, 0.25);
+    }
+    .itv-chip:active { transform: scale(0.96); }
+
+    /* 4) Store info tab: structured dividers, open FAQ glow, 2x2 mobile buttons */
+    #store-info .info-list { gap: 0; }
+    #store-info .info-item {
+      padding: 10px 2px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.18);
+      line-height: 1.5;
+    }
+    #store-info .info-item:first-child { padding-top: 2px; }
+    #store-info .info-item:last-child { border-bottom: none; padding-bottom: 2px; }
+    #faq details.faq-item {
+      transition: border-color .18s ease, box-shadow .18s ease;
+    }
+    #faq details.faq-item[open] {
+      border-color: var(--yellow-border);
+      box-shadow: 0 6px 18px rgba(255, 212, 0, 0.08);
+    }
+    #store-info .btn {
+      transition: transform .14s ease, filter .14s ease;
+    }
+    #store-info .btn:active { transform: scale(0.97); }
+    @media (hover: hover) {
+      #store-info .btn:hover { filter: brightness(0.95); transform: translateY(-1px); }
+    }
+    @media (max-width: 640px) {
+      #store-info .card > div[style*="flex-wrap:wrap"] {
+        display: grid !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 8px !important;
+      }
+      #store-info .card > div[style*="flex-wrap:wrap"] .btn {
+        justify-content: center;
+        text-align: center;
+        padding: 11px 8px !important;
+        font-size: 12.5px !important;
+      }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
