@@ -194,14 +194,14 @@
     }
     .tab-bar {
       max-width: 1160px; margin: 0 auto;
-      display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+      display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 6px;
       background: #e5e7eb; padding: 4px; border-radius: 14px;
       overflow-x: auto; -webkit-overflow-scrolling: touch;
     }
     .tab-bar::-webkit-scrollbar { display: none; }
     .tab-btn { white-space: nowrap; }
     @media (max-width: 600px) {
-      .tab-bar { grid-template-columns: repeat(5, minmax(72px, 1fr)); }
+      .tab-bar { grid-template-columns: repeat(6, minmax(72px, 1fr)); }
       .tab-btn { font-size: 12px; padding: 9px 6px; }
     }
     .tab-btn {
