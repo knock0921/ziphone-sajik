@@ -1820,6 +1820,18 @@
     :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-payback-big {
       color: #FDA4AF !important;
     }
+
+    /* === FIX: 키즈폰 '차비 지급' 소글씨 + '혜택 미정' 배지 통신사 컬러 통일 === */
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(2) .kids-payback-big small { color: #1E40AF !important; }
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(2) .kids-payback-big small { color: #BFDBFE !important; }
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(3) .kids-payback-big small { color: #5B21B6 !important; }
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(3) .kids-payback-big small { color: #DDD6FE !important; }
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(4) .kids-payback {
+      background: #7C3AED !important; color: #FFFFFF !important; border: none !important;
+    }
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(4) .kids-payback {
+      background: #8B5CF6 !important; color: #FFFFFF !important; border: none !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
