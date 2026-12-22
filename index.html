@@ -1077,9 +1077,15 @@
       color: var(--ink-2) !important;
     }
     :root[data-theme="dark"] .rank-banner {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, #1b1d22 100%) !important;
-      border-color: rgba(52, 211, 153, 0.45) !important;
-      color: #d1fae5 !important;
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, #15231e 100%) !important;
+      border-color: rgba(52, 211, 153, 0.65) !important;
+      color: #ecfdf5 !important;
+    }
+    :root[data-theme="dark"] .rank-banner-title {
+      color: #ecfdf5 !important;
+    }
+    :root[data-theme="dark"] .rank-banner-sub {
+      color: #a7f3d0 !important;
     }
     :root[data-theme="dark"] .store-cta-box {
       background: linear-gradient(135deg, #211f14 0%, #2a2614 100%) !important;
@@ -1219,19 +1225,22 @@
       box-shadow: var(--shadow-sm);
     }
     :root[data-theme="dark"] .cmp-fam-card {
-      background: linear-gradient(135deg, rgba(16, 185, 129, 0.16) 0%, rgba(5, 150, 105, 0.12) 100%);
-      border-color: rgba(52, 211, 153, 0.45);
+      background: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, #15231e 100%) !important;
+      border-color: rgba(52, 211, 153, 0.65) !important;
     }
     .cmp-fam-size { font-size: 11.5px; font-weight: 800; color: #047857; }
-    :root[data-theme="dark"] .cmp-fam-size { color: #6ee7b7; }
+    :root[data-theme="dark"] .cmp-fam-size { color: #a7f3d0 !important; }
     .cmp-fam-pick { font-size: 14px; font-weight: 900; color: var(--ink); }
     .cmp-fam-pick.skt { color: var(--skt); }
     .cmp-fam-pick.kt { color: var(--kt); }
     .cmp-fam-pick.lgu { color: var(--lg); }
+    :root[data-theme="dark"] .cmp-fam-pick.skt { color: #fb7185 !important; }
+    :root[data-theme="dark"] .cmp-fam-pick.kt { color: #60a5fa !important; }
+    :root[data-theme="dark"] .cmp-fam-pick.lgu { color: #c084fc !important; }
     .cmp-fam-sub { font-size: 11px; font-weight: 800; color: #065f46; }
-    :root[data-theme="dark"] .cmp-fam-sub { color: #34d399; }
-    .cmp-fam-note { font-size: 10.5px; color: #047857; opacity: 0.85; }
-    :root[data-theme="dark"] .cmp-fam-note { color: #a7f3d0; opacity: 0.85; }
+    :root[data-theme="dark"] .cmp-fam-sub { color: #ecfdf5 !important; }
+    .cmp-fam-note { font-size: 10.5px; color: #047857; opacity: 0.9; }
+    :root[data-theme="dark"] .cmp-fam-note { color: #a7f3d0 !important; opacity: 0.9; }
     @media (max-width: 720px) {
       .cmp-fam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
