@@ -2304,6 +2304,50 @@
 
     <!-- ================= TAB 1: 시세표 ================= -->
     <div class="tab-panel active" id="panel-sheet">
+      <section id="best-deals">
+        <div class="section-head">
+          <div>
+            <h2>🔥 오늘 고객들이 가장 많이 찾는 특가 TOP 3</h2>
+            <p>카드를 누르면 통신사 이동 비교기에 바로 불러와져요.</p>
+          </div>
+        </div>
+        <div class="best-grid">
+          <div class="best-item" onclick="selectDeal('s26','LGU+')">
+            <div class="best-left">
+              <span class="best-tag">최대 지원</span>
+              <div class="best-name">갤럭시 S26</div>
+              <div class="best-meta">LG U+ 번호이동 기준</div>
+            </div>
+            <div class="best-right">
+              <div class="best-price">-65만</div>
+              <div class="best-sub">현금 지원(차비)</div>
+            </div>
+          </div>
+          <div class="best-item" onclick="selectDeal('s26','LGU+')">
+            <div class="best-left">
+              <span class="best-tag">인기 신상</span>
+              <div class="best-name">갤럭시 S26</div>
+              <div class="best-meta">LG U+ 번호이동 기준</div>
+            </div>
+            <div class="best-right">
+              <div class="best-price">-65만</div>
+              <div class="best-sub">현금 지원(차비)</div>
+            </div>
+          </div>
+          <div class="best-item" onclick="selectDeal('ip17a','SKT')">
+            <div class="best-left">
+              <span class="best-tag">아이폰 특가</span>
+              <div class="best-name">아이폰 17 Air</div>
+              <div class="best-meta">SKT 번호이동 기준</div>
+            </div>
+            <div class="best-right">
+              <div class="best-price">-30만</div>
+              <div class="best-sub">현금 지원(차비)</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
 
       <section id="price-sheet">
         <div class="sec-head">
@@ -3655,6 +3699,47 @@
           document.querySelectorAll('.store-dd.open').forEach(el => el.classList.remove('open'));
         }
       });
+    })();
+  </script>
+
+  <script>
+    (function syncDynamicTop3() {
+      try {
+        if (typeof PRICE_SHEET === 'undefined' || !Array.isArray(PRICE_SHEET)) return;
+        const grid = document.querySelector('#best-deals .best-grid');
+        if (!grid) return;
+        const bestOf = (list) => {
+          let best = null;
+          list.forEach(m => {
+            ['SKT','KT','LGU+'].forEach(c => {
+              const p = m.prices && m.prices[c];
+              if (!p || typeof p.mnp !== 'number') return;
+              if (!best || p.mnp < best.val) best = { m, c, val: p.mnp };
+            });
+          });
+          return best;
+        };
+        const r1 = bestOf(PRICE_SHEET);
+        const r2 = bestOf(PRICE_SHEET.filter(m => m.cat === 's26'));
+        const r3 = bestOf(PRICE_SHEET.filter(m => m.cat === 'iphone'));
+        const items = [['최대 지원', r1], ['인기 신상', r2], ['아이폰 특가', r3]].filter(x => x[1]);
+        grid.innerHTML = items.map(([tag, x]) => {
+          const disp = x.c === 'LGU+' ? 'LG U+' : x.c;
+          const big = x.val < 0 ? `${x.val}만` : (x.val === 0 ? '0원' : `${x.val}만`);
+          const sub = x.val < 0 ? '현금 지원(차비)' : (x.val === 0 ? '기기값 0원(공짜폰)' : '고객 부담 기기값');
+          return `<div class="best-item" onclick="selectDeal('${x.m.id}','${x.c}')">
+            <div class="best-left">
+              <span class="best-tag">${tag}</span>
+              <div class="best-name">${x.m.name}</div>
+              <div class="best-meta">${disp} 번호이동 기준</div>
+            </div>
+            <div class="best-right">
+              <div class="best-price">${big}</div>
+              <div class="best-sub">${sub}</div>
+            </div>
+          </div>`;
+        }).join('');
+      } catch (e) {}
     })();
   </script>
 </body>
