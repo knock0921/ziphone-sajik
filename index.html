@@ -564,17 +564,18 @@
 
     /* ================= Floating Kakao Consultation Button (Desktop Always Visible) ================= */
     .fab-kakao {
-      position: fixed; right: 24px; bottom: 72px; z-index: 80;
+      position: fixed; left: 50%; bottom: 26px; z-index: 80;
+      transform: translateX(-50%);
       display: none; align-items: center; gap: 9px;
       background: #FEE500; color: #191919;
-      padding: 14px 20px; border-radius: 999px;
+      padding: 14px 24px; border-radius: 999px;
       font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
       box-shadow: 0 10px 28px rgba(25, 25, 25, 0.18), 0 0 0 1px rgba(25, 25, 25, 0.06);
       transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
     }
     .fab-kakao:hover {
       background: #F5DC00;
-      transform: translateY(-2px);
+      transform: translateX(-50%) translateY(-2px);
       box-shadow: 0 14px 32px rgba(25, 25, 25, 0.24), 0 0 0 1px rgba(25, 25, 25, 0.08);
     }
     .fab-kakao svg { width: 20px; height: 20px; flex-shrink: 0; }
@@ -734,7 +735,6 @@
         <span class="logo-badge">휴대폰성지</span>
         <span>직폰 사직점</span>
       </a>
-      <a class="top-cta" href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener">카톡 1분 견적</a>
     </div>
   </header>
 
@@ -953,7 +953,7 @@
         <div class="kids-grid">
           <!-- SKT 파이리 -->
           <div class="kids-card skt">
-            <div class="kids-img-wrap"><img src="img/kids-pairi.jpg?v=4" alt="SKT ZEM폰 포켓몬 파이리 에디션" loading="lazy" /></div>
+            <div class="kids-img-wrap"><img src="img/kids-pairi.jpg?v=5" alt="SKT ZEM폰 포켓몬 파이리 에디션" loading="lazy" /></div>
             <div class="kids-top">
               <span class="kids-carrier skt">SKT</span>
             </div>
@@ -979,7 +979,7 @@
 
           <!-- KT 산리오캐릭터즈 -->
           <div class="kids-card kt">
-            <div class="kids-img-wrap"><img src="img/kids-sanrio.jpg?v=4" alt="KT 산리오캐릭터즈 키즈폰" loading="lazy" /></div>
+            <div class="kids-img-wrap"><img src="img/kids-sanrio.jpg?v=5" alt="KT 산리오캐릭터즈 키즈폰" loading="lazy" /></div>
             <div class="kids-top">
               <span class="kids-carrier kt">KT</span>
             </div>
@@ -1004,7 +1004,7 @@
 
           <!-- LG 무너폰2 -->
           <div class="kids-card lgu">
-            <div class="kids-img-wrap"><img src="img/kids-mooner2.jpg?v=4" alt="LG U+ 무너폰2" loading="lazy" /></div>
+            <div class="kids-img-wrap"><img src="img/kids-mooner2.jpg?v=5" alt="LG U+ 무너폰2" loading="lazy" /></div>
             <div class="kids-top">
               <span class="kids-carrier lgu">LG U+</span>
             </div>
@@ -1029,7 +1029,7 @@
 
           <!-- LG 무너폰3 -->
           <div class="kids-card lgu">
-            <div class="kids-img-wrap"><img src="img/kids-mooner3.jpg?v=4" alt="LG U+ 무너폰3" loading="lazy" /></div>
+            <div class="kids-img-wrap"><img src="img/kids-mooner3.jpg?v=5" alt="LG U+ 무너폰3" loading="lazy" /></div>
             <div class="kids-top">
               <span class="kids-carrier lgu">LG U+</span>
               <span class="kids-status soon">12/23 출시 예정</span>
