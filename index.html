@@ -854,6 +854,7 @@
     }
     :root[data-theme="dark"] .hero-pill,
     :root[data-theme="dark"] .hero-badge,
+    :root[data-theme="dark"] .hero-kicker,
     :root[data-theme="dark"] .eyebrow {
       background: #272415 !important;
       border-color: rgba(255, 214, 0, 0.4) !important;
@@ -878,6 +879,7 @@
     }
     :root[data-theme="dark"] .trust-card,
     :root[data-theme="dark"] .best-card,
+    :root[data-theme="dark"] .best-item,
     :root[data-theme="dark"] .sheet-card,
     :root[data-theme="dark"] .cmp-card,
     :root[data-theme="dark"] .kids-card,
@@ -1004,6 +1006,35 @@
     :root[data-theme="dark"] .mobile-bar {
       background: rgba(18, 19, 22, 0.95) !important;
       border-top-color: var(--line) !important;
+    }
+    :root[data-theme="dark"] .best-item:hover {
+      background: #23262e !important;
+      border-color: rgba(255, 214, 0, 0.45) !important;
+    }
+    :root[data-theme="dark"] .best-item .best-title,
+    :root[data-theme="dark"] .best-item strong {
+      color: var(--ink) !important;
+    }
+    :root[data-theme="dark"] .kids-status.soon,
+    :root[data-theme="dark"] .kids-payback.pending {
+      background: #2a2f3a !important;
+      border: 1px solid #3c4250 !important;
+      color: #cbd5e1 !important;
+    }
+    :root[data-theme="dark"] .kids-carrier.skt {
+      background: rgba(244, 63, 94, 0.18) !important;
+      color: #fda4af !important;
+      border-color: rgba(251, 113, 133, 0.42) !important;
+    }
+    :root[data-theme="dark"] .kids-carrier.kt {
+      background: rgba(59, 130, 246, 0.18) !important;
+      color: #93c5fd !important;
+      border-color: rgba(96, 165, 250, 0.42) !important;
+    }
+    :root[data-theme="dark"] .kids-carrier.lgu {
+      background: rgba(168, 85, 247, 0.18) !important;
+      color: #d8b4fe !important;
+      border-color: rgba(192, 132, 252, 0.42) !important;
     }
     :root[data-theme="dark"] .kids-price-box.has-payback {
       background: linear-gradient(135deg, rgba(16, 185, 129, 0.22) 0%, rgba(5, 150, 105, 0.12) 100%) !important;
