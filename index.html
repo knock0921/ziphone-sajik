@@ -2207,6 +2207,27 @@
     .dd-item { padding: 11px 14px !important; gap: 10px !important; }
     .dd-cur, .dd-badge { padding: 3px 8px !important; border-radius: 999px !important; font-size: 11px !important; line-height: 1.2 !important; }
     .dd-cur, .dd-badge { background: #FFD400 !important; color: #141518 !important; font-weight: 800 !important; }
+  
+    /* === iOS/갤럭시 홈 화면 앱 모드 상·하단 안전 여백(노치/시계 겹침 방지) === */
+    @supports (padding-top: env(safe-area-inset-top)) {
+      header.topbar, .topbar, header {
+        padding-top: env(safe-area-inset-top, 0px) !important;
+      }
+      .topbar-inner {
+        padding-top: 10px !important;
+        padding-bottom: 10px !important;
+        height: auto !important;
+        min-height: 60px !important;
+      }
+      .mobile-bar {
+        padding-bottom: max(10px, env(safe-area-inset-bottom)) !important;
+      }
+    }
+    @media all and (display-mode: standalone) {
+      header.topbar, .topbar, header {
+        padding-top: max(12px, env(safe-area-inset-top)) !important;
+      }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
