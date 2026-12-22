@@ -1702,6 +1702,44 @@
       .wrap, .container, main { max-width: 100vw; overflow-x: hidden; }
       .cmp-card, .kids-card, .itv-card, .usim-card, .best-item { min-width: 0; word-break: keep-all; }
     }
+
+    /* === FIX: .kids-price-box.has-payback vs .kids-payback pill contrast (사직점 옐로우·앰버) === */
+    :root:not([data-theme="dark"]) .kids-price-box.has-payback {
+      background: linear-gradient(135deg, #FFFBEB 0%, #FEF3C7 100%) !important;
+      border: 1.5px solid #F59E0B !important;
+    }
+    :root:not([data-theme="dark"]) .kids-price-box.has-payback .kids-price-main {
+      color: #78350F !important;
+    }
+    :root:not([data-theme="dark"]) .kids-payback {
+      background: #D97706 !important;
+      color: #FFFFFF !important;
+      border: none !important;
+      font-weight: 800 !important;
+    }
+    :root:not([data-theme="dark"]) .kids-price-box[style*="fff1f2"] .kids-payback {
+      background: #E11D48 !important;
+      color: #FFFFFF !important;
+      border: none !important;
+    }
+    :root[data-theme="dark"] .kids-price-box.has-payback {
+      background: linear-gradient(135deg, rgba(255, 212, 0, 0.12) 0%, rgba(234, 179, 8, 0.18) 100%) !important;
+      border: 1.5px solid rgba(253, 224, 71, 0.5) !important;
+    }
+    :root[data-theme="dark"] .kids-price-box.has-payback .kids-price-main {
+      color: #FEF08A !important;
+    }
+    :root[data-theme="dark"] .kids-payback {
+      background: #FFD400 !important;
+      color: #141518 !important;
+      border: none !important;
+      font-weight: 900 !important;
+    }
+    :root[data-theme="dark"] .kids-price-box[style*="fff1f2"] .kids-payback {
+      background: #F43F5E !important;
+      color: #FFFFFF !important;
+      border: none !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
