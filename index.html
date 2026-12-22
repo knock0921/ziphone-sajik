@@ -2201,6 +2201,12 @@
     :root[data-theme="dark"] .store-dd-btn {
       border-color: rgba(250, 204, 21, 0.42) !important;
     }
+  
+    /* === 지점 팝오버 이모지 제거 & 현재 배지 고대비 === */
+    .dd-icon { display: none !important; }
+    .dd-item { padding: 11px 14px !important; gap: 10px !important; }
+    .dd-cur, .dd-badge { padding: 3px 8px !important; border-radius: 999px !important; font-size: 11px !important; line-height: 1.2 !important; }
+    .dd-cur, .dd-badge { background: #FFD400 !important; color: #141518 !important; font-weight: 800 !important; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2227,7 +2233,7 @@
     <div class="topbar-inner">
       <div class="logo" style="cursor:default;">
         <span class="logo-badge">휴대폰성지</span>
-        <div class="store-dd"><button type="button" class="store-dd-btn" aria-haspopup="true"><span>직폰 사직점</span><span class="dd-chev">▾</span></button><div class="store-dd-menu"><a class="dd-item" href="https://knock0921.github.io/ziphone/"><span class="dd-icon hub">🏠</span><span class="dd-text"><span class="dd-name">통합 포털</span><span class="dd-sub">전체 3개 지점 한눈에</span></span></a><div class="dd-div"></div><a class="dd-item is-cur is-cur-sajik" href="https://knock0921.github.io/ziphone-sajik/"><span class="dd-icon sajik">💛</span><span class="dd-text"><span class="dd-name">직폰 사직점</span><span class="dd-sub">종합운동장역 5번 출구</span></span><span class="dd-badge">현재</span></a><a class="dd-item" href="https://knock0921.github.io/ziphone-guseo/"><span class="dd-icon guseo">❤️</span><span class="dd-text"><span class="dd-name">직폰 구서점</span><span class="dd-sub">구서역 1·3번 출구</span></span></a><a class="dd-item" href="https://knock0921.github.io/wassaphone-namgu/"><span class="dd-icon namgu">💗</span><span class="dd-text"><span class="dd-name">와싸폰 남구점</span><span class="dd-sub">LG메트로시티 입구</span></span></a></div></div>
+        <div class="store-dd"><button type="button" class="store-dd-btn" aria-haspopup="true"><span>직폰 사직점</span><span class="dd-chev">▾</span></button><div class="store-dd-menu"><a class="dd-item" href="https://knock0921.github.io/ziphone/"><span class="dd-text"><span class="dd-name">통합 포털</span><span class="dd-sub">전체 3개 지점 한눈에</span></span></a><div class="dd-div"></div><a class="dd-item is-cur is-cur-sajik" href="https://knock0921.github.io/ziphone-sajik/"><span class="dd-text"><span class="dd-name">직폰 사직점</span><span class="dd-sub">종합운동장역 5번 출구</span></span><span class="dd-badge">현재</span></a><a class="dd-item" href="https://knock0921.github.io/ziphone-guseo/"><span class="dd-text"><span class="dd-name">직폰 구서점</span><span class="dd-sub">구서역 1·3번 출구</span></span></a><a class="dd-item" href="https://knock0921.github.io/wassaphone-namgu/"><span class="dd-text"><span class="dd-name">와싸폰 남구점</span><span class="dd-sub">LG메트로시티 입구</span></span></a></div></div>
       </div>
       <button type="button" id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">🌙 다크</button>
     </div>
