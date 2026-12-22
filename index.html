@@ -1514,6 +1514,22 @@
         font-size: 12.5px !important;
       }
     }
+    /* USIM tab 3-column responsive grid (reuses kids-card visual language) */
+    .usim-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+    @media (max-width: 900px) {
+      .usim-grid { grid-template-columns: 1fr; gap: 14px; }
+    }
+    .usim-dc {
+      color: var(--green);
+      font-weight: 900;
+    }
+    :root[data-theme="dark"] .usim-dc {
+      color: #34d399 !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -1581,6 +1597,7 @@
       <button class="tab-btn active" data-tab="sheet" onclick="switchTab('sheet')">📋 시세표</button>
       <button class="tab-btn" data-tab="calc" onclick="switchTab('calc')">⚖️ 비교 · 계산</button>
       <button class="tab-btn" data-tab="kids" onclick="switchTab('kids')">🧒 키즈폰</button>
+      <button class="tab-btn" data-tab="usim" onclick="switchTab('usim')">💳 유심 이동</button>
       <button class="tab-btn" data-tab="itv" onclick="switchTab('itv')">📺 인터넷 · TV</button>
       <button class="tab-btn" data-tab="info" onclick="switchTab('info')">📍 매장 주소</button>
     </div>
@@ -1723,6 +1740,115 @@
         <div id="cmpRankBanner"></div>
         <div id="cmpFamilySummary"></div>
         <div class="cmp-grid" id="cmpGrid"></div>
+      </section>
+    </div>
+
+    <!-- ================= TAB: 유심 이동 ================= -->
+    <div class="tab-panel" id="panel-usim">
+      <section id="usim-section" style="margin-top:20px;">
+        <div class="sec-head">
+          <div>
+            <h2>💳 통신 3사 유심 이동</h2>
+            <p><strong>기존 사용 중인 휴대폰 그대로</strong>, 유심만 바꿔 통신사만 이동하고 현금 지원(차비) 받는 조건이에요.</p>
+          </div>
+        </div>
+
+        <div class="itv-notice">
+          <span>✅ <strong>결합 가능 기준:</strong> 미결합 시 지원금 변동이 있을 수 있습니다. 모든 요금제는 <strong>선택약정 25% 할인 적용 가능</strong>해요!</span>
+          <span style="background:var(--yellow);color:#181a1f;padding:5px 11px;border-radius:999px;font-weight:800;font-size:12px;">3사 모두 차비 +30만 원</span>
+        </div>
+
+        <div class="usim-grid">
+          <!-- SKT 유심 이동 -->
+          <div class="kids-card skt">
+            <div class="kids-top">
+              <span class="kids-carrier skt">SKT</span>
+              <span class="kids-status soon" style="background:var(--green-bg);color:var(--green);border-color:rgba(16,185,129,0.4);">선약 25% 가능</span>
+            </div>
+            <div>
+              <div class="kids-name">SKT 유심 이동</div>
+              <div class="kids-sub">기존 폰 그대로 · 번호이동</div>
+            </div>
+            <div class="kids-price-box has-payback">
+              <div class="kids-price-top">
+                <span class="kids-price-main">기기값 없음</span>
+                <span class="kids-payback">현금 지원</span>
+              </div>
+              <div class="kids-payback-big">+30만원<small>차비 지급</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>성인</span><span>T플랜 세이브 (월 33,000원)</span></div>
+              <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 24,750원</span></div>
+              <div style="border-top:1px dashed var(--line);margin:4px 0 2px;"></div>
+              <div class="kids-spec-row"><span>만12세 이하</span><span>ZEM 플랜 베스트 (월 26,000원)</span></div>
+              <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 19,500원</span></div>
+              <div style="border-top:1px dashed var(--line);margin:4px 0 2px;"></div>
+              <div class="kids-spec-row"><span>조건</span><span>결합 가능 기준</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">SKT 유심 문의하기</a>
+          </div>
+
+          <!-- KT 유심 이동 -->
+          <div class="kids-card kt">
+            <div class="kids-top">
+              <span class="kids-carrier kt">KT</span>
+              <span class="kids-status soon" style="background:var(--green-bg);color:var(--green);border-color:rgba(16,185,129,0.4);">선약 25% 가능</span>
+            </div>
+            <div>
+              <div class="kids-name">KT 유심 이동</div>
+              <div class="kids-sub">기존 폰 그대로 · 번호이동</div>
+            </div>
+            <div class="kids-price-box has-payback">
+              <div class="kids-price-top">
+                <span class="kids-price-main">기기값 없음</span>
+                <span class="kids-payback">현금 지원</span>
+              </div>
+              <div class="kids-payback-big">+30만원<small>차비 지급</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>요금제</span><span>초이스 90 (월 90,000원)</span></div>
+              <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 67,500원</span></div>
+              <div style="border-top:1px dashed var(--line);margin:4px 0 2px;"></div>
+              <div class="kids-spec-row"><span>조건</span><span>결합 가능 기준</span></div>
+              <div class="kids-spec-row"><span>유의사항</span><span>미결합 시 지원금 변동 있음</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">KT 유심 문의하기</a>
+          </div>
+
+          <!-- LG U+ 유심 이동 -->
+          <div class="kids-card lgu">
+            <div class="kids-top">
+              <span class="kids-carrier lgu">LG U+</span>
+              <span class="kids-status soon" style="background:var(--green-bg);color:var(--green);border-color:rgba(16,185,129,0.4);">선약 25% 가능</span>
+            </div>
+            <div>
+              <div class="kids-name">LG U+ 유심 이동</div>
+              <div class="kids-sub">기존 폰 그대로 · 번호이동</div>
+            </div>
+            <div class="kids-price-box has-payback">
+              <div class="kids-price-top">
+                <span class="kids-price-main">기기값 없음</span>
+                <span class="kids-payback">현금 지원</span>
+              </div>
+              <div class="kids-payback-big">+30만원<small>차비 지급</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>요금제</span><span>데이터플랜 MAX (월 85,000원)</span></div>
+              <div class="kids-spec-row"><span>선약 25%</span><span class="usim-dc">월 63,750원</span></div>
+              <div style="border-top:1px dashed var(--line);margin:4px 0 2px;"></div>
+              <div class="kids-spec-row"><span>조건</span><span>결합 가능 기준</span></div>
+              <div class="kids-spec-row"><span>유의사항</span><span>미결합 시 지원금 변동 있음</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">LG U+ 유심 문의하기</a>
+          </div>
+        </div>
+
+        <div class="common-box" style="margin-top:16px;border-color:var(--yellow-border);background:var(--yellow-soft);color:var(--amber-text);">
+          <strong style="color:var(--ink);">💡 유심 이동 안내</strong><br>
+          • <strong>유심 이동이란?</strong> 쓰던 휴대폰과 번호는 그대로 두고, <strong>유심(USIM)만 바꿔 통신사만 옮기는 개통</strong>입니다.<br>
+          • <strong>선택약정 25%</strong> 할인 적용 시 매월 통신 요금의 25%를 추가 할인받으실 수 있어요.<br>
+          • <strong>결합 가능 기준</strong> 안내이며, 미결합 시 지원금은 변동될 수 있습니다. 정확한 조건은 카톡으로 바로 확인해 드려요!
+        </div>
       </section>
     </div>
 
