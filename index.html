@@ -2527,15 +2527,15 @@
     function getItvBundleInfo(carrier, size) {
       if (carrier === 'SKT') {
         const bId = size === 1 ? 'sk_fam1' : size === 2 ? 'sk_fam2' : size === 3 ? 'sk_fam3' : 'sk_fam4';
-        return { high: 52800, low: 31900, support: 800000, bundleId: bId, label: '요즘가족결합', net24: 52800 * 12 + 31900 * 12 - 800000 };
+        return { high: 52800, low: 31900, support: 800000, bundleId: bId, label: '요즘가족결합', net12: 52800 * 12 - 800000 };
       }
       if (carrier === 'KT') {
         const high = size === 1 ? 59400 : 53900;
         const bId = size === 1 ? 'kt_single' : 'kt_prem';
-        return { high, low: 38500, support: 800000, bundleId: bId, label: size === 1 ? '프리미엄 싱글' : '프리미엄 가족', net24: high * 12 + 38500 * 12 - 800000 };
+        return { high, low: 38500, support: 800000, bundleId: bId, label: size === 1 ? '프리미엄 싱글' : '프리미엄 가족', net12: high * 12 - 800000 };
       }
       const bId = size === 1 ? 'none' : size === 2 ? 'lg_easy2_hi' : size === 3 ? 'lg_easy3_hi' : 'lg_easy4_hi';
-      return { high: 50600, low: 34100, support: 800000, bundleId: bId, label: '참쉬운 결합', net24: 50600 * 12 + 34100 * 12 - 800000 };
+      return { high: 50600, low: 34100, support: 800000, bundleId: bId, label: '참쉬운 결합', net12: 50600 * 12 - 800000 };
     }
     function scoreCarrierWithItvBundle(c, size) {
       const s = cmp.cards[c];
@@ -2543,7 +2543,7 @@
       const itvInfo = getItvBundleInfo(c, size);
       s.bundleId = itvInfo.bundleId;
       const r = computeCard(c);
-      const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + r.ab.totalKeep + itvInfo.net24;
+      const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + r.ab.totalKeep + itvInfo.net12;
       s.bundleId = origBundleId;
       return { carrier: c, score, r, itvInfo };
     }
@@ -2574,7 +2574,7 @@
           </div>`;
         }).join('');
         famEl.innerHTML = cardsHtml
-          ? `<div class="cmp-fam-wrap"><div class="cmp-fam-title">📺 인터넷·TV 같이 이동 시 추천 <span style="font-weight:600;font-size:11px;">(인+TV 2년 유지·하향 − 지원금 80만 원 + 휴대폰 차비 반영)</span></div><div class="cmp-fam-grid">${cardsHtml}</div></div>`
+          ? `<div class="cmp-fam-wrap"><div class="cmp-fam-title">📺 인터넷·TV 같이 이동 시 추천 <span style="font-weight:600;font-size:11px;">(인+TV 1년 유지 − 지원금 80만 원 + 휴대폰 차비 반영)</span></div><div class="cmp-fam-grid">${cardsHtml}</div></div>`
           : '';
       }
 
