@@ -1256,7 +1256,7 @@
       <button class="tab-btn" data-tab="calc" onclick="switchTab('calc')">⚖️ 비교 · 계산</button>
       <button class="tab-btn" data-tab="kids" onclick="switchTab('kids')">🧒 키즈폰</button>
       <button class="tab-btn" data-tab="itv" onclick="switchTab('itv')">📺 인터넷 · TV</button>
-      <button class="tab-btn" data-tab="info" onclick="switchTab('info')">📍 조건 · 매장</button>
+      <button class="tab-btn" data-tab="info" onclick="switchTab('info')">📍 매장 주소</button>
     </div>
   </div>
 
@@ -1579,57 +1579,8 @@
       </section>
     </div>
 
-    <!-- ================= TAB 4: 조건 · 매장 ================= -->
+    <!-- ================= TAB 4: 매장 주소 ================= -->
     <div class="tab-panel" id="panel-info">
-      <section id="addons-table">
-        <div class="sec-head">
-          <div>
-            <h2>🧾 통신사별 부가서비스 · 선택 조건 안내</h2>
-            <p>시세표 가격은 아래 조건이 반영된 기준입니다. 모든 항목은 <strong>필수 X · 선택 가입 가능</strong>하며, 미가입 시 해당 추가금이 발생해요.</p>
-          </div>
-        </div>
-
-        <div class="card" style="padding:16px;">
-          <div class="table-wrap">
-            <table>
-              <thead>
-                <tr>
-                  <th>통신사</th>
-                  <th>항목</th>
-                  <th>구분</th>
-                  <th>월 청구금</th>
-                  <th>유지 기간</th>
-                  <th>미가입 추가금</th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td style="font-weight:800;">마이스마트콜3</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td class="mono">3,500원</td><td>M+1 (2개월 · 총 7,000원)</td><td class="mono" style="font-weight:700;">3만 원</td></tr>
-                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+1 (2개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
-                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
-
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td style="font-weight:800;">필수팩</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td class="mono">9,900원</td><td>M+4 (5개월 · 총 49,500원)</td><td class="mono" style="font-weight:700;">6만 원</td></tr>
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+3 (4개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>콴다 프리미엄</td><td><span class="tag-norec">미추천</span></td><td class="mono">18,500원</td><td>M+5 (6개월 · 총 111,000원)</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>웅진 프리드</td><td><span class="tag-norec">미추천</span></td><td class="mono">59,800원</td><td>13회 납부 후 해지 (전액 캐쉬백)</td><td class="mono">10만 원</td></tr>
-
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+3 (4개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>교보문고SAM + 구글 원 패키지</td><td><span class="tag-norec">미추천</span></td><td class="mono">16,500원</td><td>M+3 (4개월 · 총 66,000원)</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>V컬러링 음악 감상 + 벨링 콘텐츠팩</td><td><span class="tag-norec">미추천</span></td><td class="mono">15,400원</td><td>M+3 (4개월 · 총 61,600원)</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
-                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>소노U라이프</td><td><span class="tag-norec">미추천</span></td><td class="mono">88,000원</td><td>19회 납부 후 해지 (전액 캐쉬백)</td><td class="mono">10만 원</td></tr>
-              </tbody>
-            </table>
-          </div>
-          <div class="notice-bar">
-            <span>※ 요금제 유지기간은 공통지원금 / 선택약정 모두 <strong>186일</strong> 기준입니다. 현금완납 또는 할부 개통(연 5.9% 이자) 선택 가능.</span>
-          </div>
-        </div>
-      </section>
-
       <section id="faq">
         <div class="sec-head">
           <div>
