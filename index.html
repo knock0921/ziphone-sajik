@@ -940,10 +940,22 @@
       background: var(--yellow) !important;
       color: #111827 !important;
     }
+    :root[data-theme="dark"] .mini-btn,
     :root[data-theme="dark"] .btn-yellow,
     :root[data-theme="dark"] .btn-kakao,
     :root[data-theme="dark"] .logo-badge,
     :root[data-theme="dark"] .sheet-cmp-btn {
+      color: #111827 !important;
+    }
+    :root[data-theme="dark"] .itv-notice {
+      background: rgba(59, 130, 246, 0.14) !important;
+      border-color: rgba(96, 165, 250, 0.38) !important;
+      color: #e2e8f0 !important;
+    }
+    :root[data-theme="dark"] .itv-notice strong {
+      color: #93c5fd !important;
+    }
+    :root[data-theme="dark"] .itv-notice span[style*="var(--yellow)"] {
       color: #111827 !important;
     }
     :root[data-theme="dark"] .btn-outline,
@@ -1933,7 +1945,9 @@
       const { monthly: devMonthly, totalInterest } = calcInstallment(principal, cmp.months, cmp.rate);
 
       const bObj = BUNDLES[c].find(x => x.id === s.bundleId);
-      const sunyakRate = s.mode === 'sunyak' ? 0.75 : 1.0;
+      const lockedMode = (m && m.defaultMode === 'sunyak') ? 'sunyak' : 'gongsi';
+      s.mode = lockedMode;
+      const sunyakRate = lockedMode === 'sunyak' ? 0.75 : 1.0;
       const highPlanAfterDc = s.plan * sunyakRate;
       const highBundleDc = (bObj && bObj.pct) ? Math.round(s.plan * bObj.pct) : (bObj ? bObj.dc : 0);
       const highPlanNet = Math.max(0, highPlanAfterDc - highBundleDc);
@@ -2072,11 +2086,10 @@
                 </div>
               </div>
               <div class="cmp-field">
-                <label>약정 할인</label>
-                <select onchange="setCmpVal('${c}','mode',this.value)">
-                  <option value="gongsi" ${s.mode === 'gongsi' ? 'selected' : ''}>공통지원금</option>
-                  <option value="sunyak" ${s.mode === 'sunyak' ? 'selected' : ''}>선택약정 25%</option>
-                </select>
+                <label>약정 할인 (자동 고정)</label>
+                <div class="readonly-box" style="background:var(--surface-soft);border:1px solid var(--line);border-radius:11px;padding:9px 10px;font-size:13px;font-weight:800;color:var(--ink);text-align:center;">
+                  ${s.mode === 'sunyak' ? '선택약정 25%' : '공통지원금'}
+                </div>
               </div>
             </div>
 
