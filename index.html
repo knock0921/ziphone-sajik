@@ -1641,7 +1641,7 @@
             </div>
 
             <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:13px;">
-              <a class="btn" style="padding:10px 14px;font-size:13px;background:#03c75a;color:#fff;border:1px solid #03c75a;" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener">네이버 스마트 플레이스</a>
+              <a class="btn" style="padding:10px 14px;font-size:13px;background:#03c75a;color:#fff;border:1px solid #03c75a;" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener">네이버 플레이스</a>
               <a class="btn" style="padding:10px 14px;font-size:13px;background:#fee500;color:#191919;border:1px solid #fee500;" href="https://map.kakao.com/place/608112025" target="_blank" rel="noopener">카카오맵</a>
               <a class="btn" style="padding:10px 14px;font-size:13px;background:#191919;color:#fee500;border:1px solid #333;" href="https://pf.kakao.com/_ZVTRX/friend" target="_blank" rel="noopener">카카오채널</a>
               <a class="btn" style="padding:10px 14px;font-size:13px;background:#ff6f0f;color:#fff;border:1px solid #ff6f0f;" href="https://www.daangn.com/kr/local-profile/kdbgw25nqgar/?referrer=share" target="_blank" rel="noopener">당근마켓</a>
@@ -2029,12 +2029,13 @@
       const results = {};
       CARRIERS.forEach(c => { results[c] = computeCard(c); });
 
-      // Rank available carriers fairly (internal score only; never display 24-month total figure)
+      // Rank available carriers by true net burden:
+      // 기기값(차비는 마이너스로 차감) + 할부이자 + 초기 6개월 요금제 + 이후 18개월 최저 요금제 + 실제 부가서비스 유지비 합계
       const ranked = CARRIERS
         .filter(c => !cmp.cards[c].unavailable)
         .map(c => {
           const r = results[c];
-          const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + (r.ab.monthly * 3);
+          const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + r.ab.totalKeep;
           return { carrier: c, score, r };
         })
         .sort((a, b) => a.score - b.score);
@@ -2052,19 +2053,22 @@
         const topName = CARRIER_LABEL[top.carrier];
         const actionWord = topIsCur ? '기변 추천' : '이동 추천';
         let titleText = `현재 ${curName} 기준 → ${topName} ${actionWord}`;
-        let subText = '선택한 결합·부가서비스·요금제 하향 조건을 반영해 가장 유리한 통신사를 표시합니다.';
+        let subText = '차비(현금 지원) · 기기값 · 부가 유지비 · 요금제(초기 6개월 + 하향 18개월)까지 모두 반영한 실질 추천입니다.';
         if (!curUnavailable) {
+          const curItem = ranked.find(x => x.carrier === cmp.currentCarrier);
           const curR = results[cmp.currentCarrier];
           if (topIsCur) {
-            subText = `현재 통신사(${curName}) 그대로 기기변경하는 것이 가장 유리해요!`;
+            const paybackTxt = top.r.payback > 0 ? ` (차비 +${fmt(top.r.payback)} 포함)` : '';
+            subText = `차비·부가·요금제 모두 반영해도 현재 통신사(${curName}) 기기변경이 가장 유리해요!${paybackTxt}`;
           } else {
-            const devDiff = curR.adjustedPriceWon - top.r.adjustedPriceWon;
+            const netAdv = curItem ? Math.round(curItem.score - top.score) : 0;
             const mHighDiff = Math.round(curR.monthlyHigh - top.r.monthlyHigh);
             const parts = [];
-            if (devDiff > 0) parts.push(`기기값 ${fmt(devDiff)} 절감`);
-            else if (devDiff < 0) parts.push(`기기값 +${fmt(Math.abs(devDiff))}`);
-            if (mHighDiff > 0) parts.push(`초기 월 ${fmt(mHighDiff)} 절감`);
-            subText = parts.length ? `${curName}(기변) 대비 ${parts.join(' · ')}` : `${curName}(기변)보다 조건이 유리해요!`;
+            if (top.r.payback > 0) parts.push(`차비 +${fmt(top.r.payback)} 포함`);
+            if (netAdv > 0) parts.push(`기변 대비 총 약 ${fmt(netAdv)} 유리`);
+            if (mHighDiff < 0 && top.r.payback > 0) parts.push(`월 납입금 높아도 차비 반영 시 이득`);
+            else if (mHighDiff > 0) parts.push(`초기 월 ${fmt(mHighDiff)} 절감`);
+            subText = parts.length ? parts.join(' · ') : `${curName}(기변)보다 차비·요금 포함 조건이 유리해요!`;
           }
         }
         bannerEl.innerHTML = `
