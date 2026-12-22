@@ -2047,6 +2047,126 @@
       .store-select-wrap::after { right: 5px; font-size: 11px; }
     }
     .store-select option { color: #141518; background: #FFFFFF; font-weight: 700; }
+
+    /* === 토스/애플 감성 귀여운 커스텀 지점 선택 팝오버 (라이트 & 다크) === */
+    .store-dd {
+      position: relative;
+      display: inline-flex;
+      align-items: center;
+    }
+    .store-dd-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: transparent;
+      border: 1.5px solid transparent;
+      border-radius: 999px;
+      padding: 5px 12px 5px 8px;
+      font-family: inherit;
+      font-size: 18px;
+      font-weight: 900;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      cursor: pointer;
+      transition: background .16s ease, border-color .16s ease, transform .14s ease;
+    }
+    .store-dd-btn:hover {
+      background: var(--surface-soft);
+      border-color: var(--line);
+    }
+    .store-dd-btn .dd-chev {
+      font-size: 12px;
+      color: var(--muted);
+      transition: transform .18s ease;
+      display: inline-block;
+    }
+    .store-dd.open .store-dd-btn .dd-chev { transform: rotate(180deg); }
+    .store-dd.open .store-dd-btn {
+      background: var(--surface-soft);
+      border-color: var(--line);
+    }
+    @keyframes ddPop {
+      from { opacity: 0; transform: translateY(-6px) scale(0.96); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    .store-dd-menu {
+      display: none;
+      position: absolute;
+      top: calc(100% + 8px);
+      left: 0;
+      min-width: 236px;
+      background: #FFFFFF;
+      border: 1px solid rgba(15, 23, 42, 0.08);
+      border-radius: 20px;
+      padding: 8px;
+      box-shadow: 0 18px 42px rgba(15, 23, 42, 0.14), 0 4px 12px rgba(15, 23, 42, 0.06);
+      z-index: 9999;
+      transform-origin: top left;
+    }
+    .store-dd.open .store-dd-menu {
+      display: grid;
+      gap: 4px;
+      animation: ddPop .16s ease-out;
+    }
+    :root[data-theme="dark"] .store-dd-menu {
+      background: #1C1D22;
+      border-color: rgba(255, 255, 255, 0.10);
+      box-shadow: 0 22px 48px rgba(0, 0, 0, 0.52);
+    }
+    .dd-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      text-decoration: none;
+      color: var(--ink);
+      transition: background .14s ease, transform .12s ease;
+    }
+    .dd-item:hover {
+      background: var(--surface-soft);
+      transform: translateX(2px);
+    }
+    .dd-item.is-cur {
+      background: var(--yellow-soft);
+    }
+    .dd-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 12px;
+      display: grid;
+      place-items: center;
+      font-size: 17px;
+      flex-shrink: 0;
+      background: var(--surface-soft);
+    }
+    .dd-icon.hub { background: #F1F5F9; }
+    .dd-icon.sajik { background: #FEF3C7; }
+    .dd-icon.guseo { background: #FFE4E6; }
+    .dd-icon.namgu { background: #FCE7F3; }
+    :root[data-theme="dark"] .dd-icon.hub { background: rgba(255,255,255,0.08); }
+    :root[data-theme="dark"] .dd-icon.sajik { background: rgba(255,212,0,0.16); }
+    :root[data-theme="dark"] .dd-icon.guseo { background: rgba(225,29,72,0.18); }
+    :root[data-theme="dark"] .dd-icon.namgu { background: rgba(236,72,153,0.18); }
+    .dd-text { display: flex; flex-direction: column; gap: 1px; min-width: 0; flex: 1; }
+    .dd-name { font-size: 14px; font-weight: 800; color: var(--ink); line-height: 1.2; }
+    .dd-sub { font-size: 11.5px; color: var(--muted); font-weight: 600; line-height: 1.2; }
+    .dd-badge {
+      font-size: 10.5px;
+      font-weight: 800;
+      padding: 3px 7px;
+      border-radius: 999px;
+      background: var(--yellow);
+      color: var(--ink);
+      flex-shrink: 0;
+    }
+    .dd-item.is-cur-guseo .dd-badge,
+    .dd-item.is-cur-namgu .dd-badge { color: #FFFFFF; }
+    .dd-div { height: 1px; background: var(--line); margin: 3px 8px; opacity: 0.7; }
+    @media (max-width: 480px) {
+      .store-dd-btn { font-size: 15.5px; padding: 4px 10px 4px 6px; }
+      .store-dd-menu { min-width: 224px; border-radius: 18px; }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2073,7 +2193,7 @@
     <div class="topbar-inner">
       <div class="logo" style="cursor:default;">
         <span class="logo-badge">휴대폰성지</span>
-        <span class="store-select-wrap"><select class="store-select" aria-label="지점 선택" onclick="event.stopPropagation();" onchange="event.stopPropagation();if(this.value)location.href=this.value"><option value="https://knock0921.github.io/ziphone/">🏠 통합 포털</option><option value="https://knock0921.github.io/ziphone-sajik/" selected>직폰 사직점</option><option value="https://knock0921.github.io/ziphone-guseo/">직폰 구서점</option><option value="https://knock0921.github.io/wassaphone-namgu/">와싸폰 남구점</option></select></span>
+        <div class="store-dd"><button type="button" class="store-dd-btn" aria-haspopup="true"><span>직폰 사직점</span><span class="dd-chev">▾</span></button><div class="store-dd-menu"><a class="dd-item" href="https://knock0921.github.io/ziphone/"><span class="dd-icon hub">🏠</span><span class="dd-text"><span class="dd-name">통합 포털</span><span class="dd-sub">전체 3개 지점 한눈에</span></span></a><div class="dd-div"></div><a class="dd-item is-cur is-cur-sajik" href="https://knock0921.github.io/ziphone-sajik/"><span class="dd-icon sajik">💛</span><span class="dd-text"><span class="dd-name">직폰 사직점</span><span class="dd-sub">종합운동장역 5번 출구</span></span><span class="dd-badge">현재</span></a><a class="dd-item" href="https://knock0921.github.io/ziphone-guseo/"><span class="dd-icon guseo">❤️</span><span class="dd-text"><span class="dd-name">직폰 구서점</span><span class="dd-sub">구서역 1·3번 출구</span></span></a><a class="dd-item" href="https://knock0921.github.io/wassaphone-namgu/"><span class="dd-icon namgu">💗</span><span class="dd-text"><span class="dd-name">와싸폰 남구점</span><span class="dd-sub">LG메트로시티 입구</span></span></a></div></div>
       </div>
       <button type="button" id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">🌙 다크</button>
     </div>
@@ -3492,6 +3612,23 @@
         navigator.serviceWorker.register('sw.js').catch(() => {});
       });
     }
+  </script>
+
+  <script>
+    (function(){
+      document.addEventListener('click', function(e){
+        const btn = e.target.closest('.store-dd-btn');
+        if (btn) {
+          e.preventDefault();
+          e.stopPropagation();
+          btn.closest('.store-dd').classList.toggle('open');
+          return;
+        }
+        if (!e.target.closest('.store-dd-menu')) {
+          document.querySelectorAll('.store-dd.open').forEach(el => el.classList.remove('open'));
+        }
+      });
+    })();
   </script>
 </body>
 </html>
