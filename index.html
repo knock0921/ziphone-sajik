@@ -1800,6 +1800,26 @@
     :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-payback {
       background: #F43F5E !important; color: #FFFFFF !important; border: none !important;
     }
+
+    /* === FIX: SKT 파이리 (1st card) box background -> crisp SKT RED/ROSE (light & dark) === */
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(1) .kids-price-box,
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(1) .kids-price-box.has-payback {
+      background: linear-gradient(135deg, #FFF1F2 0%, #FFE4E6 100%) !important;
+      border: 1.5px solid #FB7185 !important;
+    }
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(1) .kids-price-main,
+    :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(1) .kids-payback-big {
+      color: #BE123C !important;
+    }
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-price-box,
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-price-box.has-payback {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.18) 0%, rgba(244, 63, 94, 0.22) 100%) !important;
+      border: 1.5px solid rgba(251, 113, 133, 0.55) !important;
+    }
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-price-main,
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1) .kids-payback-big {
+      color: #FDA4AF !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
