@@ -1188,6 +1188,46 @@
       .itv-input-wrap { flex: 1; }
       .itv-input-wrap input { width: 100%; }
     }
+
+    /* Compare: always-on 1~4 family Internet+TV combined recommendation strip */
+    .cmp-fam-wrap {
+      margin-bottom: 14px;
+    }
+    .cmp-fam-title {
+      font-size: 12.5px;
+      font-weight: 800;
+      color: var(--muted);
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .cmp-fam-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .cmp-fam-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 13px;
+      padding: 10px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+      text-align: left;
+      box-shadow: var(--shadow-sm);
+    }
+    .cmp-fam-size { font-size: 11.5px; font-weight: 800; color: var(--muted); }
+    .cmp-fam-pick { font-size: 14px; font-weight: 900; color: var(--ink); }
+    .cmp-fam-pick.skt { color: var(--skt); }
+    .cmp-fam-pick.kt { color: var(--kt); }
+    .cmp-fam-pick.lgu { color: var(--lg); }
+    .cmp-fam-sub { font-size: 11px; font-weight: 700; color: var(--green); }
+    .cmp-fam-note { font-size: 10.5px; color: var(--muted); }
+    @media (max-width: 720px) {
+      .cmp-fam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -1395,6 +1435,7 @@
         </div>
 
         <div id="cmpRankBanner"></div>
+        <div id="cmpFamilySummary"></div>
         <div class="cmp-grid" id="cmpGrid"></div>
       </section>
     </div>
@@ -2024,10 +2065,59 @@
       const monthlyLow = devM + lowPlanNet;
       return { ab, basePriceWon, adjustedPriceWon, principal, payback, devMonthly, totalInterest, highPlanAfterDc, highBundleDc, lowBundleDc, highPlanNet, lowPlanNet, lowPlanBase, monthlyHigh, monthlyLow };
     }
+    function getItvBundleInfo(carrier, size) {
+      if (carrier === 'SKT') {
+        const bId = size === 1 ? 'sk_fam1' : size === 2 ? 'sk_fam2' : size === 3 ? 'sk_fam3' : 'sk_fam4';
+        return { high: 52800, low: 31900, support: 800000, bundleId: bId, label: '요즘가족결합', net24: 52800 * 12 + 31900 * 12 - 800000 };
+      }
+      if (carrier === 'KT') {
+        const high = size === 1 ? 59400 : 53900;
+        const bId = size === 1 ? 'kt_single' : 'kt_prem';
+        return { high, low: 38500, support: 800000, bundleId: bId, label: size === 1 ? '프리미엄 싱글' : '프리미엄 가족', net24: high * 12 + 38500 * 12 - 800000 };
+      }
+      const bId = size === 1 ? 'none' : size === 2 ? 'lg_easy2_hi' : size === 3 ? 'lg_easy3_hi' : 'lg_easy4_hi';
+      return { high: 50600, low: 34100, support: 800000, bundleId: bId, label: '참쉬운 결합', net24: 50600 * 12 + 34100 * 12 - 800000 };
+    }
+    function scoreCarrierWithItvBundle(c, size) {
+      const s = cmp.cards[c];
+      const origBundleId = s.bundleId;
+      const itvInfo = getItvBundleInfo(c, size);
+      s.bundleId = itvInfo.bundleId;
+      const r = computeCard(c);
+      const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + r.ab.totalKeep + itvInfo.net24;
+      s.bundleId = origBundleId;
+      return { carrier: c, score, r, itvInfo };
+    }
     function renderCompare() {
       document.querySelectorAll('#cmpCurrentSeg button').forEach(b => b.classList.toggle('active', b.dataset.carrier === cmp.currentCarrier));
       const results = {};
       CARRIERS.forEach(c => { results[c] = computeCard(c); });
+
+      // Render always-on 1~4인 인터넷·TV 같이 이동 시 추천 요약
+      const famEl = $('cmpFamilySummary');
+      if (famEl) {
+        const cardsHtml = [1, 2, 3, 4].map(sz => {
+          const list = CARRIERS.filter(c => !cmp.cards[c].unavailable).map(c => scoreCarrierWithItvBundle(c, sz)).sort((a, b) => a.score - b.score);
+          const best = list[0];
+          if (!best) return '';
+          const isCur = best.carrier === cmp.currentCarrier;
+          const cls = best.carrier === 'SKT' ? 'skt' : best.carrier === 'KT' ? 'kt' : 'lgu';
+          const curItem = list.find(x => x.carrier === cmp.currentCarrier);
+          const adv = curItem && !isCur ? Math.round(curItem.score - best.score) : 0;
+          const sub = isCur
+            ? '현재 통신사 유지 유리'
+            : (adv > 0 ? `기변 대비 약 ${fmt(adv)} 유리` : '지원금·차비 포함 유리');
+          return `<div class="cmp-fam-card">
+            <span class="cmp-fam-size">${sz}인 결합</span>
+            <span class="cmp-fam-pick ${cls}">${CARRIER_LABEL[best.carrier]} ${isCur ? '기변' : '이동'} 추천</span>
+            <span class="cmp-fam-sub">${sub}</span>
+            <span class="cmp-fam-note">${best.itvInfo.label} · 지원금 80만 포함</span>
+          </div>`;
+        }).join('');
+        famEl.innerHTML = cardsHtml
+          ? `<div class="cmp-fam-wrap"><div class="cmp-fam-title">📺 인터넷·TV 같이 이동 시 추천 <span style="font-weight:600;font-size:11px;">(인+TV 2년 유지·하향 − 지원금 80만 원 + 휴대폰 차비 반영)</span></div><div class="cmp-fam-grid">${cardsHtml}</div></div>`
+          : '';
+      }
 
       // Rank available carriers by true net burden:
       // 기기값(차비는 마이너스로 차감) + 할부이자 + 초기 6개월 요금제 + 이후 18개월 최저 요금제 + 실제 부가서비스 유지비 합계
