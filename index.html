@@ -1266,6 +1266,118 @@
     @media (max-width: 720px) {
       .cmp-fam-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
+
+    /* Price sheet readability upgrades (PC table + Mobile zero-scroll card view) */
+    #price-sheet th.th-skt { color: var(--skt) !important; }
+    #price-sheet th.th-kt { color: var(--kt) !important; }
+    #price-sheet th.th-lgu { color: var(--lg) !important; }
+    #price-sheet th.th-skt::before,
+    #price-sheet th.th-kt::before,
+    #price-sheet th.th-lgu::before {
+      content: "";
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    #price-sheet th.th-skt::before { background: var(--skt); }
+    #price-sheet th.th-kt::before { background: var(--kt); }
+    #price-sheet th.th-lgu::before { background: var(--lg); }
+    :root[data-theme="dark"] #price-sheet th.th-skt { color: #fb7185 !important; }
+    :root[data-theme="dark"] #price-sheet th.th-kt { color: #60a5fa !important; }
+    :root[data-theme="dark"] #price-sheet th.th-lgu { color: #c084fc !important; }
+
+    #price-sheet tbody tr:nth-child(even) { background: rgba(15, 23, 42, 0.022); }
+    :root[data-theme="dark"] #price-sheet tbody tr:nth-child(even) { background: rgba(255, 255, 255, 0.024); }
+    #price-sheet tbody tr:hover { background: var(--yellow-soft) !important; }
+    :root[data-theme="dark"] #price-sheet tbody tr:hover { background: rgba(255, 212, 0, 0.07) !important; }
+
+    #price-sheet .price-pair {
+      display: inline-grid;
+      grid-template-columns: 44px 12px 44px;
+      align-items: center;
+      justify-items: center;
+      font-variant-numeric: tabular-nums;
+      gap: 2px;
+    }
+    #price-sheet .price-pair .p-slash { color: var(--muted); font-weight: 700; opacity: 0.6; }
+    #price-sheet .price-pair .p-best {
+      box-shadow: 0 0 0 1.5px var(--yellow-border);
+      font-weight: 900;
+    }
+    #price-sheet .price-pair .p-pos.p-best {
+      background: var(--yellow-soft);
+      padding: 2px 7px;
+      border-radius: 7px;
+      color: var(--ink);
+    }
+    :root[data-theme="dark"] #price-sheet .price-pair .p-pos.p-best {
+      background: rgba(255, 212, 0, 0.14);
+      color: #fde047;
+    }
+    @media (max-width: 640px) {
+      #price-sheet .table-wrap { overflow-x: visible; }
+      #price-sheet table, #price-sheet tbody { display: block; width: 100%; }
+      #price-sheet thead { display: none; }
+      #price-sheet tbody tr {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px 6px;
+        padding: 12px;
+        margin-bottom: 10px;
+        border: 1px solid var(--line);
+        border-radius: 14px;
+        background: var(--surface) !important;
+      }
+      #price-sheet tbody td {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 0 !important;
+        border: none !important;
+        position: static !important;
+        background: transparent !important;
+        min-width: 0;
+      }
+      #price-sheet tbody td:first-child {
+        grid-column: 1 / 3;
+        align-items: flex-start;
+        justify-content: center;
+      }
+      #price-sheet tbody td:last-child {
+        grid-column: 3 / 4;
+        align-items: flex-end;
+        justify-content: center;
+      }
+      #price-sheet tbody td[data-carrier] {
+        background: var(--surface-soft) !important;
+        border-radius: 10px;
+        padding: 7px 4px !important;
+        gap: 4px;
+      }
+      #price-sheet tbody td[data-carrier]::before {
+        content: attr(data-carrier);
+        font-size: 11px;
+        font-weight: 900;
+        letter-spacing: -0.01em;
+      }
+      #price-sheet tbody td[data-carrier="SKT"]::before { color: var(--skt); }
+      #price-sheet tbody td[data-carrier="KT"]::before { color: var(--kt); }
+      #price-sheet tbody td[data-carrier="LG U+"]::before { color: var(--lg); }
+      :root[data-theme="dark"] #price-sheet tbody td[data-carrier="SKT"]::before { color: #fb7185; }
+      :root[data-theme="dark"] #price-sheet tbody td[data-carrier="KT"]::before { color: #60a5fa; }
+      :root[data-theme="dark"] #price-sheet tbody td[data-carrier="LG U+"]::before { color: #c084fc; }
+      #price-sheet .price-pair {
+        grid-template-columns: auto 8px auto;
+        gap: 2px;
+        font-size: 12.5px;
+      }
+      #price-sheet .price-pair span { padding: 1px 4px; font-size: 12px; }
+      #price-sheet .mini-btn { padding: 7px 10px; font-size: 12px; white-space: nowrap; }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -1409,9 +1521,9 @@
               <thead>
                 <tr>
                   <th>모델명</th>
-                  <th>SKT (이동 / 기변)</th>
-                  <th>KT (이동 / 기변)</th>
-                  <th>LG U+ (이동 / 기변)</th>
+                  <th class="th-skt">SKT (이동 / 기변)</th>
+                  <th class="th-kt">KT (이동 / 기변)</th>
+                  <th class="th-lgu">LG U+ (이동 / 기변)</th>
                   <th>비교 · 계산</th>
                 </tr>
               </thead>
@@ -1922,9 +2034,12 @@
       if (selVal > 0) return selVal;
       return fallback;
     }
-    function formatPair(pair) {
+    function formatPair(pair, rowMin) {
       if (!pair) return `<span style="color:var(--muted);font-weight:700;">문의</span>`;
-      const cls = (v) => v < 0 ? 'p-neg' : (v === 0 ? 'p-zero' : 'p-pos');
+      const cls = (v) => {
+        const base = v < 0 ? 'p-neg' : (v === 0 ? 'p-zero' : 'p-pos');
+        return (typeof rowMin === 'number' && v === rowMin) ? `${base} p-best` : base;
+      };
       return `<span class="price-pair"><span class="${cls(pair.mnp)}">${pair.mnp}</span><span class="p-slash">/</span><span class="${cls(pair.chg)}">${pair.chg}</span></span>`;
     }
     function showToast(msg) {
@@ -1988,7 +2103,14 @@
         $('priceSheetBody').innerHTML = `<tr><td colspan="5" style="text-align:center;padding:28px;color:var(--muted);font-weight:700;">검색 결과가 없어요. 다른 기종명으로 검색해 보세요!</td></tr>`;
         return;
       }
-      $('priceSheetBody').innerHTML = list.map(m => `
+      $('priceSheetBody').innerHTML = list.map(m => {
+        const vals = [];
+        ['SKT', 'KT', 'LGU+'].forEach(k => {
+          const p = m.prices[k];
+          if (p) { vals.push(p.mnp, p.chg); }
+        });
+        const rowMin = vals.length ? Math.min(...vals) : null;
+        return `
         <tr>
           <td>
             <div class="sheet-model-wrap" style="align-items:center;">
@@ -1999,12 +2121,13 @@
               </div>
             </div>
           </td>
-          <td>${formatPair(m.prices.SKT)}</td>
-          <td>${formatPair(m.prices.KT)}</td>
-          <td>${formatPair(m.prices['LGU+'])}</td>
+          <td data-carrier="SKT">${formatPair(m.prices.SKT, rowMin)}</td>
+          <td data-carrier="KT">${formatPair(m.prices.KT, rowMin)}</td>
+          <td data-carrier="LG U+">${formatPair(m.prices['LGU+'], rowMin)}</td>
           <td><button class="mini-btn" onclick="pickModel('${m.id}')">비교 · 계산</button></td>
         </tr>
-      `).join('');
+      `;
+      }).join('');
     }
     document.querySelectorAll('#sheetFilter button').forEach(btn => {
       btn.addEventListener('click', () => {
