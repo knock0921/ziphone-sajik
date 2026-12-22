@@ -1945,7 +1945,8 @@
       const { monthly: devMonthly, totalInterest } = calcInstallment(principal, cmp.months, cmp.rate);
 
       const bObj = BUNDLES[c].find(x => x.id === s.bundleId);
-      const lockedMode = (m && m.defaultMode === 'sunyak') ? 'sunyak' : 'gongsi';
+      const mObj = MODELS.find(x => x.id === cmp.modelId);
+      const lockedMode = (mObj && mObj.defaultMode === 'sunyak') ? 'sunyak' : 'gongsi';
       s.mode = lockedMode;
       const sunyakRate = lockedMode === 'sunyak' ? 0.75 : 1.0;
       const highPlanAfterDc = s.plan * sunyakRate;
