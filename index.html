@@ -1696,6 +1696,12 @@
       border-color: #FFD400 !important;
       box-shadow: 0 10px 26px rgba(255, 212, 0, 0.14) !important;
     }
+
+    @media (max-width: 480px) {
+      html, body { overflow-x: hidden; max-width: 100vw; }
+      .wrap, .container, main { max-width: 100vw; overflow-x: hidden; }
+      .cmp-card, .kids-card, .itv-card, .usim-card, .best-item { min-width: 0; word-break: keep-all; }
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
