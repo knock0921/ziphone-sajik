@@ -1,0 +1,1892 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>직폰 사직점</title>
+  <meta name="description" content="직폰 사직점 12월 22일 특가 시세표. 기종별 기기값·요금제·부가서비스·결합할인·6개월 후 하향 조건까지 반영한 실시간 통신사 이동 비교와 인터넷·TV 80만원 지원 견적." />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="직폰 사직점" />
+  <meta property="og:title" content="직폰 사직점" />
+  <meta property="og:description" content="기종별 실구매가·차비·결합할인·6개월 후 요금제 하향까지 한눈에 비교해 보세요." />
+  <meta property="og:url" content="https://knock0921.github.io/ziphone-sajik/" />
+  <meta property="og:image" content="https://knock0921.github.io/ziphone-sajik/og-image.png?v=4" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="직폰 사직점" />
+  <meta name="twitter:description" content="기종별 실구매가·차비·결합할인·6개월 후 요금제 하향까지 한눈에 비교해 보세요." />
+  <meta name="twitter:image" content="https://knock0921.github.io/ziphone-sajik/og-image.png?v=4" />
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <style>
+    :root {
+      --bg: #f8f9fb;
+      --surface: #ffffff;
+      --surface-soft: #f8fafc;
+      --ink: #111827;
+      --ink-2: #374151;
+      --muted: #6b7280;
+      --line: #e5e7eb;
+      --line-soft: #f1f5f9;
+
+      --yellow: #ffd600;
+      --yellow-hover: #f5cb00;
+      --yellow-soft: #fffbe6;
+      --yellow-border: #fde047;
+      --amber-text: #854d0e;
+
+      --skt: #e11d48;
+      --kt: #2563eb;
+      --lg: #9333ea;
+
+      --green: #047857;
+      --green-bg: #ecfdf5;
+      --green-line: #a7f3d0;
+      --blue: #1d4ed8;
+      --blue-bg: #eff6ff;
+      --blue-line: #bfdbfe;
+      --red: #be123c;
+      --red-bg: #fff1f2;
+      --red-line: #fecdd3;
+      --kakao: #fee500;
+
+      --r-xl: 22px;
+      --r-lg: 18px;
+      --r-md: 12px;
+      --shadow-sm: 0 2px 8px rgba(17, 24, 39, 0.04);
+      --shadow-md: 0 8px 24px rgba(17, 24, 39, 0.06);
+      --shadow-lg: 0 14px 36px rgba(17, 24, 39, 0.08);
+    }
+
+    * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      letter-spacing: -0.015em;
+      padding-bottom: 92px;
+      -webkit-font-smoothing: antialiased;
+      word-break: keep-all;
+      overflow-wrap: break-word;
+    }
+    @media (min-width: 900px) { body { padding-bottom: 48px; } }
+    a { color: inherit; text-decoration: none; }
+    button, input, select { font: inherit; color: inherit; }
+    .mono { font-variant-numeric: tabular-nums; }
+
+    /* ================= Header ================= */
+    .topbar {
+      position: sticky; top: 0; z-index: 60;
+      background: rgba(255, 255, 255, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+    }
+    .topbar-inner {
+      max-width: 1160px; margin: 0 auto; padding: 11px 16px;
+      display: flex; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .logo {
+      display: flex; align-items: center; gap: 9px;
+      font-weight: 800; font-size: 18px; letter-spacing: -0.03em; color: var(--ink);
+    }
+    .logo-badge {
+      background: var(--yellow); color: var(--ink);
+      font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px;
+      letter-spacing: -0.01em;
+    }
+    .top-cta {
+      background: var(--kakao); color: #191919;
+      font-size: 13px; font-weight: 800; padding: 8px 15px; border-radius: 999px;
+      border: 1px solid #f2d900; white-space: nowrap;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .top-cta:hover { background: #fbd800; }
+    .top-cta:active { transform: scale(0.97); }
+
+    /* ================= Hero ================= */
+    .hero {
+      background: radial-gradient(circle at 18% 20%, #fff9db 0%, #fffdf2 46%, #ffffff 100%);
+      border-bottom: 1px solid #f4e8b0;
+      padding: 26px 16px 28px;
+    }
+    @media (min-width: 900px) { .hero { padding: 38px 16px 38px; } }
+    .hero-inner {
+      max-width: 1160px; margin: 0 auto;
+      display: grid; grid-template-columns: 1fr; gap: 20px; align-items: center;
+    }
+    @media (min-width: 900px) { .hero-inner { grid-template-columns: 1.28fr 0.72fr; gap: 28px; } }
+    .hero-kicker {
+      display: inline-flex; align-items: center; gap: 6px;
+      background: #ffffff; border: 1.5px solid var(--yellow-border);
+      color: var(--amber-text); font-size: 12px; font-weight: 800;
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 12px;
+      box-shadow: var(--shadow-sm);
+    }
+    .hero h1 {
+      margin: 0 0 11px;
+      font-size: clamp(26px, 4.8vw, 40px);
+      line-height: 1.22; letter-spacing: -0.04em; font-weight: 800; color: var(--ink);
+    }
+    .hero h1 .hl {
+      background: linear-gradient(transparent 62%, #fef08a 62%);
+      padding: 0 2px;
+    }
+    .hero p {
+      margin: 0 0 20px; color: var(--ink-2); font-size: 15px; line-height: 1.6; max-width: 560px;
+    }
+    .hero-actions { display: flex; flex-wrap: wrap; gap: 9px; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      border: 0; cursor: pointer; font-weight: 800; font-size: 14px;
+      padding: 12px 18px; border-radius: var(--r-md);
+      transition: transform 0.12s ease, box-shadow 0.15s ease, background 0.15s ease;
+    }
+    .btn:active { transform: scale(0.97); }
+    .btn-yellow {
+      background: var(--yellow); color: var(--ink);
+      box-shadow: 0 4px 14px rgba(255, 214, 0, 0.34);
+    }
+    .btn-yellow:hover { background: var(--yellow-hover); }
+    .btn-outline {
+      background: #ffffff; color: var(--ink); border: 1.5px solid #d1d5db;
+    }
+    .btn-outline:hover { background: var(--surface-soft); border-color: #9ca3af; }
+    .btn-kakao {
+      background: var(--kakao); color: #191919; border: 1px solid #f0d700;
+    }
+    .btn-kakao:hover { background: #fad800; }
+
+    /* Hero Trust Card */
+    .trust-card {
+      background: #ffffff; border: 1.5px solid #f3e6a2; border-radius: var(--r-xl);
+      padding: 20px; box-shadow: 0 10px 28px rgba(180, 130, 0, 0.06);
+    }
+    .trust-card h3 {
+      margin: 0 0 12px; font-size: 13.5px; font-weight: 800; color: var(--amber-text);
+      display: flex; align-items: center; gap: 6px;
+    }
+    .trust-list { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; font-size: 13.5px; color: var(--ink-2); }
+    .trust-list li { display: flex; align-items: flex-start; gap: 9px; line-height: 1.48; }
+    .trust-links { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 14px; }
+    .trust-links a {
+      background: var(--yellow-soft); border: 1px solid var(--yellow-border);
+      color: var(--amber-text); border-radius: 10px; padding: 9px 10px;
+      font-size: 12px; font-weight: 800; text-align: center;
+      transition: background 0.15s ease;
+    }
+    .trust-links a:hover { background: #fef08a; }
+
+    /* ================= Sticky 4-Tab Bar ================= */
+    .tab-bar-wrap {
+      position: sticky; top: 53px; z-index: 50;
+      background: rgba(248, 249, 251, 0.94);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(17, 24, 39, 0.06);
+      padding: 10px 16px;
+    }
+    .tab-bar {
+      max-width: 1160px; margin: 0 auto;
+      display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px;
+      background: #e5e7eb; padding: 4px; border-radius: 14px;
+      overflow-x: auto; -webkit-overflow-scrolling: touch;
+    }
+    .tab-bar::-webkit-scrollbar { display: none; }
+    .tab-btn { white-space: nowrap; }
+    @media (max-width: 600px) {
+      .tab-bar { grid-template-columns: repeat(5, minmax(72px, 1fr)); }
+      .tab-btn { font-size: 12px; padding: 9px 6px; }
+    }
+    .tab-btn {
+      border: 0; background: transparent; color: #4b5563;
+      font-weight: 700; font-size: 13.5px; padding: 10px 6px; border-radius: 10px;
+      cursor: pointer; white-space: nowrap;
+      transition: all 0.16s ease;
+    }
+    @media (max-width: 480px) { .tab-btn { font-size: 12px; padding: 9px 3px; } }
+    .tab-btn:hover { color: var(--ink); }
+    .tab-btn.active {
+      background: var(--yellow); color: var(--ink); font-weight: 800;
+      box-shadow: 0 2px 8px rgba(17, 24, 39, 0.09);
+    }
+    .tab-panel { display: none; animation: tabFade 0.2s ease; }
+    .tab-panel.active { display: block; }
+    @keyframes tabFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .sub-toggle {
+      display: inline-grid; grid-template-columns: 1fr 1fr; gap: 5px;
+      background: #e5e7eb; padding: 4px; border-radius: 12px;
+    }
+    .sub-toggle button {
+      border: 0; background: transparent; color: #4b5563;
+      font-weight: 700; font-size: 13.5px; padding: 9px 20px; border-radius: 9px;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .sub-toggle button.active {
+      background: #ffffff; color: var(--ink); font-weight: 800;
+      box-shadow: 0 2px 6px rgba(17, 24, 39, 0.08);
+    }
+
+    /* ================= Layout & Cards ================= */
+    .container { max-width: 1160px; margin: 0 auto; padding: 0 16px; }
+    section { margin-top: 26px; }
+    .sec-head {
+      display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+      gap: 10px; margin-bottom: 14px;
+    }
+    .sec-head h2 { margin: 0; font-size: 21px; letter-spacing: -0.03em; font-weight: 800; color: var(--ink); }
+    .sec-head p { margin: 4px 0 0; font-size: 13.5px; color: var(--muted); }
+    .card {
+      background: var(--surface); border: 1px solid rgba(17, 24, 39, 0.07);
+      border-radius: var(--r-xl); padding: 20px; box-shadow: var(--shadow-sm);
+    }
+
+    /* ================= BEST TOP 3 ================= */
+    .best-grid { display: grid; grid-template-columns: 1fr; gap: 11px; }
+    @media (min-width: 720px) { .best-grid { grid-template-columns: repeat(3, 1fr); gap: 14px; } }
+    .best-item {
+      background: #ffffff; border: 1.5px solid #f2e49a; border-radius: var(--r-lg);
+      padding: 16px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+      box-shadow: var(--shadow-sm); cursor: pointer;
+      transition: transform 0.14s ease, border-color 0.14s ease, box-shadow 0.14s ease;
+    }
+    .best-item:hover { transform: translateY(-2px); border-color: var(--yellow); box-shadow: var(--shadow-md); }
+    .best-tag {
+      display: inline-block; font-size: 11px; font-weight: 800;
+      padding: 2px 8px; border-radius: 999px; background: var(--green-bg); color: var(--green);
+      margin-bottom: 5px;
+    }
+    .best-name { font-size: 16px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+    .best-desc { font-size: 12.5px; color: var(--muted); margin-top: 2px; }
+    .best-price { font-size: 24px; font-weight: 800; color: var(--green); text-align: right; white-space: nowrap; letter-spacing: -0.03em; }
+    .best-price small { display: block; font-size: 11px; font-weight: 700; color: var(--green); opacity: 0.85; margin-top: 1px; }
+
+    /* ================= Sheet Controls & Table ================= */
+    .sheet-tools {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 10px; margin-bottom: 13px;
+    }
+    .legend { display: flex; flex-wrap: wrap; gap: 6px; font-size: 12px; font-weight: 700; color: var(--ink-2); }
+    .legend span {
+      display: inline-flex; align-items: center; gap: 5px;
+      background: var(--surface-soft); border: 1px solid var(--line);
+      padding: 4px 10px; border-radius: 999px;
+    }
+    .search-box { position: relative; min-width: 210px; flex: 1; max-width: 290px; }
+    .search-box input {
+      width: 100%; background: var(--surface-soft); border: 1.5px solid var(--line);
+      border-radius: 999px; padding: 8px 14px 8px 34px; font-size: 13.5px; font-weight: 600; outline: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .search-box input:focus { border-color: var(--yellow); background: #ffffff; }
+    .search-box::before { content: "🔍"; position: absolute; left: 12px; top: 50%; transform: translateY(-50%); font-size: 13px; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 6px; }
+    .chip {
+      border: 1px solid var(--line); background: #ffffff; color: var(--ink-2);
+      font-size: 13px; font-weight: 700; padding: 7px 13px; border-radius: 999px; cursor: pointer;
+      transition: all 0.14s ease;
+    }
+    .chip:hover { border-color: #9ca3af; }
+    .chip.active { background: var(--ink); border-color: var(--ink); color: #ffffff; }
+
+    .table-wrap { overflow-x: auto; border-radius: 14px; border: 1px solid var(--line); -webkit-overflow-scrolling: touch; }
+    table { width: 100%; border-collapse: separate; border-spacing: 0; min-width: 680px; background: #fff; }
+    th, td { padding: 13px 10px; text-align: center; border-bottom: 1px solid var(--line-soft); font-size: 13.5px; }
+    th {
+      background: var(--yellow-soft); color: var(--amber-text);
+      font-weight: 800; font-size: 12.5px; border-bottom: 1.5px solid var(--yellow-border);
+    }
+    th:first-child, td:first-child {
+      text-align: left; padding-left: 16px;
+      position: sticky; left: 0; z-index: 2; background: #fff;
+      box-shadow: 2px 0 6px rgba(17, 24, 39, 0.03);
+    }
+    th:first-child { background: var(--yellow-soft); z-index: 3; }
+    tbody tr:hover td { background: #fffdf5; }
+    tbody tr:hover td:first-child { background: #fffdf5; }
+    tr:last-child td { border-bottom: 0; }
+
+    .model-title { font-weight: 800; color: var(--ink); }
+    .tag-sunyak {
+      display: inline-block; font-size: 10.5px; font-weight: 800;
+      padding: 2px 6px; border-radius: 6px; background: #f3e8ff; color: #7e22ce; margin-left: 5px;
+    }
+    .tag-norec {
+      display: inline-block; font-size: 11.5px; font-weight: 800;
+      padding: 3px 8px; border-radius: 7px;
+      color: var(--red); background: var(--red-bg); border: 1px solid var(--red-line);
+    }
+    .tag-cat {
+      display: inline-block; font-size: 10.5px; font-weight: 700;
+      padding: 2px 6px; border-radius: 6px; background: var(--line-soft); color: var(--muted); margin-left: 5px;
+    }
+    .price-pair { display: inline-flex; align-items: center; gap: 5px; font-variant-numeric: tabular-nums; font-weight: 800; }
+    .p-neg { color: var(--green); background: var(--green-bg); padding: 3px 8px; border-radius: 7px; }
+    .p-zero { color: var(--blue); background: var(--blue-bg); padding: 3px 8px; border-radius: 7px; }
+    .p-pos { color: var(--ink); padding: 3px 2px; }
+    .p-slash { color: #d1d5db; font-weight: 600; }
+    .mini-btn {
+      border: 1px solid #eab308; background: var(--yellow); color: var(--ink);
+      font-size: 12px; font-weight: 800; padding: 7px 11px; border-radius: 9px;
+      cursor: pointer; white-space: nowrap; transition: background 0.14s ease;
+    }
+    .mini-btn:hover { background: var(--yellow-hover); }
+
+    .notice-bar {
+      margin-top: 12px; background: var(--yellow-soft); border: 1px solid #f7e48f;
+      border-radius: var(--r-md); padding: 11px 14px; font-size: 13px; color: var(--amber-text);
+      font-weight: 600; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+    }
+    .notice-bar a { color: var(--ink); font-weight: 800; text-decoration: underline; }
+
+    /* ================= Forms & Controls ================= */
+    .tip-bar {
+      margin-bottom: 14px; background: var(--blue-bg); border: 1px solid var(--blue-line);
+      color: #1e3a8a; border-radius: var(--r-md); padding: 11px 15px; font-size: 13px; font-weight: 600;
+      line-height: 1.55;
+    }
+    .cmp-controls {
+      display: grid; grid-template-columns: 1fr; gap: 12px; margin-bottom: 16px;
+      padding: 16px 18px; background: #fff; border: 1px solid rgba(17, 24, 39, 0.07);
+      border-radius: var(--r-xl); box-shadow: var(--shadow-sm);
+    }
+    @media (min-width: 860px) { .cmp-controls { grid-template-columns: 1.35fr 1fr 0.95fr 0.85fr; align-items: end; } }
+    .cmp-field label { display: block; font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 5px; }
+
+    .seg-3, .seg-2 { display: grid; gap: 5px; background: #f1f5f9; padding: 4px; border-radius: 11px; }
+    .seg-3 { grid-template-columns: repeat(3, 1fr); }
+    .seg-2 { grid-template-columns: repeat(2, 1fr); }
+    .seg-3 button, .seg-2 button {
+      border: 0; background: transparent; color: var(--muted); font-weight: 700; font-size: 13px;
+      padding: 9px 6px; border-radius: 8px; cursor: pointer; transition: all 0.14s ease;
+    }
+    .seg-3 button.active, .seg-2 button.active {
+      background: #ffffff; color: var(--ink); font-weight: 800; box-shadow: 0 2px 5px rgba(17, 24, 39, 0.07);
+    }
+    .seg-3 button.active[data-carrier="SKT"] { background: var(--skt); color: #fff; }
+    .seg-3 button.active[data-carrier="KT"] { background: var(--kt); color: #fff; }
+    .seg-3 button.active[data-carrier="LGU+"] { background: var(--lg); color: #fff; }
+
+    select, input[type="number"] {
+      width: 100%; background: var(--surface-soft); border: 1.5px solid var(--line);
+      border-radius: 11px; padding: 9px 11px; font-size: 13.5px; font-weight: 700;
+      color: var(--ink); outline: none; transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    select:focus, input:focus { border-color: var(--yellow); background: #ffffff; }
+    .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 9px; }
+    @media (max-width: 480px) { .two-col { grid-template-columns: 1fr; } }
+    .input-unit { position: relative; }
+    .input-unit input { padding-right: 32px; font-variant-numeric: tabular-nums; }
+    .input-unit span {
+      position: absolute; right: 11px; top: 50%; transform: translateY(-50%);
+      font-size: 12px; font-weight: 700; color: var(--muted); pointer-events: none;
+    }
+
+    /* ================= Compare Cards ================= */
+    .cmp-grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
+    @media (min-width: 960px) { .cmp-grid { grid-template-columns: repeat(3, 1fr); gap: 16px; } }
+    .cmp-card {
+      background: #ffffff; border: 1.5px solid var(--line); border-radius: var(--r-xl);
+      padding: 18px; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 12px;
+      transition: box-shadow 0.15s ease;
+    }
+    .cmp-card.best {
+      border-color: #10b981; box-shadow: 0 12px 28px rgba(5, 150, 105, 0.10);
+    }
+    .best-ribbon {
+      background: var(--green); color: #ffffff; font-size: 12px; font-weight: 800;
+      padding: 6px 10px; border-radius: 9px; text-align: center;
+    }
+    .cmp-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .carrier-name { font-size: 19px; font-weight: 800; display: flex; align-items: center; gap: 8px; letter-spacing: -0.02em; }
+    .dot { width: 11px; height: 11px; border-radius: 50%; }
+    .dot.SKT { background: var(--skt); }
+    .dot.KT { background: var(--kt); }
+    .dot.LGU { background: var(--lg); }
+    .status-pill { font-size: 11px; font-weight: 800; padding: 4px 10px; border-radius: 999px; white-space: nowrap; }
+    .pill-current { background: var(--line-soft); color: var(--ink-2); }
+    .pill-mnp { background: var(--blue-bg); color: var(--blue); }
+
+    .cmp-result {
+      background: var(--yellow-soft); border: 1.5px solid #f7e48f;
+      border-radius: 15px; padding: 15px; margin-top: auto;
+    }
+    .cmp-monthly { font-size: 26px; font-weight: 800; color: var(--ink); font-variant-numeric: tabular-nums; letter-spacing: -0.03em; line-height: 1.18; }
+    .cmp-sub { font-size: 12.5px; color: var(--muted); margin: 4px 0 10px; }
+    .cmp-mini-rows { display: grid; gap: 6px; font-size: 13px; border-top: 1px solid #f2e49a; padding-top: 9px; }
+    .cmp-mini-row { display: flex; justify-content: space-between; gap: 8px; }
+    .cmp-mini-row span:first-child { color: var(--muted); }
+    .cmp-mini-row span:last-child { font-weight: 800; font-variant-numeric: tabular-nums; color: var(--ink); }
+    .payback-txt { color: var(--green) !important; }
+    .diff-badge { margin-top: 10px; padding: 7px 10px; border-radius: 9px; font-size: 12px; font-weight: 800; text-align: center; }
+    .diff-save { background: var(--green-bg); color: var(--green); border: 1px solid var(--green-line); }
+    .diff-more { background: var(--red-bg); color: var(--red); border: 1px solid var(--red-line); }
+    .diff-base { background: #ffffff; color: var(--ink-2); border: 1px solid var(--line); }
+
+    /* ================= Detailed Calculator ================= */
+    .calc-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 920px) { .calc-grid { grid-template-columns: 1.14fr 0.86fr; align-items: start; } .sticky-receipt { position: sticky; top: 126px; } }
+    .field-block + .field-block { margin-top: 16px; padding-top: 16px; border-top: 1px dashed var(--line); }
+    .field-label { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 800; color: var(--ink); margin-bottom: 8px; }
+    .field-hint { font-size: 12px; font-weight: 600; color: var(--muted); }
+
+    .addon-list { display: grid; gap: 8px; margin-bottom: 9px; }
+    .addon-item {
+      display: flex; align-items: flex-start; justify-content: space-between; gap: 10px;
+      padding: 11px 13px; border: 1.5px solid var(--line); border-radius: 12px;
+      background: var(--surface-soft); cursor: pointer; font-size: 13px; transition: border-color 0.14s ease, background 0.14s ease;
+    }
+    .addon-item:has(input:checked) { border-color: var(--yellow-border); background: var(--yellow-soft); }
+    .addon-item input { width: 17px; height: 17px; accent-color: #ca8a04; flex-shrink: 0; margin-top: 2px; }
+    .addon-left { display: flex; align-items: flex-start; gap: 9px; }
+
+    .receipt {
+      background: #ffffff; border: 2px solid var(--yellow-border); border-radius: var(--r-xl);
+      padding: 22px; box-shadow: var(--shadow-lg);
+    }
+    .receipt-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 700; }
+    .tag-pill {
+      background: var(--yellow-soft); color: var(--amber-text); border: 1px solid var(--yellow-border);
+      padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 800;
+    }
+    .hero-monthly { margin: 10px 0 4px; font-size: 36px; font-weight: 800; letter-spacing: -0.04em; color: var(--ink); font-variant-numeric: tabular-nums; }
+    .hero-monthly-sub { font-size: 13px; color: var(--muted); margin-bottom: 14px; }
+    .r-rows { display: grid; gap: 9px; font-size: 13.5px; border-top: 1px solid var(--line-soft); padding-top: 13px; }
+    .r-row { display: flex; justify-content: space-between; gap: 10px; }
+    .r-row .k { color: var(--muted); }
+    .r-row .v { font-weight: 800; font-variant-numeric: tabular-nums; text-align: right; color: var(--ink); }
+    .r-row.total { margin-top: 6px; padding-top: 13px; border-top: 1.5px dashed var(--yellow-border); font-size: 15.5px; }
+    .r-row.total .k { color: var(--ink); font-weight: 800; }
+    .r-row.total .v { color: #b45309; font-size: 19px; }
+    .receipt-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 15px; }
+    .copy-box {
+      margin-top: 12px; background: var(--surface-soft); border: 1px solid var(--line);
+      border-radius: 11px; padding: 11px 13px; font-size: 12px; color: var(--ink-2);
+      white-space: pre-wrap; line-height: 1.55;
+    }
+
+    /* ================= Internet & TV ================= */
+    .itv-notice {
+      background: var(--blue-bg); color: #1e3a8a; border: 1px solid var(--blue-line);
+      border-radius: var(--r-md); padding: 13px 16px; margin-bottom: 16px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px;
+      font-size: 13.5px; line-height: 1.5;
+    }
+    .itv-spec { background: var(--surface-soft); border: 1px solid var(--line); border-radius: 12px; padding: 13px; display: grid; gap: 8px; font-size: 13px; min-height: 112px; align-content: center; }
+    .itv-spec-row { display: grid; grid-template-columns: 68px 1fr; gap: 8px; align-items: start; }
+    .itv-spec-row .k { color: var(--muted); font-weight: 700; }
+    .itv-spec-row .v { color: var(--ink); font-weight: 800; }
+    .itv-gift {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      background: linear-gradient(135deg, #ecfdf5 0%, #f0fdf4 100%);
+      border: 1.5px solid #bbf7d0; border-radius: 13px;
+      padding: 12px 14px; min-height: 62px;
+    }
+    .itv-gift-left { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+    .itv-gift-label { font-size: 11px; font-weight: 800; color: #059669; letter-spacing: 0.02em; }
+    .itv-gift-sub { font-size: 12px; font-weight: 700; color: #065f46; white-space: nowrap; }
+    .itv-gift-amt { font-size: 20px; font-weight: 900; color: #047857; white-space: nowrap; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+    .itv-note-pill {
+      display: inline-block; margin-top: 6px; padding: 4px 9px; border-radius: 7px;
+      background: #ffffff; color: var(--amber-text); border: 1px solid var(--yellow-border);
+      font-size: 11.5px; font-weight: 800;
+    }
+
+    /* ================= FAQ & Store ================= */
+    .faq-list { display: grid; gap: 10px; }
+    details.faq-item {
+      background: #fff; border: 1px solid rgba(17, 24, 39, 0.07);
+      border-radius: 14px; padding: 15px 17px; box-shadow: var(--shadow-sm);
+    }
+    details.faq-item summary {
+      font-weight: 800; font-size: 14.5px; color: var(--ink); cursor: pointer; list-style: none;
+      display: flex; justify-content: space-between; align-items: center; gap: 10px;
+    }
+    details.faq-item summary::after { content: "+"; font-size: 19px; color: #ca8a04; font-weight: 800; }
+    details.faq-item[open] summary::after { content: "−"; }
+    details.faq-item p { margin: 10px 0 0; font-size: 13.5px; color: var(--ink-2); line-height: 1.65; }
+
+    .store-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+    @media (min-width: 780px) { .store-grid { grid-template-columns: 1.25fr 0.75fr; } }
+    .info-list { display: grid; gap: 12px; font-size: 14px; }
+    .info-item { display: grid; grid-template-columns: 88px 1fr; gap: 8px; align-items: start; }
+    .info-item strong { color: var(--muted); font-weight: 700; }
+    .prep-box {
+      margin-top: 15px; padding: 13px 15px; background: var(--surface-soft);
+      border: 1px solid var(--line); border-radius: 12px; font-size: 13px; color: var(--ink-2); line-height: 1.6;
+    }
+    .store-cta-box {
+      background: linear-gradient(135deg, #fffdf0 0%, #fef9c3 100%);
+      border: 1.5px solid var(--yellow-border); border-radius: var(--r-xl);
+      padding: 24px; display: flex; flex-direction: column; justify-content: center; gap: 11px;
+      box-shadow: var(--shadow-sm);
+    }
+    .store-cta-box h3 { margin: 0; font-size: 20px; font-weight: 800; color: var(--ink); letter-spacing: -0.02em; }
+    .store-cta-box p { margin: 0; font-size: 14px; color: var(--ink-2); line-height: 1.55; }
+
+    .common-box {
+      margin-top: 12px; background: var(--surface-soft); border: 1px solid var(--line);
+      border-radius: 12px; padding: 14px 16px; font-size: 13px; color: var(--ink-2); line-height: 1.75;
+    }
+
+    /* ================= Mobile Sticky Bar & Footer ================= */
+    .mobile-bar {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+      background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      padding: 10px 14px calc(10px + env(safe-area-inset-bottom));
+      display: grid; grid-template-columns: 1fr 1.35fr; gap: 8px;
+      border-top: 1px solid rgba(17, 24, 39, 0.08);
+      box-shadow: 0 -6px 20px rgba(17, 24, 39, 0.06);
+    }
+    @media (min-width: 900px) { .mobile-bar { display: none; } }
+
+    footer {
+      max-width: 1160px; margin: 40px auto 0; padding: 22px 16px;
+      text-align: center; font-size: 12.5px; color: var(--muted); border-top: 1px solid var(--line);
+      line-height: 1.7;
+    }
+    .toast {
+      position: fixed; left: 50%; bottom: 88px; transform: translateX(-50%) translateY(16px);
+      background: var(--ink); color: #fff; padding: 10px 18px; border-radius: 999px;
+      font-size: 13px; font-weight: 700; opacity: 0; pointer-events: none;
+      transition: all 0.2s ease; z-index: 100; box-shadow: var(--shadow-md);
+    }
+    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+    /* ================= Floating Kakao Consultation Button (Desktop Always Visible) ================= */
+    .fab-kakao {
+      position: fixed; right: 24px; bottom: 72px; z-index: 80;
+      display: none; align-items: center; gap: 9px;
+      background: #FEE500; color: #191919;
+      padding: 14px 20px; border-radius: 999px;
+      font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
+      box-shadow: 0 10px 28px rgba(25, 25, 25, 0.18), 0 0 0 1px rgba(25, 25, 25, 0.06);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+    }
+    .fab-kakao:hover {
+      background: #F5DC00;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(25, 25, 25, 0.24), 0 0 0 1px rgba(25, 25, 25, 0.08);
+    }
+    .fab-kakao svg { width: 20px; height: 20px; flex-shrink: 0; }
+    @media (min-width: 900px) { .fab-kakao { display: inline-flex; } }
+
+    /* ================= Carrier Rank Recommendation (Distinct Colors) ================= */
+    .rank-banner {
+      margin: 14px 0 12px;
+      padding: 14px 16px;
+      border-radius: 16px;
+      background: linear-gradient(135deg, #ecfdf5 0%, #f8fafc 100%);
+      border: 1.5px solid #a7f3d0;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 16px;
+      box-shadow: 0 4px 14px rgba(5, 150, 105, 0.08);
+    }
+    .rank-banner-title {
+      font-size: 13.5px; font-weight: 800; color: #065f46; display: flex; align-items: center; gap: 7px; flex-wrap: wrap;
+    }
+    .rank-banner-sub {
+      font-size: 12px; font-weight: 600; color: #047857; margin-top: 2px;
+    }
+    .rank-chips { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+    .rank-chip {
+      display: inline-flex; align-items: center; gap: 5px;
+      padding: 6px 11px; border-radius: 999px; font-size: 12px; font-weight: 800; letter-spacing: -0.01em;
+    }
+    .rank-chip.r1 { background: #059669; color: #fff; box-shadow: 0 2px 8px rgba(5, 150, 105, 0.28); }
+    .rank-badge {
+      display: inline-flex; align-items: center; gap: 4px;
+      padding: 3px 9px; border-radius: 999px; font-size: 11px; font-weight: 900; letter-spacing: -0.01em;
+      white-space: nowrap;
+    }
+    .rank-badge.r1 { background: #059669; color: #fff; box-shadow: 0 2px 6px rgba(5, 150, 105, 0.25); }
+    .cmp-card.is-rank-1 {
+      border: 2.5px solid #10b981 !important;
+      background: linear-gradient(180deg, #f0fdf4 0%, #ffffff 120px) !important;
+      box-shadow: 0 10px 28px rgba(16, 185, 129, 0.14) !important;
+    }
+
+    /* ================= Kids Phone Tab ================= */
+    .kids-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 14px;
+      margin-top: 14px;
+    }
+    .kids-card {
+      background: var(--surface);
+      border: 1.5px solid var(--line);
+      border-radius: 18px;
+      padding: 14px 16px 18px;
+      display: flex; flex-direction: column; gap: 12px;
+      box-shadow: var(--shadow-sm);
+      overflow: hidden;
+    }
+    .kids-img-wrap {
+      margin: -14px -16px 2px;
+      height: 268px;
+      padding: 8px 6px 4px;
+      overflow: hidden;
+      background: #fff;
+      border-bottom: 1px solid var(--line-soft);
+      display: flex; align-items: center; justify-content: center;
+    }
+    .kids-img-wrap img {
+      width: 100%; height: 100%; object-fit: contain; display: block;
+    }
+    .sheet-model-wrap {
+      display: flex; align-items: center; gap: 12px;
+    }
+    .sheet-thumb {
+      width: 58px; height: 58px; border-radius: 12px;
+      object-fit: contain; flex-shrink: 0; padding: 3px;
+      border: 1px solid var(--line); background: #fff;
+    }
+    .model-title { font-size: 15.5px; font-weight: 800; color: var(--ink); display: block; line-height: 1.25; }
+    .kids-card.skt { border-top: 4px solid var(--skt); }
+    .kids-card.kt { border-top: 4px solid var(--kt); }
+    .kids-card.lgu { border-top: 4px solid var(--lg); }
+    .kids-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .kids-carrier {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 12.5px; font-weight: 900; padding: 4px 10px; border-radius: 999px; color: #fff;
+    }
+    .kids-carrier.skt { background: var(--skt); }
+    .kids-carrier.kt { background: var(--kt); }
+    .kids-carrier.lgu { background: var(--lg); }
+    .kids-status {
+      font-size: 11px; font-weight: 800; padding: 3px 8px; border-radius: 999px;
+      background: var(--yellow-soft); color: #854d0e; border: 1px solid var(--yellow-border);
+      white-space: nowrap;
+    }
+    .kids-status.soon {
+      background: #f5f3ff; color: #6d28d9; border-color: #ddd6fe;
+    }
+    .kids-name { font-size: 19px; font-weight: 900; color: var(--ink); letter-spacing: -0.02em; line-height: 1.3; }
+    .kids-sub { font-size: 13px; font-weight: 600; color: var(--muted); margin-top: 2px; }
+    .kids-specs {
+      background: var(--surface-soft); border: 1px solid var(--line-soft);
+      border-radius: 12px; padding: 11px 12px;
+      display: flex; flex-direction: column; gap: 6px; font-size: 12.5px;
+    }
+    .kids-spec-row { display: flex; justify-content: space-between; gap: 8px; }
+    .kids-spec-row span:first-child { color: var(--muted); font-weight: 600; }
+    .kids-spec-row span:last-child { color: var(--ink); font-weight: 800; text-align: right; }
+    .kids-price-box {
+      background: var(--yellow-soft);
+      border: 1.5px solid var(--yellow-border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      display: flex; flex-direction: column; gap: 8px;
+    }
+    .kids-price-box.has-payback {
+      background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%);
+      border: 2px solid #10b981;
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.18);
+    }
+    .kids-price-top {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+    }
+    .kids-price-main { font-size: 16px; font-weight: 800; color: var(--blue); letter-spacing: -0.02em; }
+    .kids-price-box.has-payback .kids-price-main { color: #065f46; font-size: 14px; }
+    .kids-payback {
+      display: inline-flex; align-items: center;
+      padding: 3px 9px; border-radius: 999px;
+      background: #059669; color: #fff;
+      font-size: 11px; font-weight: 900; white-space: nowrap;
+    }
+    .kids-payback-big {
+      font-size: 26px; font-weight: 900; color: #047857;
+      letter-spacing: -0.03em; line-height: 1.15;
+    }
+    .kids-payback-big small {
+      font-size: 13px; font-weight: 800; color: #065f46; margin-left: 5px;
+    }
+    .kids-payback.pending {
+      background: #ede9fe; color: #6d28d9; border: 1px solid #ddd6fe;
+    }
+    .kids-note {
+      margin-top: 14px; padding: 13px 15px; border-radius: 14px;
+      background: var(--yellow-soft); border: 1px solid var(--yellow-border);
+      font-size: 12.5px; color: var(--ink-2); line-height: 1.65;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Bar -->
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a href="#top" class="logo" onclick="switchTab('sheet')">
+        <span class="logo-badge">휴대폰성지</span>
+        <span>직폰 사직점</span>
+      </a>
+      <a class="top-cta" href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener">카톡 1분 견적</a>
+    </div>
+  </header>
+
+  <!-- Compact Hero -->
+  <section class="hero" id="top" style="margin-top:0;">
+    <div class="hero-inner">
+      <div>
+        <div class="hero-kicker">🔥 2026년 12월 22일 특가 시세표 기준</div>
+        <h1>복잡한 휴대폰 가격,<br><span class="hl">바꾸면 월 얼마인지</span> 바로 비교하세요</h1>
+        <p>기종만 고르면 <strong>현금 지원(차비) · 요금제 · 부가서비스 · 결합할인</strong>에 <strong>6개월 후 요금제 하향</strong>까지 반영해 실제 체감 비용을 한눈에 보여 드려요.</p>
+        <div class="hero-actions">
+          <button type="button" onclick="switchTab('calc', 'compare')" class="btn btn-yellow">통신사 이동 비교</button>
+          <button type="button" onclick="switchTab('sheet')" class="btn btn-outline">오늘 특가 시세표</button>
+          <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카톡 1:1 상담</a>
+        </div>
+      </div>
+      <div class="trust-card">
+        <h3>직폰 사직점 안심 체크</h3>
+        <ul class="trust-list">
+          <li><span>✅</span><span><strong>투명한 가격 공개</strong> — 공짜폰(0원)·현금 지원(마이너스) 조건 그대로 표기</span></li>
+          <li><span>✅</span><span><strong>인터넷·TV 동시 혜택</strong> — 함께 진행 시 3사 모두 <strong>지원금 총 80만 원</strong></span></li>
+          <li><span>✅</span><span><strong>초역세권 무료 주차</strong> — 종합운동장역 5번 출구 앞 · 레이카운티 2단지</span></li>
+        </ul>
+        <div class="trust-links">
+          <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener">📋 가입 조건 · 부가 안내</a>
+          <a href="https://ictmarket.or.kr:8443/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000198990&YN=1" target="_blank" rel="noopener">🛡️ 사전승낙서 확인</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Single Clean 5-Tab Bar -->
+  <div class="tab-bar-wrap" id="tabBarAnchor">
+    <div class="tab-bar">
+      <button class="tab-btn active" data-tab="sheet" onclick="switchTab('sheet')">📋 시세표</button>
+      <button class="tab-btn" data-tab="calc" onclick="switchTab('calc')">⚖️ 비교 · 계산</button>
+      <button class="tab-btn" data-tab="kids" onclick="switchTab('kids')">🧒 키즈폰</button>
+      <button class="tab-btn" data-tab="itv" onclick="switchTab('itv')">📺 인터넷 · TV</button>
+      <button class="tab-btn" data-tab="info" onclick="switchTab('info')">📍 조건 · 매장</button>
+    </div>
+  </div>
+
+  <main class="container">
+
+    <!-- ================= TAB 1: 시세표 ================= -->
+    <div class="tab-panel active" id="panel-sheet">
+      <section id="best-deals">
+        <div class="sec-head">
+          <div>
+            <h2>🔥 오늘 고객들이 가장 많이 찾는 특가 TOP 3</h2>
+            <p>카드를 누르면 통신사 이동 비교기에 바로 불러와져요.</p>
+          </div>
+        </div>
+        <div class="best-grid">
+          <div class="best-item" onclick="pickModel('s25')">
+            <div>
+              <span class="best-tag">최대 지원</span>
+              <div class="best-name">갤럭시 S25</div>
+              <div class="best-desc">KT 번호이동 기준</div>
+            </div>
+            <div class="best-price mono">-80만<small>현금 지원(차비)</small></div>
+          </div>
+          <div class="best-item" onclick="pickModel('s26')">
+            <div>
+              <span class="best-tag">인기 신상</span>
+              <div class="best-name">갤럭시 S26</div>
+              <div class="best-desc">LG U+ 번호이동 기준</div>
+            </div>
+            <div class="best-price mono">-65만<small>현금 지원(차비)</small></div>
+          </div>
+          <div class="best-item" onclick="pickModel('ip17a')">
+            <div>
+              <span class="best-tag">아이폰 특가</span>
+              <div class="best-name">아이폰 17 Air</div>
+              <div class="best-desc">SKT 번호이동 기준</div>
+            </div>
+            <div class="best-price mono">-30만<small>현금 지원(차비)</small></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="price-sheet">
+        <div class="sec-head">
+          <div>
+            <h2>📋 직폰 사직점 12월 22일 특가 시세표</h2>
+            <p>표기: <strong>번호이동 / 기기변경</strong> (단위: 만 원)</p>
+          </div>
+          <div class="chips" id="sheetFilter">
+            <button class="chip active" data-cat="all">전체</button>
+            <button class="chip" data-cat="s26">갤럭시 S26</button>
+            <button class="chip" data-cat="fold">폴더블</button>
+            <button class="chip" data-cat="iphone">아이폰 18·17</button>
+            <button class="chip" data-cat="s25">S25 시리즈</button>
+          </div>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <div class="sheet-tools">
+            <div class="legend">
+              <span><b style="color:var(--green);">초록 -숫자</b> 현금 지원(차비)</span>
+              <span><b style="color:var(--blue);">파랑 0</b> 기기값 0원(공짜폰)</span>
+              <span><b>검정 숫자</b> 고객 부담 기기값</span>
+            </div>
+            <div class="search-box">
+              <input type="text" id="sheetSearch" placeholder="기종 검색 (예: S26, 아이폰, 플립)" />
+            </div>
+          </div>
+
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>모델명</th>
+                  <th>SKT (이동 / 기변)</th>
+                  <th>KT (이동 / 기변)</th>
+                  <th>LG U+ (이동 / 기변)</th>
+                  <th>비교 · 계산</th>
+                </tr>
+              </thead>
+              <tbody id="priceSheetBody"></tbody>
+            </table>
+          </div>
+          <div class="notice-bar">
+            <span>※ 당일 재고·정책 변동 시 가격이 달라질 수 있습니다. ‘선약’ 표기 모델은 선택약정 25% 기준입니다.</span>
+            <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener">가입 조건 · 부가서비스 상세 보기 →</a>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 2: 비교 · 계산 ================= -->
+    <div class="tab-panel" id="panel-calc">
+      <section id="compare" style="margin-top:20px;">
+        <div class="sec-head">
+          <div>
+            <h2>⚖️ 3사 비교 · 월 요금 계산기</h2>
+            <p>위에서 기종과 현재 통신사만 고르면, SKT · KT · LG U+ 카드 안에서 부가서비스 해제·결합·월 요금까지 바로 계산됩니다.</p>
+          </div>
+          <button class="chip" onclick="resetUnified()">초기화</button>
+        </div>
+
+        <div class="tip-bar">
+          💡 <strong>6개월 후 최저 하향 요금제 자동 반영 (위약금 없음):</strong>
+          <strong>SKT 45,000원</strong> · <strong>KT 50,000원</strong> · <strong>LG U+ 47,000원</strong>
+          <span style="color:var(--red);font-weight:800;margin-left:4px;">※ 미만 하향 시 통신사 위약금 발생</span>
+        </div>
+
+        <div class="cmp-controls">
+          <div class="cmp-field">
+            <label for="cmpModelSelect">기종 선택 (12/22 시세 자동 적용)</label>
+            <select id="cmpModelSelect"></select>
+          </div>
+          <div class="cmp-field">
+            <label>현재 사용 중인 통신사</label>
+            <div class="seg-3" id="cmpCurrentSeg">
+              <button data-carrier="SKT" class="active">SKT</button>
+              <button data-carrier="KT">KT</button>
+              <button data-carrier="LGU+">LG U+</button>
+            </div>
+          </div>
+          <div class="cmp-field">
+            <label>6개월 후 요금제 (자동 고정)</label>
+            <div style="background:var(--yellow-soft);border:1.5px solid var(--yellow-border);border-radius:11px;padding:9px 11px;font-size:12.5px;font-weight:800;color:var(--amber-text);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">
+              SK 4.5만 · KT 5만 · LG 4.7만
+            </div>
+          </div>
+          <div class="cmp-field">
+            <label>단말기 납부 방식</label>
+            <select id="cmpMonthsSelect">
+              <option value="0" selected>현금 완납 (이자 0원)</option>
+              <option value="24">24개월 할부 (연 5.9%)</option>
+              <option value="36">36개월 할부 (연 5.9%)</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="cmpRankBanner"></div>
+        <div class="cmp-grid" id="cmpGrid"></div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 3: 인터넷 · TV ================= -->
+    <div class="tab-panel" id="panel-itv">
+      <section id="internet-tv">
+        <div class="sec-head">
+          <div>
+            <h2>📺 인터넷 · TV 결합 견적 비교</h2>
+            <p>휴대폰과 함께 진행하시면 지원금 80만 원을 추가로 챙기실 수 있어요.</p>
+          </div>
+        </div>
+
+        <div class="itv-notice">
+          <span>✅ <strong>1년 유지 조건 안내:</strong> 아래 요금은 지원금 수령을 위한 <strong>설치일 기준 1년 유지 요금</strong>이며, 1년 이후에는 가장 낮은 상품 포함 <strong>아무 상품으로나 하향 가능</strong>합니다.</span>
+          <span style="background:var(--yellow);color:var(--ink);padding:5px 11px;border-radius:999px;font-weight:800;font-size:12px;">3사 모두 지원금 총 80만 원</span>
+        </div>
+
+        <div class="cmp-grid" id="itvGrid"></div>
+        <div class="common-box" style="margin-top:16px;border-color:var(--yellow-border);background:var(--yellow-soft);color:var(--amber-text);">
+          <strong style="color:var(--ink);">⚠️ 지원금 변동 · 유의사항</strong><br>
+          • <strong>1기가 미가용 및 500M 상품 가입 시</strong>: 지원금 <strong>15만 원 축소</strong><br>
+          • <strong>LG 스마트홈 미가입 시</strong>: 지원금 <strong>20만 원 축소</strong>
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 3: 키즈폰 ================= -->
+    <div class="tab-panel" id="panel-kids">
+      <section id="kids-section" style="margin-top:20px;">
+        <div class="sec-head">
+          <div>
+            <h2>🧒 통신 3사 키즈폰 라인업</h2>
+            <p>SKT · KT · LG U+ 인기 키즈폰을 한눈에 모아 봤어요. 실구매가·사은품 구성·당일 재고는 카톡으로 바로 확인해 드려요!</p>
+          </div>
+        </div>
+
+        <div class="kids-grid">
+          <!-- SKT 파이리 -->
+          <div class="kids-card skt">
+            <div class="kids-img-wrap"><img src="img/kids-pairi.jpg?v=4" alt="SKT ZEM폰 포켓몬 파이리 에디션" loading="lazy" /></div>
+            <div class="kids-top">
+              <span class="kids-carrier skt">SKT</span>
+            </div>
+            <div>
+              <div class="kids-name">포켓몬 파이리 에디션</div>
+              <div class="kids-sub">ZEM폰 · 갤럭시 A18 LTE 기반</div>
+            </div>
+            <div class="kids-price-box has-payback" style="background:linear-gradient(135deg,#fff1f2,#ffe4e6);border-color:#fda4af;">
+              <div class="kids-price-top">
+                <span class="kids-price-main" style="color:#be123c;">기기값 0원</span>
+                <span class="kids-payback" style="background:#e11d48;color:#fff;">선택약정 25%</span>
+              </div>
+              <div class="kids-payback-big" style="color:#9f1239;">월 19,500원<small style="color:#be123c;">실 요금 (월 6,500원 할인)</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>월요금</span><span>ZEM 플랜 베스트 (26,000원)</span></div>
+              <div class="kids-spec-row"><span>조건</span><span>신규 개통 · 파손 보험 가입</span></div>
+              <div class="kids-spec-row"><span>구성품</span><span>전용 케이스 · 신발주머니 · 스트랩 · 도감 필통 · 몬스터볼 네임택</span></div>
+              <div class="kids-spec-row"><span>기종</span><span>갤럭시 A18 LTE</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">파이리 문의하기</a>
+          </div>
+
+          <!-- KT 산리오캐릭터즈 -->
+          <div class="kids-card kt">
+            <div class="kids-img-wrap"><img src="img/kids-sanrio.jpg?v=4" alt="KT 산리오캐릭터즈 키즈폰" loading="lazy" /></div>
+            <div class="kids-top">
+              <span class="kids-carrier kt">KT</span>
+            </div>
+            <div>
+              <div class="kids-name">산리오캐릭터즈</div>
+              <div class="kids-sub">KT 키즈폰 인기 에디션</div>
+            </div>
+            <div class="kids-price-box has-payback">
+              <div class="kids-price-top">
+                <span class="kids-price-main">기기값 0원</span>
+                <span class="kids-payback">현금 지원</span>
+              </div>
+              <div class="kids-payback-big">+30만원<small>차비 지급</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>월요금</span><span>키즈 28 (28,000원)</span></div>
+              <div class="kids-spec-row"><span>조건</span><span>신규 개통 · 파손 보험 가입 · 결합 가능 필수</span></div>
+              <div class="kids-spec-row"><span>구성품</span><span>케이스 2종 · 스트랩 · 강화유리/필름 · 스마트톡 · NFC 안심밴드 · 키링</span></div>
+              <div class="kids-spec-row"><span>테마</span><span>산리오캐릭터즈</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">산리오 문의하기</a>
+          </div>
+
+          <!-- LG 무너폰2 -->
+          <div class="kids-card lgu">
+            <div class="kids-img-wrap"><img src="img/kids-mooner2.jpg?v=4" alt="LG U+ 무너폰2" loading="lazy" /></div>
+            <div class="kids-top">
+              <span class="kids-carrier lgu">LG U+</span>
+            </div>
+            <div>
+              <div class="kids-name">무너폰2</div>
+              <div class="kids-sub">LG U+ 무너 에디션2</div>
+            </div>
+            <div class="kids-price-box has-payback">
+              <div class="kids-price-top">
+                <span class="kids-price-main">기기값 0원</span>
+                <span class="kids-payback">최대 현금 지원</span>
+              </div>
+              <div class="kids-payback-big">+50만원<small>차비 지급</small></div>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>월요금</span><span>키즈 22 (22,000원)</span></div>
+              <div class="kids-spec-row"><span>조건</span><span>신규 개통 · 파손 보험 가입 · 결합 가능 필수</span></div>
+              <div class="kids-spec-row"><span>구성품</span><span>키즈 골전도 에어 이어폰 · 무너 파우치 · 케이스 · 넥스트랩 · 스티커 · 필름</span></div>
+              <div class="kids-spec-row"><span>테마</span><span>무너 에디션2</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">무너폰2 문의하기</a>
+          </div>
+
+          <!-- LG 무너폰3 -->
+          <div class="kids-card lgu">
+            <div class="kids-img-wrap"><img src="img/kids-mooner3.jpg?v=4" alt="LG U+ 무너폰3" loading="lazy" /></div>
+            <div class="kids-top">
+              <span class="kids-carrier lgu">LG U+</span>
+              <span class="kids-status soon">12/23 출시 예정</span>
+            </div>
+            <div>
+              <div class="kids-name">무너폰3</div>
+              <div class="kids-sub">무너 에디션3 · 갤럭시 A17 LTE</div>
+            </div>
+            <div class="kids-price-box">
+              <span class="kids-price-main">기기값 0원</span>
+              <span class="kids-payback pending">혜택 미정</span>
+            </div>
+            <div class="kids-specs">
+              <div class="kids-spec-row"><span>월요금</span><span>키즈 22 (22,000원)</span></div>
+              <div class="kids-spec-row"><span>조건</span><span>신규 개통 · 파손 보험 가입 · 결합 가능 필수</span></div>
+              <div class="kids-spec-row"><span>구성품</span><span>18인치 캐리어 · 네임택 · 키링 · 스티커 등 무너 굿즈</span></div>
+              <div class="kids-spec-row"><span>출고가</span><span>352,000원</span></div>
+            </div>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">무너폰3 문의하기</a>
+          </div>
+        </div>
+
+        <div class="kids-note">
+          💡 <strong>키즈폰 안내</strong><br>
+          • 모든 키즈폰은 <strong>신규 개통 · 파손 보험 가입 조건</strong> 기준이며, <strong>KT · LG U+는 결합 가능 조건</strong>이 필요합니다.<br>
+          • 무너폰3는 혜택 미정(출시일 전후 확정 예정)이며, 출고가 352,000원은 LG U+ 공식 세일즈 가이드(2026-12-16) 기준입니다.
+        </div>
+      </section>
+    </div>
+
+    <!-- ================= TAB 4: 조건 · 매장 ================= -->
+    <div class="tab-panel" id="panel-info">
+      <section id="addons-table">
+        <div class="sec-head">
+          <div>
+            <h2>🧾 통신사별 부가서비스 · 선택 조건 안내</h2>
+            <p>시세표 가격은 아래 조건이 반영된 기준입니다. 모든 항목은 <strong>필수 X · 선택 가입 가능</strong>하며, 미가입 시 해당 추가금이 발생해요.</p>
+          </div>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>통신사</th>
+                  <th>항목</th>
+                  <th>구분</th>
+                  <th>월 청구금</th>
+                  <th>유지 기간</th>
+                  <th>미가입 추가금</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td style="font-weight:800;">마이스마트콜3</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td class="mono">3,500원</td><td>M+1 (2개월 · 총 7,000원)</td><td class="mono" style="font-weight:700;">3만 원</td></tr>
+                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+1 (2개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
+                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--skt);">SKT</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
+
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td style="font-weight:800;">필수팩</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td class="mono">9,900원</td><td>M+4 (5개월 · 총 49,500원)</td><td class="mono" style="font-weight:700;">6만 원</td></tr>
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+3 (4개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>콴다 프리미엄</td><td><span class="tag-norec">미추천</span></td><td class="mono">18,500원</td><td>M+5 (6개월 · 총 111,000원)</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--kt);">KT</strong></td><td>웅진 프리드</td><td><span class="tag-norec">미추천</span></td><td class="mono">59,800원</td><td>13회 납부 후 해지 (전액 캐쉬백)</td><td class="mono">10만 원</td></tr>
+
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td style="font-weight:800;">파손 보험</td><td><span class="p-neg" style="font-size:11.5px;">가입 추천</span></td><td>기종별 상이</td><td>M+3 (4개월)</td><td class="mono" style="font-weight:700;">5만 원</td></tr>
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>교보문고SAM + 구글 원 패키지</td><td><span class="tag-norec">미추천</span></td><td class="mono">16,500원</td><td>M+3 (4개월 · 총 66,000원)</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>V컬러링 음악 감상 + 벨링 콘텐츠팩</td><td><span class="tag-norec">미추천</span></td><td class="mono">15,400원</td><td>M+3 (4개월 · 총 61,600원)</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>스마트 워치 동시 가입</td><td><span class="tag-norec">미추천</span></td><td class="mono">무료</td><td>185일</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>00700 국제전화</td><td><span class="tag-norec">미추천</span></td><td class="mono">11,000원</td><td>185일</td><td class="mono">5만 원</td></tr>
+                <tr><td><strong style="color:var(--lg);">LG U+</strong></td><td>소노U라이프</td><td><span class="tag-norec">미추천</span></td><td class="mono">88,000원</td><td>19회 납부 후 해지 (전액 캐쉬백)</td><td class="mono">10만 원</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="notice-bar">
+            <span>※ 요금제 유지기간은 공통지원금 / 선택약정 모두 <strong>186일</strong> 기준입니다. 현금완납 또는 할부 개통(연 5.9% 이자) 선택 가능.</span>
+          </div>
+        </div>
+      </section>
+
+      <section id="faq">
+        <div class="sec-head">
+          <div>
+            <h2>❓ 처음 오시는 분들이 자주 묻는 질문</h2>
+            <p>헷갈리는 휴대폰 용어, 10초 만에 정리해 드릴게요.</p>
+          </div>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>시세표에 ‘-65’처럼 마이너스(-)는 무슨 뜻인가요?</summary>
+            <p>단말기 기기값이 <strong>0원</strong>일 뿐만 아니라, 개통 조건 충족 시 <strong>65만 원을 현금으로 지원(차비/페이백)</strong>해 드린다는 뜻이에요. 예를 들어 <strong>0</strong>은 기기값 0원(공짜폰), <strong>29</strong>는 고객님이 29만 원을 부담하시는 조건입니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary>‘번호이동’과 ‘기기변경’이 어떻게 다른가요?</summary>
+            <p><strong>번호이동</strong>은 쓰던 전화번호는 그대로 두고 통신사만 옮기는 것(예: SKT→KT)이고, <strong>기기변경</strong>은 쓰던 통신사는 유지하면서 휴대폰만 바꾸는 것이에요. 비교 탭에서 24개월 총비용을 나란히 비교해 보시면 가장 정확합니다.</p>
+          </details>
+          <details class="faq-item">
+            <summary>비싼 요금제랑 부가서비스는 계속 유지해야 하나요?</summary>
+            <p>아니요! <strong>6개월 유지 후</strong> 아래 최저 요금제까지는 위약금 없이 하향하실 수 있습니다.<br>
+            • <strong>SKT</strong>: 109,000원 → <strong>45,000원</strong>까지 가능<br>
+            • <strong>KT</strong>: 120,000원 → <strong>50,000원</strong>까지 가능<br>
+            • <strong>LG U+</strong>: 125,000원 → <strong>47,000원</strong>까지 가능<br>
+            <span style="color:var(--red);font-weight:700;">※ 이 금액 미만으로 하향 시 통신사 위약금이 발생합니다.</span></p>
+          </details>
+          <details class="faq-item">
+            <summary>‘공통지원금’과 ‘선택약정 25%(선약)’ 중 뭐가 유리한가요?</summary>
+            <p>시세표의 대부분 특가는 <strong>공통지원금</strong> 기준이며, <strong>아이폰 18 Pro Max</strong>처럼 ‘선약’이 표시된 모델은 <strong>매월 요금에서 25% 할인</strong>받는 선택약정 기준입니다.</p>
+          </details>
+        </div>
+      </section>
+
+      <section id="store-info">
+        <div class="sec-head">
+          <div>
+            <h2>📍 직폰 사직점 오시는 길 · 공식 안내</h2>
+            <p>방문 전 카카오톡으로 재고와 당일 조건을 1분 만에 확인하실 수 있어요.</p>
+          </div>
+        </div>
+
+        <div class="store-grid">
+          <div class="card">
+            <div class="info-list">
+              <div class="info-item"><strong>매장명</strong><span>직폰 사직점 (휴대폰성지)</span></div>
+              <div class="info-item"><strong>주소</strong><span>부산 연제구 아시아드대로 39, 1층</span></div>
+              <div class="info-item"><strong>지하철</strong><span>3호선 종합운동장역 5번 출구 바로 앞</span></div>
+              <div class="info-item"><strong>주차 안내</strong><span>레이카운티 2단지 상가 주차장 무료<br><span style="color:var(--muted);font-size:13px;">(입구: 거제래미안 부동산 ~ 제제아트스쿨 사이)</span></span></div>
+              <div class="info-item"><strong>영업시간</strong><span>평일·토요일 10:00 ~ 20:00 / 일요일 10:00 ~ 19:00</span></div>
+              <div class="info-item"><strong>전화 / 문자</strong><span><a href="tel:010-4380-2226" style="color:var(--blue);font-weight:800;">010-4380-2226</a></span></div>
+              <div class="info-item"><strong>카톡 채널</strong><span><a href="https://pf.kakao.com/_ZVTRX/friend" target="_blank" rel="noopener" style="font-weight:800;text-decoration:underline;">직폰 사직점 채널 추가 · 문의</a></span></div>
+              <div class="info-item"><strong>가입 조건</strong><span><a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener" style="color:var(--blue);font-weight:800;text-decoration:underline;">가입 조건 및 부가서비스 상세 안내</a></span></div>
+              <div class="info-item"><strong>사전승낙서</strong><span><a href="https://ictmarket.or.kr:8443/precon/pop_CertIcon.do?PRECON_REQ_ID=PRE0000198990&YN=1" target="_blank" rel="noopener" style="color:var(--green);font-weight:800;text-decoration:underline;">ICT마켓 사전승낙서 조회 (PRE0000198990)</a></span></div>
+            </div>
+
+            <div class="prep-box">
+              <strong>🎒 방문 전 준비하시면 빨라요!</strong><br>
+              ① 본인 신분증 (주민등록증·운전면허증) &nbsp;·&nbsp; ② 사용 중인 휴대폰 &nbsp;·&nbsp; ③ 현재 통신사 · 가족결합 여부
+            </div>
+
+            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:13px;">
+              <a class="btn btn-outline" style="padding:10px 14px;font-size:13px;" href="https://map.naver.com/p/search/%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%95%84%EC%8B%9C%EC%95%84%EB%93%9C%EB%8C%80%EB%A1%9C%2039" target="_blank" rel="noopener">네이버 지도 열기</a>
+              <a class="btn btn-outline" style="padding:10px 14px;font-size:13px;" href="https://map.kakao.com/?q=%EB%B6%80%EC%82%B0%20%EC%97%B0%EC%A0%9C%EA%B5%AC%20%EC%95%84%EC%8B%9C%EC%95%84%EB%93%9C%EB%8C%80%EB%A1%9C%2039" target="_blank" rel="noopener">카카오맵 열기</a>
+            </div>
+          </div>
+
+          <div class="store-cta-box">
+            <h3>계산하신 견적 그대로<br>카톡으로 보내 주세요!</h3>
+            <p><strong>‘견적 문구 복사’</strong> 후 카톡에 붙여 넣으시면 당일 재고·최저 조건과 <strong>인터넷·TV 80만 원 동시 혜택</strong>까지 한 번에 확인해 드려요.</p>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카카오톡 1:1 상담 열기</a>
+            <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener" class="btn btn-outline">가입 조건 · 부가서비스 보기</a>
+            <a href="tel:010-4380-2226" class="btn btn-outline">010-4380-2226 전화 걸기</a>
+          </div>
+        </div>
+
+      </section>
+    </div>
+
+  </main>
+
+  <footer>
+    <strong>직폰 사직점</strong> · 부산 연제구 아시아드대로 39, 1층 · 전화/문자 010-4380-2226<br>
+    시세표 기준일: 2026년 12월 22일 · 최종 개통 조건은 매장 안내 및 <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener" style="text-decoration:underline;font-weight:700;">가입 조건 안내</a>를 확인해 주세요.
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="tel:010-4380-2226" class="btn btn-outline">전화 상담</a>
+    <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카톡 상담하기</a>
+  </div>
+
+  <a class="fab-kakao" href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" aria-label="카톡 상담하기">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.36 4.71 6.77l-1.08 3.96a.45.45 0 0 0 .68.49l4.74-3.13c.31.02.63.04.95.04 5.52 0 10-3.58 10-8.13C22 6.58 17.52 3 12 3Z"/></svg>
+    <span>카톡 상담하기</span>
+  </a>
+
+  <div class="toast" id="toast">복사되었습니다!</div>
+
+  <script>
+    const PRICE_SHEET = [
+      { id: 's26',   cat: 's26',    name: '갤럭시 S26',           defaultMode: 'gongsi', prices: { SKT: { mnp: -25, chg: -10 }, KT: { mnp: -50, chg: -30 }, 'LGU+': { mnp: -65, chg: -40 } } },
+      { id: 's26p',  cat: 's26',    name: '갤럭시 S26+',          defaultMode: 'gongsi', prices: { SKT: { mnp: -5,  chg: 9   }, KT: { mnp: -20, chg: 9   }, 'LGU+': { mnp: -45, chg: -10 } } },
+      { id: 's26u',  cat: 's26',    name: '갤럭시 S26 울트라',     defaultMode: 'gongsi', prices: { SKT: { mnp: 35,  chg: 45  }, KT: { mnp: 15,  chg: 45  }, 'LGU+': { mnp: -10, chg: 25  } } },
+
+      { id: 'flip8', cat: 'fold',   name: '갤럭시 Z 플립8',       defaultMode: 'gongsi', prices: { SKT: { mnp: 15,  chg: 29  }, KT: { mnp: 15,  chg: 25  }, 'LGU+': { mnp: -10, chg: 0   } } },
+      { id: 'fold8', cat: 'fold',   name: '갤럭시 Z 폴드8',       defaultMode: 'gongsi', prices: { SKT: { mnp: 85,  chg: 75  }, KT: { mnp: 65,  chg: 79  }, 'LGU+': { mnp: 55,  chg: 55  } } },
+      { id: 'fold8u',cat: 'fold',   name: '갤럭시 Z 폴드8 울트라', defaultMode: 'gongsi', prices: { SKT: { mnp: 105, chg: 119 }, KT: { mnp: 105, chg: 115 }, 'LGU+': { mnp: 85,  chg: 95  } } },
+
+      { id: 'ip18p', cat: 'iphone', name: '아이폰 18 Pro',        defaultMode: 'gongsi', prices: { SKT: { mnp: 75,  chg: 95  }, KT: { mnp: 45,  chg: 69  }, 'LGU+': { mnp: 39,  chg: 59  } } },
+      { id: 'ip18pm',cat: 'iphone', name: '아이폰 18 Pro Max',    defaultMode: 'sunyak', prices: { SKT: { mnp: 155, chg: 145 }, KT: { mnp: 115, chg: 135 }, 'LGU+': { mnp: 105, chg: 125 } }, badge: '선약' },
+      { id: 'duo',   cat: 'iphone', name: '아이폰 Duo',           defaultMode: 'gongsi', prices: { SKT: { mnp: 235, chg: 235 }, KT: { mnp: 215, chg: 225 }, 'LGU+': { mnp: 225, chg: 225 } } },
+      { id: 'ip17',  cat: 'iphone', name: '아이폰 17',            defaultMode: 'gongsi', prices: { SKT: { mnp: 39,  chg: 29  }, KT: { mnp: 5,   chg: 19  }, 'LGU+': { mnp: -10, chg: 35  } } },
+      { id: 'ip17a', cat: 'iphone', name: '아이폰 17 Air',        defaultMode: 'gongsi', prices: { SKT: { mnp: -30, chg: -20 }, KT: { mnp: -25, chg: -5  }, 'LGU+': { mnp: 5,   chg: 45  } } },
+      { id: 'ip17p', cat: 'iphone', name: '아이폰 17 Pro',        defaultMode: 'gongsi', prices: { SKT: { mnp: 75,  chg: 69  }, KT: { mnp: 39,  chg: 49  }, 'LGU+': { mnp: 25,  chg: 65  } } },
+
+      { id: 's25',   cat: 's25',    name: '갤럭시 S25',           defaultMode: 'gongsi', prices: { SKT: { mnp: -20, chg: -15 }, KT: { mnp: -80, chg: -50 }, 'LGU+': { mnp: -55, chg: -50 } } },
+      { id: 's25p',  cat: 's25',    name: '갤럭시 S25+',          defaultMode: 'gongsi', prices: { SKT: { mnp: 9,   chg: 9   }, KT: { mnp: -65, chg: -40 }, 'LGU+': { mnp: -40, chg: -35 } } },
+      { id: 's25u',  cat: 's25',    name: '갤럭시 S25 울트라',     defaultMode: 'gongsi', prices: { SKT: { mnp: 39,  chg: 39  }, KT: { mnp: -35, chg: -10 }, 'LGU+': null } }
+    ];
+
+    const PLANS = {
+      'SKT': [
+        { id: 'sk_129', name: '베스트 Max (무제한 · 129,000원)', price: 129000 },
+        { id: 'sk_119', name: '베스트 Pro (무제한 · 119,000원)', price: 119000 },
+        { id: 'sk_109', name: '베스트 109 (무제한 · 109,000원)', price: 109000 },
+        { id: 'sk_99',  name: '베스트 99 (무제한 · 99,000원)',   price: 99000 },
+        { id: 'sk_89',  name: '베스트 89 (무제한 · 89,000원)',   price: 89000 },
+        { id: 'sk_79',  name: '라이트 79 (250GB · 79,000원)',    price: 79000 },
+        { id: 'sk_69',  name: '라이트 69 (110GB · 69,000원)',    price: 69000 },
+        { id: 'sk_59',  name: '라이트 59 (24GB · 59,000원)',     price: 59000 },
+        { id: 'sk_55',  name: '라이트 55 (15GB · 55,000원)',     price: 55000 },
+        { id: 'sk_49',  name: '라이트 49 (11GB · 49,000원)',     price: 49000 },
+        { id: 'sk_45',  name: '라이트 45 (최저 · 45,000원)',     price: 45000 },
+        { id: 'sk_39',  name: '라이트 39 (6GB · 39,000원)',      price: 39000 }
+      ],
+      'KT': [
+        { id: 'kt_130',    name: '초이스 130 (무제한 · 130,000원)', price: 130000 },
+        { id: 'kt_double', name: '초이스 더블 (무제한 · 120,000원)', price: 120000 },
+        { id: 'kt_110',    name: '초이스 110 (무제한 · 110,000원)', price: 110000 },
+        { id: 'kt_100',    name: '베이직 100 (무제한 · 100,000원)', price: 100000 },
+        { id: 'kt_90',     name: '초이스 90 (무제한 · 90,000원)',   price: 90000 },
+        { id: 'kt_80',     name: '베이직 80 (무제한 · 80,000원)',   price: 80000 },
+        { id: 'kt_69',     name: '베이직 110GB (69,000원)',         price: 69000 },
+        { id: 'kt_63',     name: '베이직 50GB (63,000원)',          price: 63000 },
+        { id: 'kt_55',     name: '베이직 14GB (55,000원)',          price: 55000 },
+        { id: 'kt_50',     name: '베이직 10GB (최저 · 50,000원)',   price: 50000 },
+        { id: 'kt_33',     name: '베이직 1.4GB (33,000원)',         price: 33000 }
+      ],
+      'LGU+': [
+        { id: 'lg_130', name: '플러스플랜 130 (무제한 · 130,000원)', price: 130000 },
+        { id: 'lg_125', name: '플러스플랜 125 (무제한 · 125,000원)', price: 125000 },
+        { id: 'lg_115', name: '플러스플랜 115 (무제한 · 115,000원)', price: 115000 },
+        { id: 'lg_105', name: '플러스플랜 105 (무제한 · 105,000원)', price: 105000 },
+        { id: 'lg_95',  name: '플러스플랜 95 (무제한 · 95,000원)',   price: 95000 },
+        { id: 'lg_85',  name: '데이터플랜 MAX (무제한 · 85,000원)',  price: 85000 },
+        { id: 'lg_75',  name: '데이터플랜 150GB (75,000원)',          price: 75000 },
+        { id: 'lg_70',  name: '데이터플랜 125GB (70,000원)',          price: 70000 },
+        { id: 'lg_59',  name: '데이터플랜 24GB (59,000원)',           price: 59000 },
+        { id: 'lg_55',  name: '데이터플랜 14GB (55,000원)',           price: 55000 },
+        { id: 'lg_47',  name: '데이터플랜 47 (최저 · 47,000원)',      price: 47000 },
+        { id: 'lg_33',  name: '데이터플랜 1.5GB (33,000원)',          price: 33000 }
+      ]
+    };
+
+    const BUNDLES = {
+      'SKT': [
+        { id: 'none', name: '결합 없음 (0원)', dc: 0 },
+        { id: 'sk_fam1', name: '요즘가족결합 · 1인 (-3,500원)', dc: 3500 },
+        { id: 'sk_fam2', name: '요즘가족결합 · 2인 균등 (-3,500원)', dc: 3500 },
+        { id: 'sk_fam3', name: '요즘가족결합 · 3인 균등 (-6,000원)', dc: 6000 },
+        { id: 'sk_fam4', name: '요즘가족결합 · 4인 균등 (-6,000원)', dc: 6000 },
+        { id: 'sk_fam5', name: '요즘가족결합 · 5인 균등 (-4,800원)', dc: 4800 },
+        { id: 'sk_mob2', name: '휴대폰만 결합 · 2인 균등 (-3,000원)', dc: 3000 },
+        { id: 'sk_mob3', name: '휴대폰만 결합 · 3인 균등 (-5,000원)', dc: 5000 },
+        { id: 'sk_mob4', name: '휴대폰만 결합 · 4인 균등 (-5,000원)', dc: 5000 },
+        { id: 'sk_old20', name: '온가족할인 · 20년↑ (기존만 · 10%)', dc: 0, pct: 0.10 },
+        { id: 'sk_old30', name: '온가족할인 · 30년↑ (기존만 · 30%)', dc: 0, pct: 0.30 }
+      ],
+      'KT': [
+        { id: 'none', name: '결합 없음 (0원)', dc: 0 },
+        { id: 'kt_tot1a', name: '총액결합 · 1인 (64,900원↑ · -5,500원)', dc: 5500, lowDc: 0 },
+        { id: 'kt_tot1b', name: '총액결합 · 1인 (108,900원↑ · -16,610원)', dc: 16610, lowDc: 0 },
+        { id: 'kt_tot2a', name: '총액결합 · 2인 균등 (108,900원↑ · -8,305원)', dc: 8305 },
+        { id: 'kt_tot2b', name: '총액결합 · 2인 균등 (141,900원↑ · -11,055원)', dc: 11055 },
+        { id: 'kt_tot3', name: '총액결합 · 3인 균등 (174,900원↑ · -9,203원)', dc: 9203 },
+        { id: 'kt_tot4', name: '총액결합 · 4인 균등 (174,900원↑ · -6,903원)', dc: 6903 },
+        { id: 'kt_prem', name: '프리미엄 가족결합 (2번째 회선~ · 25%)', dc: 0, pct: 0.25 },
+        { id: 'kt_single', name: '프리미엄 싱글결합 (1인 · 모바일 25%)', dc: 0, pct: 0.25 }
+      ],
+      'LGU+': [
+        { id: 'none', name: '결합 없음 (0원)', dc: 0 },
+        { id: 'lg_easy2_hi', name: '참쉬운 · 2인 균등 (-4,400원 → 하향 -2,200원)', dc: 4400, lowDc: 2200 },
+        { id: 'lg_easy3_hi', name: '참쉬운 · 3인 균등 (-6,600원 → 하향 -3,300원)', dc: 6600, lowDc: 3300 },
+        { id: 'lg_easy4_hi', name: '참쉬운 · 4인+ 균등 (-8,800원 → 하향 -4,400원)', dc: 8800, lowDc: 4400 },
+        { id: 'lg_tog2', name: '투게더 결합 · 2인 (인당 -10,000원)', dc: 10000 },
+        { id: 'lg_tog3', name: '투게더 결합 · 3인 (인당 -14,000원)', dc: 14000 },
+        { id: 'lg_tog4', name: '투게더 결합 · 4~5인 (인당 -20,000원)', dc: 20000 }
+      ]
+    };
+
+    const DEFAULT_PLAN = {
+      'SKT':  { id: 'sk_109',    price: 109000 },
+      'KT':   { id: 'kt_double', price: 120000 },
+      'LGU+': { id: 'lg_125',    price: 125000 }
+    };
+    const MIN_DOWNGRADE_PLAN = { 'SKT': 45000, 'KT': 50000, 'LGU+': 47000 };
+    function getInsPrice(carrier, modelId) {
+      const isFold = ['flip8', 'fold8', 'fold8u'].includes(modelId);
+      const isDuo = modelId === 'duo';
+      const isIp18 = ['ip18p', 'ip18pm'].includes(modelId);
+      const isIphone = ['ip18p', 'ip18pm', 'duo', 'ip17', 'ip17a', 'ip17p'].includes(modelId);
+      if (carrier === 'SKT') {
+        if (isDuo) return 15200;
+        if (isFold) return 9100;
+        if (isIphone) return 6900;
+        return 6500;
+      }
+      if (carrier === 'KT') {
+        if (isDuo) return 15000;
+        if (['fold8', 'fold8u'].includes(modelId)) return 14000;
+        if (isIp18) return 7000;
+        return 5900;
+      }
+      if (isFold) return 9500;
+      if (isIphone) return 5000;
+      return 6200;
+    }
+    const CARRIER_ADDONS = {
+      'SKT': [
+        { id: 'sk_call3', name: '마이스마트콜3', monthly: 3500, priceLabel: '월 3,500원', periodLabel: 'M+1 (2개월 · 총 7,000원)', keepCost: 7000, skipFee: 30000, recommended: true },
+        { id: 'sk_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+1 (2개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'sk_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
+        { id: 'sk_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false }
+      ],
+      'KT': [
+        { id: 'kt_ess',   name: '필수팩', monthly: 9900, priceLabel: '월 9,900원', periodLabel: 'M+4 (5개월 · 총 49,500원)', keepCost: 49500, skipFee: 60000, recommended: true },
+        { id: 'kt_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'kt_qanda', name: '콴다 프리미엄', monthly: 18500, priceLabel: '월 18,500원', periodLabel: 'M+5 (6개월 · 총 111,000원)', keepCost: 111000, skipFee: 50000, recommended: false },
+        { id: 'kt_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
+        { id: 'kt_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
+        { id: 'kt_wj',    name: '웅진 프리드', monthly: 0, priceLabel: '월 59,800원 (전액 캐쉬백)', periodLabel: '13회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+      ],
+      'LGU+': [
+        { id: 'lg_ins',   name: '파손 보험', monthly: 0, priceLabel: '기종별 상이', periodLabel: 'M+3 (4개월 · 보험료 기종별)', keepCost: 0, skipFee: 50000, recommended: true },
+        { id: 'lg_sam',   name: '교보문고SAM + 구글 원 패키지', monthly: 16500, priceLabel: '월 16,500원', periodLabel: 'M+3 (4개월 · 총 66,000원)', keepCost: 66000, skipFee: 50000, recommended: false },
+        { id: 'lg_vcol',  name: 'V컬러링 음악 감상 + 벨링 콘텐츠팩', monthly: 15400, priceLabel: '월 15,400원', periodLabel: 'M+3 (4개월 · 총 61,600원)', keepCost: 61600, skipFee: 50000, recommended: false },
+        { id: 'lg_watch', name: '스마트 워치 동시 가입', monthly: 0, priceLabel: '무료', periodLabel: '185일', keepCost: 0, skipFee: 50000, recommended: false },
+        { id: 'lg_007',   name: '00700 국제전화', monthly: 11000, priceLabel: '월 11,000원', periodLabel: '185일', keepCost: 66000, skipFee: 50000, recommended: false },
+        { id: 'lg_sono',  name: '소노U라이프', monthly: 0, priceLabel: '월 88,000원 (전액 캐쉬백)', periodLabel: '19회 납부 후 해지 · 다음 달 말일 전액 캐쉬백', keepCost: 0, skipFee: 100000, recommended: false }
+      ]
+    };
+
+    const CARRIERS = ['SKT', 'KT', 'LGU+'];
+    const CARRIER_LABEL = { 'SKT': 'SKT', 'KT': 'KT', 'LGU+': 'LG U+' };
+    const $ = (id) => document.getElementById(id);
+    const fmt = (n) => Math.round(Number(n) || 0).toLocaleString('ko-KR') + '원';
+
+    function resolveAfterPlan(carrier, selVal, fallback) {
+      if (selVal === -1) return MIN_DOWNGRADE_PLAN[carrier];
+      if (selVal > 0) return selVal;
+      return fallback;
+    }
+    function formatPair(pair) {
+      if (!pair) return `<span style="color:var(--muted);font-weight:700;">문의</span>`;
+      const cls = (v) => v < 0 ? 'p-neg' : (v === 0 ? 'p-zero' : 'p-pos');
+      return `<span class="price-pair"><span class="${cls(pair.mnp)}">${pair.mnp}</span><span class="p-slash">/</span><span class="${cls(pair.chg)}">${pair.chg}</span></span>`;
+    }
+    function showToast(msg) {
+      const t = $('toast'); t.textContent = msg; t.classList.add('show');
+      setTimeout(() => t.classList.remove('show'), 1900);
+    }
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('견적 문구가 복사되었어요! 카톡에 붙여 넣으세요.')).catch(() => fallbackCopy(text));
+      } else fallbackCopy(text);
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea'); ta.value = text;
+      document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+      showToast('견적 문구가 복사되었어요!');
+    }
+    function calcInstallment(principal, months, annualRate) {
+      if (principal <= 0 || months <= 0) return { monthly: 0, totalInterest: 0 };
+      if (annualRate <= 0) return { monthly: principal / months, totalInterest: 0 };
+      const r = (annualRate / 100) / 12;
+      const pow = Math.pow(1 + r, months);
+      const monthly = principal * (r * pow) / (pow - 1);
+      return { monthly, totalInterest: monthly * months - principal };
+    }
+    function getSheetPriceWon(modelId, carrier, joinType) {
+      const m = PRICE_SHEET.find(x => x.id === modelId);
+      if (!m || !m.prices[carrier]) return null;
+      return m.prices[carrier][joinType] * 10000;
+    }
+
+    /* ================= Tab Switching ================= */
+    window.switchTab = function(tab) {
+      document.querySelectorAll('.tab-btn').forEach(b => b.classList.toggle('active', b.dataset.tab === tab));
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.toggle('active', p.id === 'panel-' + tab));
+      
+      const anchor = document.getElementById('tabBarAnchor');
+      if (anchor) {
+        const top = anchor.getBoundingClientRect().top + window.scrollY - 52;
+        window.scrollTo({ top: Math.max(0, top), behavior: 'smooth' });
+      }
+    };
+
+    /* ================= 1. Price Sheet ================= */
+    let currentSheetCat = 'all';
+    let currentSheetQuery = '';
+    const MODEL_IMG = {
+      s26: 'img/p-s26.jpg?v=2', s26p: 'img/p-s26p.jpg?v=2', s26u: 'img/p-s26u.jpg?v=2',
+      flip8: 'img/p-flip8.jpg?v=3', fold8: 'img/p-fold8.jpg?v=3', fold8u: 'img/p-fold8u.jpg?v=3',
+      ip18p: 'img/p-ip18p.jpg?v=3', ip18pm: 'img/p-ip18pm.jpg?v=3', duo: 'img/p-duo.jpg?v=3',
+      ip17: 'img/p-ip17.jpg?v=3', ip17a: 'img/p-ip17a.jpg?v=3', ip17p: 'img/p-ip17p.jpg?v=3',
+      s25: 'img/p-s25.jpg?v=2', s25p: 'img/p-s25p.jpg?v=2', s25u: 'img/p-s25u.jpg?v=2'
+    };
+    function renderPriceSheet() {
+      const catNames = { s26: 'S26', fold: '폴더블', iphone: '아이폰', s25: 'S25' };
+      const q = currentSheetQuery.trim().toLowerCase();
+      const list = PRICE_SHEET.filter(m =>
+        (currentSheetCat === 'all' || m.cat === currentSheetCat) &&
+        (!q || m.name.toLowerCase().includes(q) || (catNames[m.cat] || '').includes(q))
+      );
+      if (!list.length) {
+        $('priceSheetBody').innerHTML = `<tr><td colspan="5" style="text-align:center;padding:28px;color:var(--muted);font-weight:700;">검색 결과가 없어요. 다른 기종명으로 검색해 보세요!</td></tr>`;
+        return;
+      }
+      $('priceSheetBody').innerHTML = list.map(m => `
+        <tr>
+          <td>
+            <div class="sheet-model-wrap">
+              ${MODEL_IMG[m.id] ? `<img class="sheet-thumb" src="${MODEL_IMG[m.id]}" alt="${m.name}" loading="lazy" />` : ''}
+              <div>
+                <span class="model-title">${m.name}</span>
+                ${m.badge ? `<span class="tag-sunyak">${m.badge}</span>` : ''}
+                <span class="tag-cat">${catNames[m.cat] || ''}</span>
+              </div>
+            </div>
+          </td>
+          <td>${formatPair(m.prices.SKT)}</td>
+          <td>${formatPair(m.prices.KT)}</td>
+          <td>${formatPair(m.prices['LGU+'])}</td>
+          <td><button class="mini-btn" onclick="pickModel('${m.id}')">비교 · 계산</button></td>
+        </tr>
+      `).join('');
+    }
+    document.querySelectorAll('#sheetFilter button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('#sheetFilter button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        currentSheetCat = btn.dataset.cat;
+        renderPriceSheet();
+      });
+    });
+    $('sheetSearch').addEventListener('input', e => { currentSheetQuery = e.target.value; renderPriceSheet(); });
+
+    window.pickModel = function(modelId) {
+      const m = PRICE_SHEET.find(x => x.id === modelId);
+      if (!m) return;
+      cmp.modelId = modelId;
+      $('cmpModelSelect').value = modelId;
+      syncCmpPrices(); renderCompare();
+
+      switchTab('calc');
+      showToast(`${m.name} 시세를 불러왔어요!`);
+    };
+
+    /* ================= 2. Unified 3-Carrier Compare & Live Calculator ================= */
+    function makeDefaultAddons(c) {
+      const m = {};
+      (CARRIER_ADDONS[c] || []).forEach(a => { m[a.id] = true; });
+      return m;
+    }
+    const cmp = {
+      modelId: 's26', currentCarrier: 'SKT', months: 0, rate: 0, highMonths: 6,
+      cards: {
+        'SKT':  { priceWon: -200000, mode: 'gongsi', planId: 'sk_109',    plan: 109000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('SKT'),  unavailable: false },
+        'KT':   { priceWon: -650000, mode: 'gongsi', planId: 'kt_double', plan: 120000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('KT'),   unavailable: false },
+        'LGU+': { priceWon: -650000, mode: 'gongsi', planId: 'lg_125',    plan: 125000, bundleId: 'none', bundle: 0, addons: makeDefaultAddons('LGU+'), unavailable: false }
+      }
+    };
+    function populateCmpModels() {
+      $('cmpModelSelect').innerHTML = PRICE_SHEET.map(m => `<option value="${m.id}">${m.name}${m.badge ? ` (${m.badge})` : ''}</option>`).join('');
+      $('cmpModelSelect').value = cmp.modelId;
+    }
+    function syncCmpPrices() {
+      const m = PRICE_SHEET.find(x => x.id === cmp.modelId);
+      if (!m) return;
+      CARRIERS.forEach(c => {
+        const join = c === cmp.currentCarrier ? 'chg' : 'mnp';
+        const p = getSheetPriceWon(cmp.modelId, c, join);
+        cmp.cards[c].mode = m.defaultMode;
+        if (p === null) { cmp.cards[c].unavailable = true; cmp.cards[c].priceWon = 0; }
+        else { cmp.cards[c].unavailable = false; cmp.cards[c].priceWon = p; }
+      });
+    }
+    function getCmpAddonBreakdown(c) {
+      const list = CARRIER_ADDONS[c] || [];
+      const sel = cmp.cards[c].addons || {};
+      let monthly = 0, totalKeep = 0, skipFee = 0;
+      const onNames = [], offNames = [];
+      list.forEach(a => {
+        const fee = a.id.endsWith('_ins') ? getInsPrice(c, cmp.modelId) : a.monthly;
+        if (sel[a.id]) {
+          monthly += fee;
+          totalKeep += a.keepCost;
+          onNames.push(a.name);
+        } else {
+          skipFee += a.skipFee;
+          offNames.push(`${a.name} (+${fmt(a.skipFee)})`);
+        }
+      });
+      return { monthly, totalKeep, skipFee, onNames, offNames };
+    }
+    function computeCard(c) {
+      const s = cmp.cards[c];
+      const ab = getCmpAddonBreakdown(c);
+      const basePriceWon = s.priceWon;
+      const adjustedPriceWon = basePriceWon + ab.skipFee;
+      const principal = Math.max(0, adjustedPriceWon);
+      const payback = adjustedPriceWon < 0 ? Math.abs(adjustedPriceWon) : 0;
+      const { monthly: devMonthly, totalInterest } = calcInstallment(principal, cmp.months, cmp.rate);
+
+      const bObj = BUNDLES[c].find(x => x.id === s.bundleId);
+      const sunyakRate = s.mode === 'sunyak' ? 0.75 : 1.0;
+      const highPlanAfterDc = s.plan * sunyakRate;
+      const highBundleDc = (bObj && bObj.pct) ? Math.round(s.plan * bObj.pct) : (bObj ? bObj.dc : 0);
+      const highPlanNet = Math.max(0, highPlanAfterDc - highBundleDc);
+
+      const lowPlanBase = MIN_DOWNGRADE_PLAN[c];
+      const lowBundleDc = (bObj && bObj.pct)
+        ? Math.round(lowPlanBase * bObj.pct)
+        : (bObj && typeof bObj.lowDc === 'number' ? bObj.lowDc : (bObj ? bObj.dc : 0));
+      const lowPlanNet = Math.max(0, lowPlanBase * sunyakRate - lowBundleDc);
+
+      const devM = cmp.months === 0 ? 0 : devMonthly;
+      const monthlyHigh = devM + highPlanNet + ab.monthly;
+      const monthlyLow = devM + lowPlanNet;
+      return { ab, basePriceWon, adjustedPriceWon, principal, payback, devMonthly, totalInterest, highPlanAfterDc, highBundleDc, lowBundleDc, highPlanNet, lowPlanNet, lowPlanBase, monthlyHigh, monthlyLow };
+    }
+    function renderCompare() {
+      document.querySelectorAll('#cmpCurrentSeg button').forEach(b => b.classList.toggle('active', b.dataset.carrier === cmp.currentCarrier));
+      const results = {};
+      CARRIERS.forEach(c => { results[c] = computeCard(c); });
+
+      // Rank available carriers fairly (internal score only; never display 24-month total figure)
+      const ranked = CARRIERS
+        .filter(c => !cmp.cards[c].unavailable)
+        .map(c => {
+          const r = results[c];
+          const score = r.adjustedPriceWon + r.totalInterest + (r.highPlanNet * 6) + (r.lowPlanNet * 18) + (r.ab.monthly * 3);
+          return { carrier: c, score, r };
+        })
+        .sort((a, b) => a.score - b.score);
+
+      const rankMap = {};
+      ranked.forEach((item, idx) => { rankMap[item.carrier] = idx + 1; });
+
+      // Build recommendation summary banner comparing against current carrier (ONLY the single best pick)
+      const bannerEl = $('cmpRankBanner');
+      if (ranked.length > 0 && bannerEl) {
+        const curName = CARRIER_LABEL[cmp.currentCarrier];
+        const curUnavailable = cmp.cards[cmp.currentCarrier].unavailable;
+        const top = ranked[0];
+        const topIsCur = top.carrier === cmp.currentCarrier;
+        const topName = CARRIER_LABEL[top.carrier];
+        const actionWord = topIsCur ? '기변 추천' : '이동 추천';
+        let titleText = `현재 ${curName} 기준 → ${topName} ${actionWord}`;
+        let subText = '선택한 결합·부가서비스·요금제 하향 조건을 반영해 가장 유리한 통신사를 표시합니다.';
+        if (!curUnavailable) {
+          const curR = results[cmp.currentCarrier];
+          if (topIsCur) {
+            subText = `현재 통신사(${curName}) 그대로 기기변경하는 것이 가장 유리해요!`;
+          } else {
+            const devDiff = curR.adjustedPriceWon - top.r.adjustedPriceWon;
+            const mHighDiff = Math.round(curR.monthlyHigh - top.r.monthlyHigh);
+            const parts = [];
+            if (devDiff > 0) parts.push(`기기값 ${fmt(devDiff)} 절감`);
+            else if (devDiff < 0) parts.push(`기기값 +${fmt(Math.abs(devDiff))}`);
+            if (mHighDiff > 0) parts.push(`초기 월 ${fmt(mHighDiff)} 절감`);
+            subText = parts.length ? `${curName}(기변) 대비 ${parts.join(' · ')}` : `${curName}(기변)보다 조건이 유리해요!`;
+          }
+        }
+        bannerEl.innerHTML = `
+          <div class="rank-banner">
+            <div>
+              <div class="rank-banner-title">✅ ${titleText}</div>
+              <div class="rank-banner-sub">${subText}</div>
+            </div>
+            <div class="rank-chips"><span class="rank-chip r1">추천 · ${topName} ${topIsCur ? '(기변)' : '(이동)'}</span></div>
+          </div>
+        `;
+      } else if (bannerEl) {
+        bannerEl.innerHTML = '';
+      }
+
+      $('cmpGrid').innerHTML = CARRIERS.map(c => {
+        const s = cmp.cards[c];
+        const r = results[c];
+        const isCurrent = c === cmp.currentCarrier;
+        const isBest = ranked.length > 0 && ranked[0].carrier === c;
+        const rkCls = isBest ? ' is-rank-1' : '';
+        const rkBadge = isBest ? `<span class="rank-badge r1">${isCurrent ? '기변 추천' : '이동 추천'}</span>` : '';
+        const dotCls = c === 'LGU+' ? 'LGU' : c;
+        const planObj = PLANS[c].find(p => p.id === s.planId) || PLANS[c][0];
+        const planLabel = planObj ? `${planObj.name.split(' (')[0]} (${fmt(s.plan)})` : fmt(s.plan);
+        const bundleOptions = BUNDLES[c].map(b => `<option value="${b.id}" ${b.id === s.bundleId ? 'selected' : ''}>${b.name}</option>`).join('');
+
+        if (s.unavailable) {
+          return `
+            <div class="cmp-card">
+              <div class="cmp-head">
+                <div class="carrier-name"><span class="dot ${dotCls}"></span>${CARRIER_LABEL[c]}</div>
+                <span class="status-pill ${isCurrent ? 'pill-current' : 'pill-mnp'}">${isCurrent ? '현재 (기변)' : '이동 (번이)'}</span>
+              </div>
+              <div style="padding:40px 12px;text-align:center;color:var(--muted);font-weight:700;">
+                12/22 시세표 미기재 기종입니다.<br>카톡으로 재고·단가를 문의해 주세요!
+              </div>
+              <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">카톡 가격 문의</a>
+            </div>
+          `;
+        }
+
+        const priceColor = r.adjustedPriceWon < 0 ? 'var(--green)' : (r.adjustedPriceWon === 0 ? 'var(--blue)' : 'var(--ink)');
+        const priceLabel = r.adjustedPriceWon < 0
+          ? `차비 +${fmt(Math.abs(r.adjustedPriceWon))}`
+          : (r.adjustedPriceWon === 0 ? '0원 (공짜폰)' : fmt(r.adjustedPriceWon));
+
+        const addonListHtml = (CARRIER_ADDONS[c] || []).map(a => {
+          const isOn = !!s.addons[a.id];
+          const feeLabel = a.id.endsWith('_ins') ? `월 ${fmt(getInsPrice(c, cmp.modelId))}` : a.priceLabel;
+          const badge = a.recommended
+            ? `<span style="display:inline-block;margin-left:4px;padding:1px 5px;border-radius:5px;background:var(--green-bg);color:var(--green);font-size:10px;font-weight:800;">추천</span>`
+            : `<span style="display:inline-block;margin-left:4px;padding:1px 5px;border-radius:5px;background:var(--red-bg);color:var(--red);border:1px solid var(--red-line);font-size:10px;font-weight:800;">미추천</span>`;
+          return `
+            <label style="display:flex;align-items:flex-start;justify-content:space-between;gap:8px;padding:7px 9px;border-radius:10px;border:1px solid ${isOn ? 'var(--yellow-border)' : 'var(--line)'};background:${isOn ? 'var(--yellow-soft)' : '#fff'};cursor:pointer;font-size:12px;">
+              <span style="display:flex;align-items:flex-start;gap:7px;">
+                <input type="checkbox" ${isOn ? 'checked' : ''} onchange="toggleCmpAddon('${c}','${a.id}',this.checked)" style="margin-top:2px;width:15px;height:15px;accent-color:var(--yellow-deep);flex-shrink:0;" />
+                <span>
+                  <span style="font-weight:800;color:var(--ink);">${a.name}</span>${badge}
+                  <div style="font-size:10.5px;color:var(--muted);margin-top:1px;">${a.periodLabel} · 미가입 시 +${fmt(a.skipFee)}</div>
+                </span>
+              </span>
+              <span class="mono" style="white-space:nowrap;font-weight:800;color:var(--ink);font-size:11px;margin-top:1px;">${feeLabel}</span>
+            </label>
+          `;
+        }).join('');
+
+        return `
+          <div class="cmp-card${rkCls}">
+            <div class="cmp-head" style="flex-wrap:wrap;gap:6px;">
+              <div class="carrier-name" style="display:flex;align-items:center;gap:7px;"><span class="dot ${dotCls}"></span>${CARRIER_LABEL[c]}${rkBadge}</div>
+              <span class="status-pill ${isCurrent ? 'pill-current' : 'pill-mnp'}">${isCurrent ? '현재 통신사 (기변)' : '통신사 이동 (번이)'}</span>
+            </div>
+
+            <div class="two-col">
+              <div class="cmp-field">
+                <label>최종 기기값 (부가 반영)</label>
+                <div style="background:var(--yellow-soft);border:1.5px solid var(--yellow-border);border-radius:11px;padding:9px 10px;font-size:13.5px;font-weight:900;color:${priceColor};text-align:right;font-variant-numeric:tabular-nums;">
+                  ${priceLabel}
+                </div>
+              </div>
+              <div class="cmp-field">
+                <label>약정 할인</label>
+                <select onchange="setCmpVal('${c}','mode',this.value)">
+                  <option value="gongsi" ${s.mode === 'gongsi' ? 'selected' : ''}>공통지원금</option>
+                  <option value="sunyak" ${s.mode === 'sunyak' ? 'selected' : ''}>선택약정 25%</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="cmp-field">
+              <label>초기 요금제 (186일 유지 · 자동 고정)</label>
+              <div style="background:var(--surface-soft);border:1.5px solid var(--line);border-radius:11px;padding:9px 11px;font-size:13px;font-weight:800;color:var(--ink);">
+                ${planLabel}
+              </div>
+            </div>
+
+            <div class="cmp-field">
+              <label>결합 할인 (${CARRIER_LABEL[c]})</label>
+              <select onchange="setCmpBundle('${c}', this.value)">${bundleOptions}</select>
+            </div>
+
+            <div class="cmp-field">
+              <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:5px;">
+                <label style="margin:0;">부가서비스 (해제 시 기기값 상승)</label>
+                <span style="font-size:11px;font-weight:800;color:${r.ab.skipFee > 0 ? 'var(--red)' : 'var(--green)'};">${r.ab.skipFee > 0 ? `+${fmt(r.ab.skipFee)} 추가됨` : '전체 선택'}</span>
+              </div>
+              <div style="display:flex;flex-direction:column;gap:5px;">
+                ${addonListHtml}
+              </div>
+            </div>
+
+            <div class="cmp-result">
+              <div style="font-size:11.5px;font-weight:800;color:var(--muted);">초기 예상 월 납부금</div>
+              <div class="cmp-monthly">월 ${fmt(r.monthlyHigh)}</div>
+              <div class="cmp-sub">6개월 후 (${fmt(r.lowPlanBase)} 자동 하향) <strong>월 ${fmt(r.monthlyLow)}</strong></div>
+
+              <div class="cmp-mini-rows">
+                <div class="cmp-mini-row"><span>시세표 기준 기기값</span><span class="${r.basePriceWon < 0 ? 'payback-txt' : ''}">${r.basePriceWon < 0 ? `+${fmt(Math.abs(r.basePriceWon))} 지원` : fmt(r.basePriceWon)}</span></div>
+                <div class="cmp-mini-row"><span>부가 미가입 추가금</span><span style="color:${r.ab.skipFee > 0 ? 'var(--red)' : 'var(--ink)'};">${r.ab.skipFee > 0 ? `+${fmt(r.ab.skipFee)}` : '0원'}</span></div>
+                <div class="cmp-mini-row"><span>월 단말 할부금</span><span>${cmp.months === 0 ? '0원 (현금완납)' : fmt(r.devMonthly)}</span></div>
+                <div class="cmp-mini-row"><span>초기 월 통신요금</span><span>${fmt(r.highPlanAfterDc)}</span></div>
+                <div class="cmp-mini-row"><span>월 부가서비스</span><span>${r.ab.monthly > 0 ? `+${fmt(r.ab.monthly)}` : '0원'}</span></div>
+                <div class="cmp-mini-row"><span>월 결합 할인 (초기/하향)</span><span>${r.highBundleDc > 0 ? `-${fmt(r.highBundleDc)} / -${fmt(r.lowBundleDc)}` : '0원'}</span></div>
+              </div>
+              <button class="btn btn-yellow" style="width:100%;margin-top:10px;padding:10px;font-size:13px;" onclick="copyCmpCard('${c}')">이 조건 견적 복사</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+    window.setCmpVal = (c, k, v) => { cmp.cards[c][k] = v; renderCompare(); };
+    window.toggleCmpAddon = (c, addonId, checked) => { cmp.cards[c].addons[addonId] = checked; renderCompare(); };
+    window.setCmpPlan = (c, planId) => {
+      const p = PLANS[c].find(x => x.id === planId);
+      if (p) {
+        cmp.cards[c].planId = p.id;
+        cmp.cards[c].plan = p.price;
+        const b = BUNDLES[c].find(x => x.id === cmp.cards[c].bundleId);
+        if (b && b.pct) cmp.cards[c].bundle = Math.round(p.price * b.pct);
+        renderCompare();
+      }
+    };
+    window.setCmpBundle = (c, bundleId) => {
+      const b = BUNDLES[c].find(x => x.id === bundleId);
+      cmp.cards[c].bundleId = bundleId;
+      if (b && b.pct) cmp.cards[c].bundle = Math.round(cmp.cards[c].plan * b.pct);
+      else if (b && b.dc !== null) cmp.cards[c].bundle = b.dc;
+      else if (b && b.dc === null) { cmp.cards[c].bundle = 0; }
+      renderCompare();
+    };
+    window.resetUnified = () => {
+      cmp.modelId = 's26'; cmp.currentCarrier = 'SKT'; cmp.months = 0; cmp.rate = 0;
+      $('cmpModelSelect').value = 's26';
+      $('cmpMonthsSelect').value = '0';
+      CARRIERS.forEach(c => {
+        const def = DEFAULT_PLAN[c];
+        cmp.cards[c].planId = def.id; cmp.cards[c].plan = def.price;
+        cmp.cards[c].bundleId = 'none'; cmp.cards[c].bundle = 0;
+        cmp.cards[c].addons = makeDefaultAddons(c);
+      });
+      syncCmpPrices(); renderCompare();
+      showToast('기본 조건으로 초기화했어요!');
+    };
+    window.copyCmpCard = (c) => {
+      const s = cmp.cards[c]; const r = computeCard(c);
+      const m = PRICE_SHEET.find(x => x.id === cmp.modelId);
+      const p = PLANS[c].find(x => x.id === s.planId);
+      const bObj = BUNDLES[c].find(x => x.id === s.bundleId);
+      const bLabel = bObj && bObj.id !== 'none' && bObj.id !== 'custom' ? ` (${bObj.name.split(' (')[0]})` : '';
+      const join = c === cmp.currentCarrier ? '기기변경' : `${CARRIER_LABEL[cmp.currentCarrier]}→${CARRIER_LABEL[c]} 번호이동`;
+      const baseTxt = r.basePriceWon < 0 ? `현금 지원 +${fmt(Math.abs(r.basePriceWon))}` : fmt(r.basePriceWon);
+      const adjTxt = r.adjustedPriceWon < 0 ? `현금 지원 +${fmt(Math.abs(r.adjustedPriceWon))}` : fmt(r.adjustedPriceWon);
+      copyText([
+        `[직폰 사직점 12/22 특가 견적 문의]`,
+        `• 가입유형: ${join}`,
+        `• 기종: ${m ? m.name : ''}`,
+        `• 시세표 기준 기기값: ${baseTxt}`,
+        r.ab.skipFee > 0 ? `• 부가 미가입 추가금: +${fmt(r.ab.skipFee)}` : null,
+        `• 최종 기기값: ${adjTxt} (${cmp.months === 0 ? '현금완납' : cmp.months + '개월'})`,
+        `• 약정방식: ${s.mode === 'sunyak' ? '선택약정 25%' : '공통지원금'}`,
+        `• 초기 요금제: ${p ? p.name.split(' (')[0] : ''} (${fmt(s.plan)})`,
+        `• 6개월 후 최저 요금제: 월 ${fmt(r.lowPlanBase)} (자동 반영)`,
+        r.ab.onNames.length ? `• 선택 부가서비스: ${r.ab.onNames.join(', ')}` : null,
+        r.highBundleDc > 0 ? `• 결합할인: 초기 월 -${fmt(r.highBundleDc)} / 하향 후 -${fmt(r.lowBundleDc)}${bLabel}` : null,
+        `• 초기 예상 월 납부금: ${fmt(r.monthlyHigh)} / 변경 후: ${fmt(r.monthlyLow)}`
+      ].filter(Boolean).join('\n'));
+    };
+
+    $('cmpModelSelect').addEventListener('change', e => { cmp.modelId = e.target.value; syncCmpPrices(); renderCompare(); });
+    document.querySelectorAll('#cmpCurrentSeg button').forEach(b => b.addEventListener('click', () => { cmp.currentCarrier = b.dataset.carrier; syncCmpPrices(); renderCompare(); }));
+    $('cmpMonthsSelect').addEventListener('change', e => { cmp.months = Number(e.target.value); cmp.rate = cmp.months === 0 ? 0 : 5.9; renderCompare(); });
+
+    /* ================= 4. Internet & TV ================= */
+    const ITV_DATA = [
+      {
+        carrier: 'SKT', label: 'SK 브로드밴드', dotCls: 'SKT',
+        internet: '기가인터넷+WiFi (Giga WiFi)', tv: 'B tv max (Smart3)', smartHome: null,
+        supportText: '신세계 상품권 20만 원 + 현금 60만 원 (총 80만 원)', supportShort: '신세계 20만 + 현금 60만', supportAmt: '80만 원', supportTotal: 800000, selectedIdx: 0,
+        bundles: [{ name: '요즘가족결합 기준', monthly: 52800, note: '' }],
+        downgradePlan: '광랜 100M + WiFi + B tv 이코노미(기본형)',
+        downgradeCombined: '월 31,900원',
+        downgradeBase: '와이파이·셋톱 포함 · 미결합 36,300원'
+      },
+      {
+        carrier: 'KT', label: 'KT', dotCls: 'KT',
+        internet: '에센스 와이파이 (기가 와이파이 홈 ax)', tv: '지니TV 모든G (기가지니4)', smartHome: null,
+        supportText: '현금 80만 원', supportShort: '전액 현금 지급', supportAmt: '80만 원', supportTotal: 800000, selectedIdx: 0,
+        bundles: [
+          { name: '프리미엄 가족 결합 기준', monthly: 53900, note: '' },
+          { name: '프리미엄 싱글 결합 기준', monthly: 59400, note: '모바일에서 25% 할인 적용' }
+        ],
+        downgradePlan: '인터넷 슬림 와이파이 100M + 지니TV 베이직(기본형)',
+        downgradeCombined: '월 38,500원',
+        downgradeBase: '와이파이·셋톱 포함 · 미결합 41,800원'
+      },
+      {
+        carrier: 'LGU+', label: 'LG U+', dotCls: 'LGU',
+        internet: '와이파이기본 기가 안심 (기가 WiFi6)', tv: '기본형 방송패스 (4K UHD4 셋톱)', smartHome: '우리집 지킴이 Easy2+',
+        supportText: '현금 80만 원', supportShort: '전액 현금 지급', supportAmt: '80만 원', supportTotal: 800000, selectedIdx: 1,
+        bundles: [
+          { name: '투게더 결합 기준', monthly: 52800, note: '' },
+          { name: '참쉬운 결합 기준', monthly: 50600, note: '' }
+        ],
+        downgradePlan: '와이파이기본 광랜안심 100M + 실속형(기본형)',
+        downgradeCombined: '월 34,100원',
+        downgradeBase: '미결합 39,600원 · 스마트홈 포함 시 45,100원(미결합 50,600원)'
+      }
+    ];
+    function renderItv() {
+      $('itvGrid').innerHTML = ITV_DATA.map((item, idx) => {
+        const b = item.bundles[item.selectedIdx];
+        const bundleOptions = item.bundles.map((opt, oi) => `<option value="${oi}" ${oi === item.selectedIdx ? 'selected' : ''}>${opt.name} · 월 ${fmt(opt.monthly)}</option>`).join('');
+        return `
+          <div class="cmp-card">
+            <div class="cmp-head">
+              <div class="carrier-name"><span class="dot ${item.dotCls}"></span>${item.label}</div>
+              <span class="status-pill pill-mnp">1년 유지 기준</span>
+            </div>
+            <div class="itv-spec">
+              <div class="itv-spec-row"><span class="k">인터넷</span><span class="v">${item.internet}</span></div>
+              <div class="itv-spec-row"><span class="k">TV</span><span class="v">${item.tv}</span></div>
+              ${item.smartHome ? `<div class="itv-spec-row"><span class="k">스마트홈</span><span class="v">${item.smartHome}</span></div>` : ''}
+            </div>
+            <div class="itv-gift">
+              <div class="itv-gift-left">
+                <span class="itv-gift-label">총 지원금</span>
+                <span class="itv-gift-sub">${item.supportShort}</span>
+              </div>
+              <div class="itv-gift-amt">${item.supportAmt}</div>
+            </div>
+            <div class="cmp-field">
+              <label>결합 기준 선택</label>
+              <select onchange="setItvBundle(${idx}, Number(this.value))">${bundleOptions}</select>
+            </div>
+            <div class="cmp-result">
+              <div class="cmp-monthly">월 ${fmt(b.monthly)}</div>
+              <div class="cmp-sub">설치일 기준 1년 유지 (이후 최저 상품까지 하향 가능)</div>
+              ${b.note ? `<div class="itv-note-pill">✨ ${b.note}</div>` : ''}
+              <div class="cmp-mini-rows" style="margin-top:10px;">
+                <div class="cmp-mini-row" style="flex-direction:column;gap:2px;">
+                  <span>1년 이후 하향 상품 (100M + 기본형)</span>
+                  <span style="color:var(--ink);font-size:12.5px;">${item.downgradePlan}</span>
+                </div>
+                <div class="cmp-mini-row" style="margin-top:4px;">
+                  <span>하향 시 예상 월 요금</span>
+                  <span class="payback-txt" style="font-size:14px;">${item.downgradeCombined}</span>
+                </div>
+                <div style="font-size:11.5px;color:var(--muted);text-align:right;">${item.downgradeBase}</div>
+              </div>
+              <button class="btn btn-yellow" style="width:100%;margin-top:10px;padding:10px;font-size:13px;" onclick="copyItv(${idx})">인터넷·TV 견적 복사</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+    window.setItvBundle = (idx, optIdx) => { ITV_DATA[idx].selectedIdx = optIdx; renderItv(); };
+    window.copyItv = (idx) => {
+      const item = ITV_DATA[idx]; const b = item.bundles[item.selectedIdx];
+      copyText([
+        `[직폰 사직점 인터넷·TV 견적 문의]`,
+        `• 통신사: ${item.label}`,
+        `• 인터넷: ${item.internet}`,
+        `• TV: ${item.tv}`,
+        item.smartHome ? `• 스마트홈: ${item.smartHome}` : null,
+        `• 결합/요금: ${b.name} 월 ${fmt(b.monthly)}${b.note ? ` (${b.note})` : ''}`,
+        `• 지원금: ${item.supportText}`,
+        `• 1년 이후 하향 가능: ${item.downgradePlan} (${item.downgradeCombined} / ${item.downgradeBase})`
+      ].filter(Boolean).join('\n'));
+    };
+
+    // Init
+    renderPriceSheet();
+    populateCmpModels();
+    syncCmpPrices();
+    renderCompare();
+
+    renderItv();
+  </script>
+</body>
+</html>
