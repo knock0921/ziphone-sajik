@@ -562,23 +562,48 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
-    /* ================= Floating Kakao Consultation Button (Desktop Always Visible) ================= */
-    .fab-kakao {
-      position: fixed; right: 36px; bottom: 28px; z-index: 80;
-      display: none; align-items: center; gap: 9px;
-      background: #FEE500; color: #191919;
-      padding: 14px 22px; border-radius: 999px;
-      font-size: 15px; font-weight: 800; letter-spacing: -0.02em;
-      box-shadow: 0 10px 28px rgba(25, 25, 25, 0.18), 0 0 0 1px rgba(25, 25, 25, 0.06);
-      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
+    /* ================= Floating Contact Dock (Desktop Always Visible) ================= */
+    .fab-dock {
+      position: fixed; right: 28px; bottom: 24px; z-index: 80;
+      display: none; flex-direction: column; align-items: flex-end; gap: 8px;
     }
-    .fab-kakao:hover {
-      background: #F5DC00;
+    @media (min-width: 900px) { .fab-dock { display: flex; } }
+    .fab-pill {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      min-width: 148px; padding: 11px 16px; border-radius: 999px;
+      font-size: 13.5px; font-weight: 800; letter-spacing: -0.02em;
+      text-decoration: none;
+      box-shadow: 0 8px 22px rgba(15, 23, 42, 0.16), 0 0 0 1px rgba(15, 23, 42, 0.06);
+      transition: transform 0.16s ease, box-shadow 0.16s ease, filter 0.16s ease;
+    }
+    .fab-pill:hover {
       transform: translateY(-2px);
-      box-shadow: 0 14px 32px rgba(25, 25, 25, 0.24), 0 0 0 1px rgba(25, 25, 25, 0.08);
+      box-shadow: 0 12px 26px rgba(15, 23, 42, 0.24);
+      filter: brightness(0.97);
     }
-    .fab-kakao svg { width: 20px; height: 20px; flex-shrink: 0; }
-    @media (min-width: 900px) { .fab-kakao { display: inline-flex; } }
+    .fab-pill svg { width: 17px; height: 17px; flex-shrink: 0; }
+    .fab-pill.kakao { background: #FEE500; color: #191919; padding: 13px 18px; font-size: 14.5px; }
+    .fab-pill.phone { background: var(--surface); color: var(--ink); border: 1px solid var(--line); }
+    .fab-pill.naver { background: #03C75A; color: #fff; }
+    .fab-pill.daangn { background: #FF6F0F; color: #fff; }
+    @media (max-width: 899px) {
+      .mobile-bar {
+        display: grid !important;
+        grid-template-columns: 1fr 1.15fr 1fr 1fr !important;
+        gap: 6px !important;
+        padding: 8px 10px calc(8px + env(safe-area-inset-bottom)) !important;
+      }
+      .mobile-bar .btn {
+        padding: 11px 4px !important;
+        min-height: 44px !important;
+        font-size: 12px !important;
+        font-weight: 800 !important;
+        white-space: nowrap !important;
+        border-radius: 11px !important;
+      }
+      .mobile-bar .btn.m-naver { background: #03C75A; color: #fff; border: 1px solid #03C75A; }
+      .mobile-bar .btn.m-daangn { background: #FF6F0F; color: #fff; border: 1px solid #FF6F0F; }
+    }
 
     /* ================= Carrier Rank Recommendation (Distinct Colors) ================= */
     .rank-banner {
@@ -2121,14 +2146,28 @@
   </footer>
 
   <div class="mobile-bar">
-    <a href="tel:010-4380-2226" class="btn btn-outline">전화 상담</a>
-    <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카톡 상담하기</a>
+    <a href="tel:010-4380-2226" class="btn btn-outline">매장 전화</a>
+    <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카톡 상담</a>
+    <a href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener" class="btn m-naver">네이버</a>
+    <a href="https://www.daangn.com/kr/local-profile/kdbgw25nqgar/?referrer=share" target="_blank" rel="noopener" class="btn m-daangn">당근마켓</a>
   </div>
 
-  <a class="fab-kakao" href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" aria-label="카톡 상담하기">
-    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.36 4.71 6.77l-1.08 3.96a.45.45 0 0 0 .68.49l4.74-3.13c.31.02.63.04.95.04 5.52 0 10-3.58 10-8.13C22 6.58 17.52 3 12 3Z"/></svg>
-    <span>카톡 상담하기</span>
-  </a>
+  <div class="fab-dock" aria-label="빠른 문의 및 채널 바로가기">
+    <a class="fab-pill daangn" href="https://www.daangn.com/kr/local-profile/kdbgw25nqgar/?referrer=share" target="_blank" rel="noopener">
+      <span>당근마켓</span>
+    </a>
+    <a class="fab-pill naver" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener">
+      <span>네이버 플레이스</span>
+    </a>
+    <a class="fab-pill phone" href="tel:010-4380-2226" aria-label="매장 전화 연결">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.79 19.79 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.62a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.46-1.2a2 2 0 0 1 2.11-.45c.84.3 1.72.51 2.62.63A2 2 0 0 1 22 16.92z"/></svg>
+      <span>매장 전화</span>
+    </a>
+    <a class="fab-pill kakao" href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 3C6.48 3 2 6.58 2 11c0 2.86 1.88 5.36 4.71 6.77l-1.08 3.96a.45.45 0 0 0 .68.49l4.74-3.13c.31.02.63.04.95.04 5.52 0 10-3.58 10-8.13C22 6.58 17.52 3 12 3Z"/></svg>
+      <span>카카오톡 상담</span>
+    </a>
+  </div>
 
   <div class="toast" id="toast">복사되었습니다!</div>
 
