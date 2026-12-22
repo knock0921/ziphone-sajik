@@ -1905,6 +1905,40 @@
     :root[data-theme="dark"] #panel-usim .kids-card:nth-child(3) .kids-payback {
       background: #8B5CF6 !important; color: #FFFFFF !important; border: none !important;
     }
+
+    /* === FIX: 사직점 비교·계산 이동 추천 + 추천 태그 + var(--green) 옐로우·앰버 통일 === */
+    :root:not([data-theme="dark"]) {
+      --green: #B45309;
+      --green-soft: #FEF3C7;
+    }
+    :root[data-theme="dark"] {
+      --green: #FDE047;
+      --green-soft: rgba(255, 212, 0, 0.16);
+    }
+    :root:not([data-theme="dark"]) .rank-badge.r1 {
+      background: #D97706 !important; color: #FFFFFF !important;
+      box-shadow: 0 2px 6px rgba(217, 119, 6, 0.30) !important;
+    }
+    :root[data-theme="dark"] .rank-badge.r1 {
+      background: #FFD400 !important; color: #141518 !important;
+      box-shadow: 0 2px 6px rgba(255, 212, 0, 0.30) !important;
+    }
+    :root:not([data-theme="dark"]) .tag-rec {
+      background: #FEF3C7 !important; color: #92400E !important; border-color: #F59E0B !important;
+    }
+    :root[data-theme="dark"] .tag-rec {
+      background: rgba(255, 212, 0, 0.16) !important; color: #FDE047 !important; border-color: rgba(253, 224, 71, 0.45) !important;
+    }
+    :root:not([data-theme="dark"]) .cmp-card.r1,
+    :root:not([data-theme="dark"]) .cmp-card.rank-1 {
+      border-color: #EAB308 !important;
+      background: linear-gradient(180deg, #FFFDF5 0%, #FFFFFF 42%) !important;
+    }
+    :root[data-theme="dark"] .cmp-card.r1,
+    :root[data-theme="dark"] .cmp-card.rank-1 {
+      border-color: #FFD400 !important;
+      background: linear-gradient(180deg, rgba(255, 212, 0, 0.08) 0%, var(--surface) 42%) !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
