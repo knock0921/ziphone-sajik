@@ -2988,6 +2988,30 @@
     .c-pill.LG,
     .c-pill.LGU { background: #9333ea !important; color: #ffffff !important; }
     /* === END CARRIER PILLS === */
+  
+    /* === DARK MODE CARRIER BORDER GLOW (SKT RED · KT BLUE · LG U+ PURPLE) === */
+    :root[data-theme="dark"] #panel-usim .kids-card:nth-child(1),
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(1),
+    :root[data-theme="dark"] #itvGrid .cmp-card:nth-child(1),
+    :root[data-theme="dark"] #cmpGrid .cmp-card:not(.is-rank-1):nth-child(1) {
+      border: 1.5px solid rgba(244, 63, 94, 0.55) !important;
+      box-shadow: 0 0 0 1px rgba(244, 63, 94, 0.14), 0 8px 26px rgba(225, 29, 72, 0.22), inset 0 1px 0 rgba(251, 113, 133, 0.22) !important;
+    }
+    :root[data-theme="dark"] #panel-usim .kids-card:nth-child(2),
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(2),
+    :root[data-theme="dark"] #itvGrid .cmp-card:nth-child(2),
+    :root[data-theme="dark"] #cmpGrid .cmp-card:not(.is-rank-1):nth-child(2) {
+      border: 1.5px solid rgba(59, 130, 246, 0.58) !important;
+      box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.14), 0 8px 26px rgba(37, 99, 235, 0.24), inset 0 1px 0 rgba(147, 197, 253, 0.22) !important;
+    }
+    :root[data-theme="dark"] #panel-usim .kids-card:nth-child(3),
+    :root[data-theme="dark"] #panel-kids .kids-card:nth-child(3),
+    :root[data-theme="dark"] #itvGrid .cmp-card:nth-child(3),
+    :root[data-theme="dark"] #cmpGrid .cmp-card:not(.is-rank-1):nth-child(3) {
+      border: 1.5px solid rgba(168, 85, 247, 0.58) !important;
+      box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.14), 0 8px 26px rgba(147, 51, 234, 0.24), inset 0 1px 0 rgba(216, 180, 254, 0.22) !important;
+    }
+    /* === END DARK MODE CARRIER BORDER GLOW === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
