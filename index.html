@@ -2944,6 +2944,50 @@
       background: rgba(147, 51, 234, 0.18) !important; color: #d8b4fe !important; border-color: rgba(192, 132, 252, 0.5) !important;
     }
     /* === END USIM 선약 PILLS === */
+  
+    /* === CARRIER PILLS IN 비교·계산 & 인터넷·TV MATCH 유심 이동 === */
+    #cmpGrid .cmp-head .carrier-name,
+    #itvGrid .cmp-head .carrier-name {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      padding: 5px 13px !important;
+      border-radius: 999px !important;
+      font-size: 13px !important;
+      font-weight: 800 !important;
+      letter-spacing: -0.01em !important;
+      line-height: 1.2 !important;
+      color: #ffffff !important;
+      gap: 0 !important;
+    }
+    #cmpGrid .cmp-head .carrier-name .dot,
+    #itvGrid .cmp-head .carrier-name .dot {
+      display: none !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.skt),
+    #itvGrid .cmp-head .carrier-name:has(.dot.skt),
+    #cmpGrid .cmp-card:nth-child(1) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(1) .cmp-head .carrier-name {
+      background: #e11d48 !important;
+      color: #ffffff !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.kt),
+    #itvGrid .cmp-head .carrier-name:has(.dot.kt),
+    #cmpGrid .cmp-card:nth-child(2) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(2) .cmp-head .carrier-name {
+      background: #2563eb !important;
+      color: #ffffff !important;
+    }
+    #cmpGrid .cmp-head .carrier-name:has(.dot.lg),
+    #cmpGrid .cmp-head .carrier-name:has(.dot.lgu),
+    #itvGrid .cmp-head .carrier-name:has(.dot.lg),
+    #itvGrid .cmp-head .carrier-name:has(.dot.lgu),
+    #cmpGrid .cmp-card:nth-child(3) .cmp-head .carrier-name,
+    #itvGrid .cmp-card:nth-child(3) .cmp-head .carrier-name {
+      background: #9333ea !important;
+      color: #ffffff !important;
+    }
+    /* === END CARRIER PILLS === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3505,7 +3549,7 @@
               <span class="smc-badge">주차 무료</span>
             </div>
             <a class="smc-map-wrap smc-map-link" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener" aria-label="네이버 지도로 직폰 사직점 길찾기 열기">
-              <img src="img/sajik-map.jpg?v=1" alt="종합운동장역 5번 출구 직폰 사직점 위치 및 레이카운티 2단지 무료 주차장 약도" loading="lazy" />
+              <img src="img/sajik-map.jpg?v=2" alt="종합운동장역 5번 출구 직폰 사직점 위치 및 레이카운티 2단지 무료 주차장 약도" loading="lazy" />
               <span class="smc-map-chip">🔍 탭하면 네이버 지도 열기</span>
             </a>
             <div class="smc-summary" style="padding:10px 14px;gap:4px;">
