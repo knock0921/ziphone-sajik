@@ -3046,6 +3046,39 @@
       border-bottom-right-radius: 0 !important;
     }
     /* === END UNIFIED TABLE HEADER === */
+  
+    /* === REMOVE .is-rank-1 SPECIAL BORDER/BG — KEEP ⭐ 이동 추천 BADGE ONLY === */
+    #cmpGrid .cmp-card.is-rank-1,
+    :root:not([data-theme="dark"]) #cmpGrid .cmp-card.is-rank-1 {
+      background: #ffffff !important;
+      border: 1.5px solid var(--line) !important;
+      box-shadow: var(--shadow-sm) !important;
+    }
+    #cmpGrid .cmp-card.is-rank-1:nth-child(1),
+    #cmpGrid .cmp-card:nth-child(1) { border-top: 4px solid var(--skt) !important; }
+    #cmpGrid .cmp-card.is-rank-1:nth-child(2),
+    #cmpGrid .cmp-card:nth-child(2) { border-top: 4px solid var(--kt) !important; }
+    #cmpGrid .cmp-card.is-rank-1:nth-child(3),
+    #cmpGrid .cmp-card:nth-child(3) { border-top: 4px solid var(--lg) !important; }
+    :root[data-theme="dark"] #cmpGrid .cmp-card.is-rank-1 {
+      background: var(--card, #181a20) !important;
+    }
+    :root[data-theme="dark"] #cmpGrid .cmp-card:nth-child(1) {
+      border: 1.5px solid rgba(244, 63, 94, 0.55) !important;
+      border-top: 4px solid var(--skt) !important;
+      box-shadow: 0 0 0 1px rgba(244, 63, 94, 0.14), 0 8px 26px rgba(225, 29, 72, 0.22), inset 0 1px 0 rgba(251, 113, 133, 0.22) !important;
+    }
+    :root[data-theme="dark"] #cmpGrid .cmp-card:nth-child(2) {
+      border: 1.5px solid rgba(59, 130, 246, 0.58) !important;
+      border-top: 4px solid var(--kt) !important;
+      box-shadow: 0 0 0 1px rgba(59, 130, 246, 0.14), 0 8px 26px rgba(37, 99, 235, 0.24), inset 0 1px 0 rgba(147, 197, 253, 0.22) !important;
+    }
+    :root[data-theme="dark"] #cmpGrid .cmp-card:nth-child(3) {
+      border: 1.5px solid rgba(168, 85, 247, 0.58) !important;
+      border-top: 4px solid var(--lg) !important;
+      box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.14), 0 8px 26px rgba(147, 51, 234, 0.24), inset 0 1px 0 rgba(216, 180, 254, 0.22) !important;
+    }
+    /* === END REMOVE .is-rank-1 SPECIAL BORDER/BG === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
