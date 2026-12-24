@@ -2610,6 +2610,28 @@
     :root[data-theme="dark"] .mobile-faq-btn { background: rgba(250,204,21,0.18); color: #fde047; border-color: rgba(250,204,21,0.5); }
     .mobile-faq-btn:active { transform: scale(0.96); }
     @media (max-width: 899px) { .mobile-faq-btn { display: inline-flex; } }
+  
+    /* Brand-themed FAQ keyword & active-question highlights (light + dark, inline + modal) */
+    details.faq-item p strong,
+    #faqModal details.faq-item p strong {
+      color: #b45309 !important;
+      font-weight: 800;
+    }
+    details.faq-item[open] summary,
+    #faqModal details.faq-item[open] summary {
+      color: #b45309 !important;
+      background: #fffbeb;
+    }
+    :root[data-theme="dark"] details.faq-item p strong,
+    :root[data-theme="dark"] #faqModal details.faq-item p strong {
+      color: #facc15 !important;
+      font-weight: 800;
+    }
+    :root[data-theme="dark"] details.faq-item[open] summary,
+    :root[data-theme="dark"] #faqModal details.faq-item[open] summary {
+      color: #facc15 !important;
+      background: rgba(250,204,21,0.10);
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3124,15 +3146,15 @@
           </details>
           <details class="faq-item">
             <summary>차비(지원금)는 언제, 어떻게 지급되나요?</summary>
-            <p>개통 완료 후 매장 안내 기준에 따라 지급됩니다. 정확한 지급 방식과 시점은 개통 전에 카카오톡 또는 매장에서 먼저 투명하게 안내해 드리니 안심하고 문의해 주세요.</p>
+            <p><strong>개통 완료 후</strong> 매장 안내 기준에 따라 지급됩니다. 정확한 <strong>지급 방식과 시점</strong>은 개통 전에 카카오톡 또는 매장에서 먼저 투명하게 안내해 드리니 안심하고 문의해 주세요.</p>
           </details>
           <details class="faq-item">
             <summary>기존 약정이나 할부금이 남아 있어도 바꿀 수 있나요?</summary>
-            <p>네, 가능합니다! 기존 단말기 할부금은 그대로 납부하시거나 완납 선택이 가능하고, 약정 위약금은 <strong>통신사 고객센터(114)</strong>에서 확인해 오시면 새로 받는 혜택과 비교해 실제로 유리한 쪽으로 안내해 드립니다.</p>
+            <p>네, 가능합니다! 기존 단말기 할부금은 <strong>그대로 납부</strong>하시거나 <strong>완납 선택</strong>이 가능하고, 약정 위약금은 <strong>통신사 고객센터(114)</strong>에서 확인해 오시면 새로 받는 혜택과 비교해 실제로 유리한 쪽으로 안내해 드립니다.</p>
           </details>
           <details class="faq-item">
             <summary>그냥 방문해도 되나요, 재고 먼저 물어봐야 하나요?</summary>
-            <p>예약 없이 바로 방문하셔도 상담 가능합니다. 다만 인기 기종·특정 색상·키즈폰은 재고 변동이 빠르니 출발 전 카톡으로 <strong>원하시는 기종 + 색상</strong>만 1분 먼저 확인하시면 헛걸음 없이 챙겨 드립니다.</p>
+            <p><strong>예약 없이 바로 방문</strong>하셔도 상담 가능합니다. 다만 인기 기종·특정 색상·키즈폰은 재고 변동이 빠르니 출발 전 카톡으로 <strong>원하시는 기종 + 색상</strong>만 1분 먼저 확인하시면 헛걸음 없이 챙겨 드립니다.</p>
           </details>
           <details class="faq-item">
             <summary>방문할 때 꼭 챙겨야 할 준비물이 있나요?</summary>
