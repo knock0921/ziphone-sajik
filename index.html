@@ -2637,6 +2637,30 @@
     .trust-list li { font-size: 13.5px; line-height: 1.45; font-weight: 500; }
     .trust-list li strong { color: #92400e; font-weight: 800; }
     :root[data-theme="dark"] .trust-list li strong { color: #facc15; font-weight: 800; }
+  
+    /* High-visibility winner highlight for .cmp-card.is-rank-1 (light + dark) */
+    .cmp-card.is-rank-1 {
+      border: 2.5px solid #f59e0b !important;
+      border-top: 6px solid #f59e0b !important;
+      background: linear-gradient(180deg, #fef3c7 0%, #fffbeb 72px, #ffffff 150px) !important;
+      box-shadow: 0 0 0 3px rgba(245,158,11,0.22), 0 14px 32px rgba(245,158,11,0.22) !important;
+    }
+    .cmp-card.is-rank-1 .rank-badge.r1 {
+      background: #fde047 !important;
+      color: #18181b !important;
+      font-size: 12.5px !important;
+      font-weight: 900 !important;
+      padding: 5px 11px !important;
+      border-radius: 999px !important;
+      box-shadow: 0 3px 10px rgba(245,158,11,0.22) !important;
+      letter-spacing: -0.01em;
+    }
+    :root[data-theme="dark"] .cmp-card.is-rank-1 {
+      border: 2.5px solid #f59e0b !important;
+      border-top: 6px solid #f59e0b !important;
+      background: linear-gradient(180deg, rgba(250,204,21,0.18) 0%, #1b1d22 140px) !important;
+      box-shadow: 0 0 0 3px rgba(250,204,21,0.28), 0 14px 32px rgba(0, 0, 0, 0.45) !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3745,7 +3769,7 @@
         const isCurrent = c === cmp.currentCarrier;
         const isBest = ranked.length > 0 && ranked[0].carrier === c;
         const rkCls = isBest ? ' is-rank-1' : '';
-        const rkBadge = isBest ? `<span class="rank-badge r1">${isCurrent ? '기변 추천' : '이동 추천'}</span>` : '';
+        const rkBadge = isBest ? `<span class="rank-badge r1">⭐ ${isCurrent ? '기변 추천' : '이동 추천'}</span>` : '';
         const dotCls = c === 'LGU+' ? 'LGU' : c;
         const planObj = PLANS[c].find(p => p.id === s.planId) || PLANS[c][0];
         const planLabel = planObj ? `${planObj.name.split(' (')[0]} (${fmt(s.plan)})` : fmt(s.plan);
