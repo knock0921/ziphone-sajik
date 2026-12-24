@@ -2968,6 +2968,27 @@
       box-shadow: 0 0 0 1px rgba(168, 85, 247, 0.14), 0 8px 26px rgba(147, 51, 234, 0.24), inset 0 1px 0 rgba(216, 180, 254, 0.22) !important;
     }
     /* === END DARK MODE CARRIER BORDER GLOW === */
+  
+    /* === CARRIER COLORS FOR #cmpCurrentSeg (LIGHT & DARK) === */
+    #cmpCurrentSeg button[data-carrier="SKT"].active,
+    :root[data-theme="dark"] #cmpCurrentSeg button[data-carrier="SKT"].active {
+      background: #e11d48 !important;
+      border-color: #e11d48 !important;
+      color: #ffffff !important;
+    }
+    #cmpCurrentSeg button[data-carrier="KT"].active,
+    :root[data-theme="dark"] #cmpCurrentSeg button[data-carrier="KT"].active {
+      background: #2563eb !important;
+      border-color: #2563eb !important;
+      color: #ffffff !important;
+    }
+    #cmpCurrentSeg button[data-carrier="LGU+"].active,
+    :root[data-theme="dark"] #cmpCurrentSeg button[data-carrier="LGU+"].active {
+      background: #9333ea !important;
+      border-color: #9333ea !important;
+      color: #ffffff !important;
+    }
+    /* === END CARRIER COLORS FOR #cmpCurrentSeg === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
