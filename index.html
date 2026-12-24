@@ -3028,6 +3028,24 @@
     #panel-usim .kids-card:nth-child(3) .kids-carrier::before,
     #panel-kids .kids-card:nth-child(3) .kids-carrier::before { background: #9333ea !important; }
     /* === END USIM & KIDS TAB DOT STYLE === */
+  
+    /* === UNIFIED SEAMLESS TABLE HEADER BAR === */
+    :root[data-theme="dark"] table thead th,
+    :root[data-theme="dark"] table thead th:first-child,
+    :root[data-theme="dark"] thead th,
+    :root[data-theme="dark"] thead th:first-child {
+      background: #262932 !important;
+      border-bottom: 1.5px solid var(--line) !important;
+      border-right: none !important;
+      border-left: none !important;
+      box-shadow: none !important;
+    }
+    table thead th:first-child {
+      border-right: none !important;
+      border-top-right-radius: 0 !important;
+      border-bottom-right-radius: 0 !important;
+    }
+    /* === END UNIFIED TABLE HEADER === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
