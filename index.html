@@ -3682,7 +3682,33 @@
     function renderItv() {
       $('itvGrid').innerHTML = ITV_DATA.map((item, idx) => {
         const b = item.bundles[item.selectedIdx];
-        const bundleOptions = item.bundles.map((opt, oi) => `<option value="${oi}" ${oi === item.selectedIdx ? 'selected' : ''}>${opt.name} · 월 ${fmt(opt.monthly)}</option>`).join('');
+        const itvCarCls = item.dotCls === 'sk' ? 'car-SKT' : (item.dotCls === 'kt' ? 'car-KT' : 'car-LGU');
+        const curItvOpt = item.bundles[item.selectedIdx] || item.bundles[0];
+        const hasMultiItv = item.bundles.length > 1;
+        const bundleOptions = `
+          <div class="bundle-dd ${itvCarCls}">
+            <button type="button" class="${hasMultiItv ? 'bundle-dd-btn' : 'bundle-dd-btn'}" ${hasMultiItv ? 'aria-haspopup="listbox" aria-expanded="false"' : 'disabled style="cursor:default;opacity:1;"'}>
+              <span class="bundle-dd-btn-left">
+                <span class="bundle-dd-label">${curItvOpt.name}</span>
+              </span>
+              <span class="bundle-dd-right">
+                <span class="bundle-dd-pill has-dc">월 ${fmt(curItvOpt.monthly)}</span>
+                ${hasMultiItv ? '<span class="bundle-dd-chev">▾</span>' : ''}
+              </span>
+            </button>
+            ${hasMultiItv ? `<div class="bundle-dd-menu" role="listbox">
+              ${item.bundles.map((opt, oi) => {
+                const active = oi === item.selectedIdx;
+                return `<button type="button" class="bundle-dd-opt ${active ? 'active' : ''}" role="option" aria-selected="${active}" onclick="window.setItvBundle(${idx}, ${oi})">
+                  <span>${opt.name}</span>
+                  <span class="bundle-dd-opt-meta">
+                    <span class="bundle-dd-pill has-dc">월 ${fmt(opt.monthly)}</span>
+                    <span class="bundle-dd-check">${active ? '✓' : ''}</span>
+                  </span>
+                </button>`;
+              }).join('')}
+            </div>` : ''}
+          </div>`;
         return `
           <div class="cmp-card">
             <div class="cmp-head">
@@ -3703,7 +3729,7 @@
             </div>
             <div class="cmp-field">
               <label>결합 기준 선택</label>
-              <select onchange="setItvBundle(${idx}, Number(this.value))">${bundleOptions}</select>
+              ${bundleOptions}
             </div>
             <div class="cmp-result">
               <div class="cmp-monthly">월 ${fmt(b.monthly)}</div>
