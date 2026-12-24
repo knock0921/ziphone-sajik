@@ -1766,7 +1766,7 @@
       background: #3B82F6 !important; color: #FFFFFF !important; border: none !important;
     }
 
-    /* LG U+ 무너폰2 & 무너폰3 (3rd & 4th cards) -> Purple */
+    /* LG U+ 무너폰2 & 무너 에디션3 (3rd & 4th cards) -> Purple */
     :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(3) .kids-price-box,
     :root:not([data-theme="dark"]) #panel-kids .kids-card:nth-child(4) .kids-price-box {
       background: linear-gradient(135deg, #F5F3FF 0%, #EDE9FE 100%) !important;
@@ -2868,6 +2868,61 @@
       letter-spacing: -0.02em !important;
     }
     /* === END KIDS PRICE BOX LASER ALIGNMENT === */
+  
+    /* === STORE INFO 50:50 SIDE-BY-SIDE EQUAL-HEIGHT (직폰 사직점) === */
+    @media (min-width: 900px) {
+      #store-info .store-grid {
+        display: grid !important;
+        grid-template-columns: 1fr 1fr !important;
+        gap: 16px !important;
+        align-items: stretch !important;
+      }
+      #store-info .store-grid > .card {
+        order: unset !important;
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+        margin: 0 !important;
+        padding: 18px 20px !important;
+      }
+      #store-info .info-list { display: flex !important; flex-direction: column !important; gap: 0 !important; }
+      #store-info .info-list .info-item { padding: 9px 0 !important; }
+      #store-info .info-list .info-item:last-child { border-bottom: none !important; }
+      #store-info .prep-box { margin-top: auto !important; margin-bottom: 0 !important; padding: 11px 13px !important; }
+      #store-info .store-map-card { gap: 10px !important; }
+      #store-info .smc-map-link {
+        max-width: none !important; width: 100% !important; flex: 1 1 auto !important; min-height: 220px !important;
+        margin: 0 !important; border-radius: 12px !important; border: 1.5px solid #f59e0b !important;
+      }
+      #store-info .smc-map-link img { width: 100% !important; height: 100% !important; object-fit: cover !important; object-position: center !important; display: block !important; }
+      #store-info .smc-summary, #store-info .smc-actions { max-width: none !important; width: 100% !important; margin-left: 0 !important; margin-right: 0 !important; }
+      #store-info .smc-actions { margin-top: auto !important; }
+    }
+    .store-map-card { padding: 18px !important; display: flex !important; flex-direction: column !important; gap: 12px !important; }
+    .smc-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .smc-title { font-size: 16px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink); }
+    .smc-badge {
+      display: inline-flex; align-items: center; padding: 4px 10px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 800; background: #fffbeb; color: #b45309;
+      border: 1px solid #f59e0b; white-space: nowrap;
+    }
+    :root[data-theme="dark"] .smc-badge { background: #2b2410 !important; color: #fde047 !important; border-color: #f59e0b !important; }
+    .smc-map-link { position: relative !important; display: block !important; overflow: hidden !important; min-height: 220px !important; border-radius: 12px; cursor: pointer !important; border: 1.5px solid #f59e0b; }
+    .smc-map-link img { width: 100% !important; height: 100% !important; object-fit: cover !important; display: block !important; transition: transform 0.2s ease !important; }
+    .smc-map-link:hover img { transform: scale(1.02) !important; }
+    :root[data-theme="dark"] .smc-map-link img { filter: brightness(0.92) contrast(1.03) !important; }
+    .smc-map-chip {
+      position: absolute; right: 10px; bottom: 10px; padding: 5px 10px; border-radius: 999px;
+      font-size: 11.5px; font-weight: 800; color: #fff; background: rgba(15, 23, 42, 0.78);
+      backdrop-filter: blur(4px); pointer-events: none;
+    }
+    .smc-summary { display: flex; flex-direction: column; gap: 6px; padding: 10px 14px; border-radius: 12px; background: #fffbeb; border: 1px solid #f59e0b; font-size: 13px; line-height: 1.45; }
+    :root[data-theme="dark"] .smc-summary { background: #2b2410 !important; border-color: #f59e0b !important; color: #e2e8f0 !important; }
+    .smc-actions { display: grid; grid-template-columns: 1fr 1.35fr; gap: 8px; margin-top: auto; }
+    .smc-copy-btn { background: #fffbeb !important; color: #b45309 !important; border: 1.5px solid #f59e0b !important; font-weight: 800 !important; font-size: 13.5px !important; min-height: 44px !important; }
+    :root[data-theme="dark"] .smc-copy-btn { background: #2b2410 !important; color: #fde047 !important; border-color: #f59e0b !important; }
+    .smc-naver-btn { background: #03c75a !important; color: #fff !important; border: 1.5px solid #03c75a !important; font-weight: 800 !important; font-size: 13.5px !important; min-height: 44px !important; }
+    /* === END STORE INFO 50:50 SIDE-BY-SIDE === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3307,15 +3362,15 @@
             <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">산리오 문의하기</a>
           </div>
 
-          <!-- LG 무너폰3 -->
+          <!-- LG 무너 에디션3 -->
           <div class="kids-card lgu">
             <div class="kids-top">
               <span class="kids-carrier lgu">LG U+</span>
             </div>
             <div>
-              <div class="kids-name">무너폰3</div>
+              <div class="kids-name">무너 에디션3</div>
             </div>
-            <button type="button" class="kids-poster-btn" data-zoom="img/kids-munu3.jpg" aria-label="무너폰3 포스터 크게 보기">
+            <button type="button" class="kids-poster-btn" data-zoom="img/kids-munu3.jpg" aria-label="무너 에디션3 포스터 크게 보기">
               <img src="img/kids-munu3.jpg" alt="LG U+ 무너에디션3 키즈폰 출시 포스터" loading="lazy">
               <span class="kids-poster-zoom">🔍 크게 보기</span>
             </button>
@@ -3336,7 +3391,7 @@
               <div class="kids-spec-row"><span>공통지원금</span><span>352,000원</span></div>
               <div class="kids-spec-row"><span>매장지원금</span><span style="color:var(--green);">500,000원</span></div>
             </div>
-            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">무너폰3 문의하기</a>
+            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao" style="margin-top:auto;">무너 에디션3 문의하기</a>
           </div>
         </div>
 
@@ -3409,7 +3464,6 @@
             <div class="info-list">
               <div class="info-item"><strong>매장명</strong><span>직폰 사직점 (휴대폰성지)</span></div>
               <div class="info-item"><strong>주소</strong><span>부산 연제구 아시아드대로 39, 1층</span></div>
-              <div class="info-item"><strong>지하철</strong><span>3호선 종합운동장역 5번 출구 바로 앞</span></div>
               <div class="info-item"><strong>주차 안내</strong><span>레이카운티 2단지 상가 주차장 무료<br><span style="color:var(--muted);font-size:13px;">(입구: 거제래미안 부동산 ~ 제제아트스쿨 사이)</span></span></div>
               <div class="info-item"><strong>영업시간</strong><span>평일·토요일 10:00 ~ 20:00 / 일요일 10:00 ~ 19:00</span></div>
               <div class="info-item"><strong>전화 / 문자</strong><span><a href="tel:010-4380-2226" style="color:var(--blue);font-weight:800;">010-4380-2226</a></span></div>
@@ -3424,40 +3478,26 @@
               ① 본인 신분증 (주민등록증·운전면허증) &nbsp;·&nbsp; ② 사용 중인 휴대폰 &nbsp;·&nbsp; ③ 현재 통신사 · 가족결합 여부
             </div>
 
-            <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:13px;">
-              <a class="btn" style="padding:10px 14px;font-size:13px;background:#03c75a;color:#fff;border:1px solid #03c75a;" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener">네이버 플레이스</a>
-              <a class="btn" style="padding:10px 14px;font-size:13px;background:#fee500;color:#191919;border:1px solid #fee500;" href="https://map.kakao.com/place/608112025" target="_blank" rel="noopener">카카오맵</a>
-              <a class="btn" style="padding:10px 14px;font-size:13px;background:#191919;color:#fee500;border:1px solid #333;" href="https://pf.kakao.com/_ZVTRX/friend" target="_blank" rel="noopener">카카오채널</a>
-              <a class="btn" style="padding:10px 14px;font-size:13px;background:#ff6f0f;color:#fff;border:1px solid #ff6f0f;" href="https://www.daangn.com/kr/local-profile/kdbgw25nqgar/?referrer=share" target="_blank" rel="noopener">당근마켓</a>
-            </div>
+            
           </div>
 
-          <div class="store-cta-box">
-            <h3>계산하신 견적 그대로<br>카톡으로 보내 주세요!</h3>
-            <p><strong>‘견적 문구 복사’</strong> 후 카톡에 붙여 넣으시면 당일 재고·최저 조건과 <strong>인터넷·TV 80만 원 동시 혜택</strong>까지 한 번에 확인해 드려요.</p>
-            <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카카오톡 1:1 상담 열기</a>
-            <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener" class="btn btn-outline">가입 조건 · 부가서비스 보기</a>
-            <a href="tel:010-4380-2226" class="btn btn-outline">010-4380-2226 전화 걸기</a>
-          </div>
-        </div>
-
-        <div class="visit-prep-card">
-          <div class="visit-prep-head">
-            <h3>✅ 방문 전 준비물 체크리스트</h3>
-            <span>헛걸음 없이 한 번에 개통해요</span>
-          </div>
-          <div class="visit-prep-grid">
-            <div class="visit-prep-item">
-              <div class="visit-prep-ico">🪪</div>
-              <div><strong>신분증</strong><p>실물 주민등록증 · 운전면허증 · 모바일 신분증 중 1개</p></div>
+          <div class="card store-map-card">
+            <div class="smc-head">
+              <div class="smc-title">🗺️ 위치 · 무료 주차 한눈에</div>
+              <span class="smc-badge">주차 무료</span>
             </div>
-            <div class="visit-prep-item">
-              <div class="visit-prep-ico">📱</div>
-              <div><strong>사용 중인 휴대폰</strong><p>기존 번호 · 데이터 · 유심 확인용으로 함께 챙겨 주세요</p></div>
+            <a class="smc-map-wrap smc-map-link" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener" aria-label="네이버 지도로 직폰 사직점 길찾기 열기">
+              <img src="img/sajik-map.jpg?v=1" alt="종합운동장역 5번 출구 직폰 사직점 위치 및 레이카운티 2단지 무료 주차장 약도" loading="lazy" />
+              <span class="smc-map-chip">🔍 탭하면 네이버 지도 열기</span>
+            </a>
+            <div class="smc-summary" style="padding:10px 14px;gap:4px;">
+              <div class="smc-row" style="grid-template-columns:1fr;">
+                <span class="smc-val" style="font-weight:700;">🅿️ 레이카운티 2단지 상가 주차장 무료</span>
+              </div>
             </div>
-            <div class="visit-prep-item">
-              <div class="visit-prep-ico">📄</div>
-              <div><strong>키즈폰 · 결합 서류</strong><p>가족관계증명서(상세 · 3개월 이내) + 부모님 신분증</p></div>
+            <div class="smc-actions">
+              <button type="button" class="btn smc-copy-btn" onclick="copyText('부산 연제구 아시아드대로 39, 1층 (종합운동장역 5번 출구 바로 앞)', '주소가 복사되었습니다!')">📋 주소 복사</button>
+              <a class="btn smc-naver-btn" href="https://naver.me/Fc67A3vI" target="_blank" rel="noopener">📍 네이버 지도 길찾기</a>
             </div>
           </div>
         </div>
@@ -4699,7 +4739,7 @@
         'LG U+ 유심 문의하기': '[' + storeName + '] LG U+ 유심 이동 문의드립니다 (차비 +30만원)',
         '파이리 문의하기': '[' + storeName + '] SKT 포켓몬 파이리 에디션 키즈폰 문의드립니다 (기기값 0원)',
         '산리오 문의하기': '[' + storeName + '] KT 산리오캐릭터즈 키즈폰 문의드립니다 (차비 +30만원)',
-        '무너폰3 문의하기': '[' + storeName + '] LG U+ 무너폰3 키즈폰 문의드립니다 (차비 +50만원 · 데이터플랜 750MB)'
+        '무너 에디션3 문의하기': '[' + storeName + '] LG U+ 무너 에디션3 키즈폰 문의드립니다 (차비 +50만원 · 데이터플랜 750MB)'
       };
       document.addEventListener('click', function(e){
         var a = e.target.closest && e.target.closest('#panel-usim a.btn-kakao, #panel-kids a.btn-kakao');
