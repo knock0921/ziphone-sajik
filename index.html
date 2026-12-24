@@ -2603,6 +2603,13 @@
   
     /* 히어로 중복 버튼 제거 */
     .hero-actions { display: none !important; }
+  
+    /* Mobile header compact FAQ pill (shown <= 899px where .fab-dock is hidden) */
+    .header-actions-right { display: inline-flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .mobile-faq-btn { display: none; align-items: center; gap: 3px; height: 34px; padding: 0 10px; border-radius: 999px; font-size: 12px; font-weight: 800; line-height: 1; cursor: pointer; white-space: nowrap; background: #fef3c7; color: #92400e; border: 1px solid #f59e0b; -webkit-tap-highlight-color: transparent; }
+    :root[data-theme="dark"] .mobile-faq-btn { background: rgba(250,204,21,0.18); color: #fde047; border-color: rgba(250,204,21,0.5); }
+    .mobile-faq-btn:active { transform: scale(0.96); }
+    @media (max-width: 899px) { .mobile-faq-btn { display: inline-flex; } }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2631,7 +2638,7 @@
         <span class="logo-badge">휴대폰성지</span>
         <div class="store-dd"><button type="button" class="store-dd-btn" aria-haspopup="true"><span>직폰 사직점</span><span class="dd-chev">▾</span></button><div class="store-dd-menu"><a class="dd-item" href="https://knock0921.github.io/ziphone/"><span class="dd-text"><span class="dd-name">통합 포털</span><span class="dd-sub">전체 4개 지점 한눈에</span></span></a><div class="dd-div"></div><a class="dd-item is-cur is-cur-sajik" href="https://knock0921.github.io/ziphone-sajik/"><span class="dd-text"><span class="dd-name">직폰 사직점</span><span class="dd-sub">종합운동장역 5번 출구</span></span><span class="dd-badge">현재</span></a><a class="dd-item" href="https://knock0921.github.io/ziphone-guseo/"><span class="dd-text"><span class="dd-name">직폰 구서점</span><span class="dd-sub">구서역 1번 출구</span></span></a><a class="dd-item" href="https://knock0921.github.io/wassaphone-namgu/"><span class="dd-text"><span class="dd-name">와싸폰 남구점</span><span class="dd-sub">LG메트로시티 입구</span></span></a><a class="dd-item" href="https://knock0921.github.io/phoneoutlet-deokcheon/"><span class="dd-text"><span class="dd-name">휴대폰아울렛 덕천점</span><span class="dd-sub">아남프라자 정문 앞</span></span></a></div></div>
       </div>
-      <button type="button" id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">🌙 다크</button>
+      <div class="header-actions-right"><button type="button" id="mobileFaqBtn" class="mobile-faq-btn" onclick="var b=document.getElementById('openFaqModalBtn'); if(b){b.click();}" aria-label="자주 묻는 질문 열기">? FAQ</button><button type="button" id="themeToggle" class="theme-toggle" onclick="toggleTheme()" aria-label="테마 전환">🌙 다크</button></div>
     </div>
   </header>
 
