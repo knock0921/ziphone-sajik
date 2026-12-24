@@ -3654,7 +3654,10 @@
                 <div class="cmp-mini-row"><span>월 부가서비스</span><span>${r.ab.monthly > 0 ? `+${fmt(r.ab.monthly)}` : '0원'}</span></div>
                 <div class="cmp-mini-row"><span>월 결합 할인 (초기/하향)</span><span>${r.highBundleDc > 0 ? `-${fmt(r.highBundleDc)} / -${fmt(r.lowBundleDc)}` : '0원'}</span></div>
               </div>
-              <button class="btn btn-yellow" style="width:100%;margin-top:10px;padding:10px;font-size:13px;" onclick="copyCmpCard('${c}')">이 조건 견적 복사</button>
+              <div style="display:grid;grid-template-columns:1fr 1.35fr;gap:7px;margin-top:10px;">
+                <button type="button" class="btn btn-outline" style="padding:10px 8px;font-size:12.5px;white-space:nowrap;" onclick="copyCmpCard('${c}')">견적 복사</button>
+                <button type="button" class="btn btn-kakao" style="padding:10px 8px;font-size:12.5px;white-space:nowrap;" onclick="copyAndKakaoCmp('${c}')">💬 복사+카톡 문의</button>
+              </div>
             </div>
           </div>
         `;
@@ -3692,6 +3695,10 @@
       });
       syncCmpPrices(); renderCompare();
       showToast('기본 조건으로 초기화했어요!');
+    };
+    window.copyAndKakaoCmp = (c) => {
+      if (typeof window.copyCmpCard === 'function') window.copyCmpCard(c);
+      setTimeout(() => { window.open('https://pf.kakao.com/_ZVTRX/chat', '_blank', 'noopener'); }, 150);
     };
     window.copyCmpCard = (c) => {
       const s = cmp.cards[c]; const r = computeCard(c);
