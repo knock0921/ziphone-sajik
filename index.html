@@ -2272,6 +2272,67 @@
       font-size: 20px; font-weight: 900; cursor: pointer;
       display: flex; align-items: center; justify-content: center;
     }
+
+    /* === 비교 탭 결합 할인 커스텀 팝오버 (SKT·KT·LG 공통) === */
+    .bundle-dd { position: relative; width: 100%; }
+    .bundle-dd-btn {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      background: var(--surface-soft); border: 1.5px solid var(--line); border-radius: 12px;
+      padding: 10px 12px; cursor: pointer; text-align: left;
+      color: var(--ink); font-size: 13px; font-weight: 800;
+      transition: border-color .16s ease, box-shadow .16s ease, background .16s ease;
+    }
+    .bundle-dd-btn:hover { border-color: #94a3b8; }
+    .bundle-dd.open .bundle-dd-btn {
+      border-color: var(--accent, #2563eb);
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.14);
+      background: var(--surface, #fff);
+    }
+    .bundle-dd-btn-left { display: flex; align-items: center; gap: 6px; min-width: 0; flex: 1; }
+    .bundle-dd-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .bundle-dd-right { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
+    .bundle-dd-pill {
+      font-size: 11px; font-weight: 800; padding: 2px 7px; border-radius: 999px;
+      background: rgba(15, 23, 42, 0.06); color: var(--muted); white-space: nowrap;
+    }
+    .bundle-dd-pill.has-dc { background: rgba(16, 185, 129, 0.14); color: #059669; }
+    :root[data-theme="dark"] .bundle-dd-pill { background: rgba(255,255,255,0.08); color: #94a3b8; }
+    :root[data-theme="dark"] .bundle-dd-pill.has-dc { background: rgba(52, 211, 153, 0.18); color: #34d399; }
+    .bundle-dd-chev {
+      font-size: 11px; color: var(--muted); transition: transform .18s ease;
+    }
+    .bundle-dd.open .bundle-dd-chev { transform: rotate(180deg); }
+    .bundle-dd-menu {
+      position: absolute; left: 0; right: 0; top: calc(100% + 6px); z-index: 60;
+      display: none; flex-direction: column; gap: 2px;
+      background: var(--surface, #fff); border: 1.5px solid var(--line);
+      border-radius: 15px; padding: 6px;
+      max-height: 270px; overflow-y: auto; -webkit-overflow-scrolling: touch;
+      box-shadow: 0 14px 36px rgba(15, 23, 42, 0.18);
+    }
+    :root[data-theme="dark"] .bundle-dd-menu {
+      background: #1b1f27; border-color: #2f3542;
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+    }
+    .bundle-dd.open .bundle-dd-menu { display: flex; }
+    .bundle-dd-opt {
+      width: 100%; display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      border: none; background: transparent; cursor: pointer; text-align: left;
+      padding: 9px 10px; border-radius: 10px;
+      color: var(--ink); font-size: 12.5px; font-weight: 700;
+      transition: background .12s ease;
+    }
+    .bundle-dd-opt:hover { background: rgba(148, 163, 184, 0.14); }
+    .bundle-dd-opt.active { background: rgba(37, 99, 235, 0.10); font-weight: 800; }
+    :root[data-theme="dark"] .bundle-dd-opt.active { background: rgba(96, 165, 250, 0.16); }
+    .bundle-dd.car-SKT .bundle-dd-opt.active { background: rgba(225, 29, 72, 0.10); color: #be123c; }
+    .bundle-dd.car-KT .bundle-dd-opt.active { background: rgba(37, 99, 235, 0.10); color: #1d4ed8; }
+    .bundle-dd.car-LGU .bundle-dd-opt.active { background: rgba(124, 58, 237, 0.10); color: #6d28d9; }
+    :root[data-theme="dark"] .bundle-dd.car-SKT .bundle-dd-opt.active { background: rgba(244, 63, 94, 0.18); color: #fda4af; }
+    :root[data-theme="dark"] .bundle-dd.car-KT .bundle-dd-opt.active { background: rgba(59, 130, 246, 0.18); color: #93c5fd; }
+    :root[data-theme="dark"] .bundle-dd.car-LGU .bundle-dd-opt.active { background: rgba(139, 92, 246, 0.18); color: #c4b5fd; }
+    .bundle-dd-opt-meta { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
+    .bundle-dd-check { font-size: 13px; font-weight: 900; width: 14px; text-align: center; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3345,7 +3406,40 @@
         const dotCls = c === 'LGU+' ? 'LGU' : c;
         const planObj = PLANS[c].find(p => p.id === s.planId) || PLANS[c][0];
         const planLabel = planObj ? `${planObj.name.split(' (')[0]} (${fmt(s.plan)})` : fmt(s.plan);
-        const bundleOptions = BUNDLES[c].map(b => `<option value="${b.id}" ${b.id === s.bundleId ? 'selected' : ''}>${b.name}</option>`).join('');
+        const carCls = c === 'SKT' ? 'car-SKT' : (c === 'KT' ? 'car-KT' : 'car-LGU');
+        const parseBundleParts = (nm) => {
+          const m = nm.match(/^(.+?)\s*\(([^)]+)\)$/);
+          return m ? { title: m[1].trim(), badge: m[2].trim() } : { title: nm, badge: '' };
+        };
+        const curBObj = BUNDLES[c].find(b => b.id === s.bundleId) || BUNDLES[c][0];
+        const curBP = parseBundleParts(curBObj.name);
+        const curHasDc = curBObj.id !== 'none';
+        const bundleOptions = `
+          <div class="bundle-dd ${carCls}" data-bundle-car="${c}">
+            <button type="button" class="bundle-dd-btn" aria-haspopup="listbox" aria-expanded="false">
+              <span class="bundle-dd-btn-left">
+                <span class="bundle-dd-label">${curBP.title}</span>
+              </span>
+              <span class="bundle-dd-right">
+                ${curBP.badge ? `<span class="bundle-dd-pill ${curHasDc ? 'has-dc' : ''}">${curBP.badge}</span>` : ''}
+                <span class="bundle-dd-chev">▾</span>
+              </span>
+            </button>
+            <div class="bundle-dd-menu" role="listbox">
+              ${BUNDLES[c].map(b => {
+                const bp = parseBundleParts(b.name);
+                const active = b.id === s.bundleId;
+                const hasDc = b.id !== 'none';
+                return `<button type="button" class="bundle-dd-opt ${active ? 'active' : ''}" role="option" aria-selected="${active}" onclick="window.setCmpBundle('${c}', '${b.id}')">
+                  <span>${bp.title}</span>
+                  <span class="bundle-dd-opt-meta">
+                    ${bp.badge ? `<span class="bundle-dd-pill ${hasDc ? 'has-dc' : ''}">${bp.badge}</span>` : ''}
+                    <span class="bundle-dd-check">${active ? '✓' : ''}</span>
+                  </span>
+                </button>`;
+              }).join('')}
+            </div>
+          </div>`;
 
         if (s.unavailable) {
           return `
@@ -3418,7 +3512,7 @@
 
             <div class="cmp-field">
               <label>결합 할인 (${CARRIER_LABEL[c]})</label>
-              <select onchange="setCmpBundle('${c}', this.value)">${bundleOptions}</select>
+              ${bundleOptions}
             </div>
 
             <div class="cmp-field">
@@ -3797,6 +3891,45 @@
         if (e.key === 'Escape' && lb.classList.contains('open')) {
           lb.classList.remove('open');
           lbImg.src = '';
+        }
+      });
+    })();
+  </script>
+  <script>
+    (function(){
+      document.addEventListener('click', function(e){
+        var btn = e.target.closest && e.target.closest('.bundle-dd-btn');
+        if (btn) {
+          var wrap = btn.closest('.bundle-dd');
+          var wasOpen = wrap.classList.contains('open');
+          document.querySelectorAll('.bundle-dd.open').forEach(function(el){
+            el.classList.remove('open');
+            var b = el.querySelector('.bundle-dd-btn');
+            if (b) b.setAttribute('aria-expanded', 'false');
+          });
+          if (!wasOpen) {
+            wrap.classList.add('open');
+            btn.setAttribute('aria-expanded', 'true');
+          }
+          e.stopPropagation();
+          return;
+        }
+        if (e.target.closest && e.target.closest('.bundle-dd-opt')) {
+          return;
+        }
+        document.querySelectorAll('.bundle-dd.open').forEach(function(el){
+          el.classList.remove('open');
+          var b = el.querySelector('.bundle-dd-btn');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+      });
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape') {
+          document.querySelectorAll('.bundle-dd.open').forEach(function(el){
+            el.classList.remove('open');
+            var b = el.querySelector('.bundle-dd-btn');
+            if (b) b.setAttribute('aria-expanded', 'false');
+          });
         }
       });
     })();
