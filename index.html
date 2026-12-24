@@ -2334,7 +2334,29 @@
     .bundle-dd-opt-meta { display: flex; align-items: center; gap: 5px; flex-shrink: 0; }
     .bundle-dd-check { font-size: 13px; font-weight: 900; width: 14px; text-align: center; }
 
-    :root[data-theme="dark"] .itv-note-pill { background: rgba(255, 212, 0, 0.14) !important; color: #FDE047 !important; border: 1px solid rgba(250, 204, 21, 0.45) !important; }
+    html[data-theme="dark"] .itv-note-pill,
+    :root[data-theme="dark"] .itv-note-pill {
+      background: #2b2410 !important;
+      background-color: #2b2410 !important;
+      color: #fde047 !important;
+      border: 1px solid #ca8a04 !important;
+    }
+    .itv-cur-empty {
+      display: block !important;
+      text-align: center;
+      font-size: 12.5px;
+      line-height: 1.55;
+      color: var(--ink-2);
+    }
+    .itv-cur-empty strong { color: var(--ink); font-weight: 800; }
+    :root[data-theme="dark"] .itv-cur-empty {
+      background: #232730 !important;
+      border-color: #3a414f !important;
+      color: #cbd5e1 !important;
+    }
+    :root[data-theme="dark"] .itv-cur-empty strong {
+      color: #fde047 !important;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3653,7 +3675,7 @@
     }
     function renderItvCompareHtml(item, b) {
       if (!itvCurMonthly || itvCurMonthly <= 0) {
-        return `<div class="itv-cur-box" style="text-align:center;font-size:12px;color:var(--muted);">위에서 <strong>현재 인터넷·TV 월 요금</strong>을 입력하시면<br><strong>1년 차액 · 지원금 80만 원 실질 이득</strong>이 바로 계산돼요!</div>`;
+        return `<div class="itv-cur-box itv-cur-empty"><div>위에서 <strong>현재 인터넷·TV 월 요금</strong>을 입력하시면<br><strong>1년 차액 · 지원금 80만 원 실질 이득</strong>이 바로 계산돼요!</div></div>`;
       }
       const monthlyDiff = b.monthly - itvCurMonthly;
       const yearDiff = monthlyDiff * 12;
