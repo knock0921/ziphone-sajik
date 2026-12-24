@@ -2234,6 +2234,44 @@
         padding-top: max(12px, env(safe-area-inset-top)) !important;
       }
     }
+
+    /* === 키즈폰 포스터 + 확대 모달 === */
+    .kids-poster-btn {
+      display: block; position: relative; width: 100%; padding: 0; border: none;
+      background: transparent; border-radius: 14px; overflow: hidden; cursor: zoom-in;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.10);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .kids-poster-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 24px rgba(15, 23, 42, 0.16); }
+    .kids-poster-btn img {
+      display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover;
+    }
+    .kids-poster-zoom {
+      position: absolute; right: 8px; bottom: 8px;
+      background: rgba(15, 23, 42, 0.72); color: #fff;
+      font-size: 11px; font-weight: 800; padding: 4px 9px; border-radius: 999px;
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+      pointer-events: none;
+    }
+    #kidsLightbox {
+      position: fixed; inset: 0; z-index: 9999; display: none;
+      align-items: center; justify-content: center; padding: 18px;
+      background: rgba(15, 23, 42, 0.86);
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    }
+    #kidsLightbox.open { display: flex; }
+    #kidsLightbox img {
+      max-width: min(94vw, 680px); max-height: 86vh;
+      border-radius: 16px; box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+      background: #fff;
+    }
+    #kidsLightboxClose {
+      position: absolute; top: max(16px, env(safe-area-inset-top)); right: 16px;
+      width: 40px; height: 40px; border-radius: 999px; border: none;
+      background: rgba(255,255,255,0.92); color: #0f172a;
+      font-size: 20px; font-weight: 900; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+    }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2620,6 +2658,10 @@
               <div class="kids-name">포켓몬 파이리 에디션</div>
               <div class="kids-sub">ZEM폰 · 갤럭시 A18 LTE 기반</div>
             </div>
+            <button type="button" class="kids-poster-btn" data-zoom="img/kids-pairi.jpg" aria-label="포켓몬 파이리 에디션 포스터 크게 보기">
+              <img src="img/kids-pairi.jpg" alt="SKT 포켓몬 파이리 에디션 키즈폰 출시 포스터" loading="lazy">
+              <span class="kids-poster-zoom">🔍 크게 보기</span>
+            </button>
             <div class="kids-price-box has-payback" style="background:linear-gradient(135deg,#fff1f2,#ffe4e6);border-color:#fda4af;">
               <div class="kids-price-top">
                 <span class="kids-price-main" style="color:#be123c;">기기값 0원</span>
@@ -2649,6 +2691,10 @@
               <div class="kids-name">산리오캐릭터즈</div>
               <div class="kids-sub">KT 키즈폰 인기 에디션</div>
             </div>
+            <button type="button" class="kids-poster-btn" data-zoom="img/kids-sanrio.jpg" aria-label="산리오캐릭터즈 포스터 크게 보기">
+              <img src="img/kids-sanrio.jpg" alt="KT 산리오캐릭터즈 키즈폰 출시 포스터" loading="lazy">
+              <span class="kids-poster-zoom">🔍 크게 보기</span>
+            </button>
             <div class="kids-price-box has-payback">
               <div class="kids-price-top">
                 <span class="kids-price-main">기기값 0원</span>
@@ -2678,6 +2724,10 @@
               <div class="kids-name">무너폰3</div>
               <div class="kids-sub">무너 에디션3 · 갤럭시 A17 LTE</div>
             </div>
+            <button type="button" class="kids-poster-btn" data-zoom="img/kids-munu3.jpg" aria-label="무너폰3 포스터 크게 보기">
+              <img src="img/kids-munu3.jpg" alt="LG U+ 무너에디션3 키즈폰 출시 포스터" loading="lazy">
+              <span class="kids-poster-zoom">🔍 크게 보기</span>
+            </button>
             <div class="kids-price-box has-payback">
               <div class="kids-price-top">
                 <span class="kids-price-main">기기값 0원</span>
@@ -2701,8 +2751,7 @@
 
         <div class="kids-note">
           💡 <strong>키즈폰 안내</strong><br>
-          • 모든 키즈폰은 <strong>신규 개통 · 파손 보험 가입 조건</strong> 기준이며, <strong>KT · LG U+는 결합 가능 조건</strong>이 필요합니다.<br>
-          • 무너폰3 출고가 352,000원 · 공통지원금 352,000원 · 매장지원금 500,000원(차비 50만 원) 기준입니다.
+          • 모든 키즈폰은 <strong>신규 개통 · 파손 보험 가입 조건</strong> 기준이며, <strong>KT · LG U+는 결합 가능 조건</strong>이 필요합니다.
         </div>
       </section>
     </div>
@@ -3719,6 +3768,37 @@
           </div>`;
         }).join('');
       } catch (e) {}
+    })();
+  </script>
+
+  <div id="kidsLightbox" role="dialog" aria-modal="true" aria-label="키즈폰 포스터 확대 보기">
+    <button type="button" id="kidsLightboxClose" aria-label="닫기">×</button>
+    <img id="kidsLightboxImg" src="" alt="키즈폰 포스터 확대 이미지">
+  </div>
+  <script>
+    (function(){
+      var lb = document.getElementById('kidsLightbox');
+      var lbImg = document.getElementById('kidsLightboxImg');
+      var lbClose = document.getElementById('kidsLightboxClose');
+      if (!lb || !lbImg) return;
+      document.addEventListener('click', function(e){
+        var btn = e.target.closest && e.target.closest('.kids-poster-btn');
+        if (btn) {
+          lbImg.src = btn.getAttribute('data-zoom');
+          lb.classList.add('open');
+          return;
+        }
+        if (e.target === lb || e.target === lbClose) {
+          lb.classList.remove('open');
+          lbImg.src = '';
+        }
+      });
+      document.addEventListener('keydown', function(e){
+        if (e.key === 'Escape' && lb.classList.contains('open')) {
+          lb.classList.remove('open');
+          lbImg.src = '';
+        }
+      });
     })();
   </script>
 </body>
