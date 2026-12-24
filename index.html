@@ -2428,6 +2428,98 @@
       margin: 0; font-size: 12px; line-height: 1.45; color: var(--muted); font-weight: 600;
     }
     :root[data-theme="dark"] .visit-prep-item p { color: #cbd5e1; }
+
+    /* === 브랜드 테마 라이트 테두리 (매장 정보 · 준비물 · FAQ) === */
+    .store-grid .card {
+      position: relative;
+      overflow: hidden;
+      border: 1.5px solid rgba(217, 119, 6, 0.34) !important;
+      box-shadow: 0 8px 24px -10px rgba(251, 191, 36, 0.18), inset 0 1px 0 rgba(255,255,255,0.6) !important;
+    }
+    .store-grid .card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #f59e0b, #facc15, #f59e0b);
+    }
+    .store-grid .info-item {
+      border-bottom-color: rgba(217, 119, 6, 0.34) !important;
+    }
+    .prep-box {
+      background: #fffbeb !important;
+      border: 1.5px solid rgba(217, 119, 6, 0.34) !important;
+      box-shadow: 0 4px 14px -8px rgba(251, 191, 36, 0.18) !important;
+    }
+    .prep-box strong { color: #b45309 !important; }
+    .visit-prep-card {
+      position: relative;
+      overflow: hidden;
+      border: 1.5px solid rgba(217, 119, 6, 0.34) !important;
+      box-shadow: 0 8px 24px -10px rgba(251, 191, 36, 0.18) !important;
+    }
+    .visit-prep-card::before {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, #f59e0b, #facc15, #f59e0b);
+    }
+    .visit-prep-item {
+      border-color: rgba(217, 119, 6, 0.34) !important;
+      background: #fffbeb !important;
+    }
+    details.faq-item {
+      border: 1.5px solid rgba(217, 119, 6, 0.34) !important;
+      box-shadow: 0 4px 14px -8px rgba(251, 191, 36, 0.18) !important;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+    }
+    details.faq-item:hover {
+      border-color: rgba(217, 119, 6, 0.72) !important;
+      box-shadow: 0 0 0 2px rgba(251, 191, 36, 0.18), 0 8px 18px -10px rgba(251, 191, 36, 0.18) !important;
+    }
+    details.faq-item[open] {
+      border-color: rgba(217, 119, 6, 0.72) !important;
+      background: #fffbeb !important;
+      box-shadow: 0 0 0 1px rgba(251, 191, 36, 0.18), 0 10px 22px -12px rgba(251, 191, 36, 0.18) !important;
+    }
+    details.faq-item summary::after { color: #b45309 !important; }
+
+    :root[data-theme="dark"] .store-grid .card {
+      border: 1.5px solid rgba(250, 204, 21, 0.34) !important;
+      box-shadow: 0 0 22px -8px rgba(250, 204, 21, 0.16), inset 0 1px 0 rgba(255,255,255,0.06) !important;
+    }
+    :root[data-theme="dark"] .store-grid .info-item {
+      border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+    }
+    :root[data-theme="dark"] .prep-box {
+      background: #231e10 !important;
+      border: 1.5px solid rgba(250, 204, 21, 0.34) !important;
+      box-shadow: 0 0 16px -8px rgba(250, 204, 21, 0.16) !important;
+    }
+    :root[data-theme="dark"] .prep-box strong { color: #facc15 !important; }
+    :root[data-theme="dark"] .visit-prep-card {
+      border: 1.5px solid rgba(250, 204, 21, 0.34) !important;
+      box-shadow: 0 0 22px -8px rgba(250, 204, 21, 0.16) !important;
+    }
+    :root[data-theme="dark"] .visit-prep-item {
+      background: #231e10 !important;
+      border-color: rgba(250, 204, 21, 0.34) !important;
+    }
+    :root[data-theme="dark"] details.faq-item {
+      border: 1.5px solid rgba(250, 204, 21, 0.34) !important;
+      box-shadow: 0 0 14px -8px rgba(250, 204, 21, 0.16) !important;
+    }
+    :root[data-theme="dark"] details.faq-item:hover {
+      border-color: rgba(250, 204, 21, 0.78) !important;
+      box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.34), 0 0 20px -6px rgba(250, 204, 21, 0.16) !important;
+    }
+    :root[data-theme="dark"] details.faq-item[open] {
+      border-color: rgba(250, 204, 21, 0.78) !important;
+      background: #231e10 !important;
+      box-shadow: 0 0 0 1px rgba(250, 204, 21, 0.34), 0 0 22px -6px rgba(250, 204, 21, 0.16) !important;
+    }
+    :root[data-theme="dark"] details.faq-item summary::after { color: #facc15 !important; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
