@@ -2990,9 +2990,11 @@
     }
     /* === END CARRIER COLORS FOR #cmpCurrentSeg === */
   
-    /* === USIM TAB: REMOVE SOLID PILL, MATCH CLEAN ● SKT / ● KT / ● LG U+ === */
+    /* === USIM & KIDS TABS: REMOVE SOLID PILL, MATCH CLEAN ● SKT / ● KT / ● LG U+ === */
     #panel-usim .kids-carrier,
-    :root[data-theme="dark"] #panel-usim .kids-carrier {
+    #panel-kids .kids-carrier,
+    :root[data-theme="dark"] #panel-usim .kids-carrier,
+    :root[data-theme="dark"] #panel-kids .kids-carrier {
       background: transparent !important;
       border: none !important;
       box-shadow: none !important;
@@ -3006,10 +3008,12 @@
       align-items: center !important;
       gap: 8px !important;
     }
-    :root[data-theme="dark"] #panel-usim .kids-carrier {
+    :root[data-theme="dark"] #panel-usim .kids-carrier,
+    :root[data-theme="dark"] #panel-kids .kids-carrier {
       color: #f1f5f9 !important;
     }
-    #panel-usim .kids-carrier::before {
+    #panel-usim .kids-carrier::before,
+    #panel-kids .kids-carrier::before {
       content: "" !important;
       display: inline-block !important;
       width: 10px !important;
@@ -3017,10 +3021,13 @@
       border-radius: 50% !important;
       flex-shrink: 0 !important;
     }
-    #panel-usim .kids-card:nth-child(1) .kids-carrier::before { background: #e11d48 !important; }
-    #panel-usim .kids-card:nth-child(2) .kids-carrier::before { background: #2563eb !important; }
-    #panel-usim .kids-card:nth-child(3) .kids-carrier::before { background: #9333ea !important; }
-    /* === END USIM TAB DOT STYLE === */
+    #panel-usim .kids-card:nth-child(1) .kids-carrier::before,
+    #panel-kids .kids-card:nth-child(1) .kids-carrier::before { background: #e11d48 !important; }
+    #panel-usim .kids-card:nth-child(2) .kids-carrier::before,
+    #panel-kids .kids-card:nth-child(2) .kids-carrier::before { background: #2563eb !important; }
+    #panel-usim .kids-card:nth-child(3) .kids-carrier::before,
+    #panel-kids .kids-card:nth-child(3) .kids-carrier::before { background: #9333ea !important; }
+    /* === END USIM & KIDS TAB DOT STYLE === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
