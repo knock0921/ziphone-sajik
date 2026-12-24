@@ -2357,6 +2357,77 @@
     :root[data-theme="dark"] .itv-cur-empty strong {
       color: #fde047 !important;
     }
+
+    /* === 실시간 영업 상태 배지 + 방문 전 준비물 카드 === */
+    .hero-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .hero-badges .hero-kicker { margin-bottom: 0; }
+    .store-status-pill {
+      display: inline-flex; align-items: center; gap: 6px;
+      padding: 6px 11px; border-radius: 999px;
+      font-size: 12px; font-weight: 800; line-height: 1.2;
+      border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    }
+    .store-status-pill .st-dot {
+      width: 8px; height: 8px; border-radius: 999px; flex-shrink: 0;
+    }
+    .store-status-pill.open {
+      background: #ecfdf5; border-color: #6ee7b7; color: #065f46;
+    }
+    .store-status-pill.open .st-dot {
+      background: #10b981; box-shadow: 0 0 0 3px rgba(16,185,129,0.22);
+      animation: stPulse 2s infinite;
+    }
+    .store-status-pill.soon {
+      background: #fffbeb; border-color: #fcd34d; color: #92400e;
+    }
+    .store-status-pill.soon .st-dot { background: #f59e0b; }
+    .store-status-pill.closed {
+      background: var(--surface-soft); border-color: var(--line); color: var(--muted);
+    }
+    .store-status-pill.closed .st-dot { background: #94a3b8; }
+    :root[data-theme="dark"] .store-status-pill.open {
+      background: #0d2b22; border-color: #10b981; color: #6ee7b7;
+    }
+    :root[data-theme="dark"] .store-status-pill.soon {
+      background: #2b2410; border-color: #f59e0b; color: #fde047;
+    }
+    :root[data-theme="dark"] .store-status-pill.closed {
+      background: #232730; border-color: #3a414f; color: #94a3b8;
+    }
+    @keyframes stPulse {
+      0%, 100% { box-shadow: 0 0 0 2px rgba(16,185,129,0.22); }
+      50% { box-shadow: 0 0 0 5px rgba(16,185,129,0.08); }
+    }
+    .visit-prep-card {
+      margin-top: 16px; padding: 18px; border-radius: 18px;
+      background: var(--surface); border: 1.5px solid var(--line);
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.05);
+    }
+    .visit-prep-head {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      margin-bottom: 12px;
+    }
+    .visit-prep-head h3 { margin: 0; font-size: 16px; font-weight: 900; color: var(--ink); }
+    .visit-prep-head span { font-size: 12px; font-weight: 700; color: var(--muted); }
+    .visit-prep-grid {
+      display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
+    }
+    @media (max-width: 640px) { .visit-prep-grid { grid-template-columns: 1fr; } }
+    .visit-prep-item {
+      display: flex; align-items: flex-start; gap: 10px;
+      padding: 12px; border-radius: 12px;
+      background: var(--surface-soft); border: 1px solid var(--line);
+    }
+    .visit-prep-ico {
+      font-size: 18px; line-height: 1; flex-shrink: 0; margin-top: 1px;
+    }
+    .visit-prep-item strong {
+      display: block; font-size: 13.5px; font-weight: 900; color: var(--ink); margin-bottom: 3px;
+    }
+    .visit-prep-item p {
+      margin: 0; font-size: 12px; line-height: 1.45; color: var(--muted); font-weight: 600;
+    }
+    :root[data-theme="dark"] .visit-prep-item p { color: #cbd5e1; }
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -2393,7 +2464,10 @@
   <section class="hero" id="top" style="margin-top:0;">
     <div class="hero-inner">
       <div>
-        <div class="hero-kicker">🔥 2026년 12월 24일 특가 시세표 기준</div>
+        <div class="hero-badges">
+          <div class="hero-kicker">🔥 2026년 12월 24일 특가 시세표 기준</div>
+          <div id="storeStatusBadge" class="store-status-pill" aria-live="polite"><span class="st-dot"></span><span id="storeStatusText">영업시간 확인 중</span></div>
+        </div>
         <h1>복잡한 휴대폰 가격,<br><span class="hl">바꾸면 월 얼마인지</span> 바로 비교하세요</h1>
         <p>기종만 고르면 <strong>현금 지원(차비) · 요금제 · 부가서비스 · 결합할인</strong>에 <strong>6개월 후 요금제 하향</strong>까지 반영해 실제 체감 비용을 한눈에 보여 드려요.</p>
         <div class="hero-actions">
@@ -2913,6 +2987,27 @@
             <a href="https://pf.kakao.com/_ZVTRX/chat" target="_blank" rel="noopener" class="btn btn-kakao">카카오톡 1:1 상담 열기</a>
             <a href="https://pf.kakao.com/_ZVTRX/112351906" target="_blank" rel="noopener" class="btn btn-outline">가입 조건 · 부가서비스 보기</a>
             <a href="tel:010-4380-2226" class="btn btn-outline">010-4380-2226 전화 걸기</a>
+          </div>
+        </div>
+
+        <div class="visit-prep-card">
+          <div class="visit-prep-head">
+            <h3>✅ 방문 전 준비물 체크리스트</h3>
+            <span>헛걸음 없이 한 번에 개통해요</span>
+          </div>
+          <div class="visit-prep-grid">
+            <div class="visit-prep-item">
+              <div class="visit-prep-ico">🪪</div>
+              <div><strong>신분증</strong><p>실물 주민등록증 · 운전면허증 · 모바일 신분증 중 1개</p></div>
+            </div>
+            <div class="visit-prep-item">
+              <div class="visit-prep-ico">📱</div>
+              <div><strong>사용 중인 휴대폰</strong><p>기존 번호 · 데이터 · 유심 확인용으로 함께 챙겨 주세요</p></div>
+            </div>
+            <div class="visit-prep-item">
+              <div class="visit-prep-ico">📄</div>
+              <div><strong>키즈폰 · 결합 서류</strong><p>가족관계증명서(상세 · 3개월 이내) + 부모님 신분증</p></div>
+            </div>
           </div>
         </div>
 
@@ -3979,6 +4074,45 @@
           });
         }
       });
+    })();
+  </script>
+  <script>
+    (function(){
+      function updateStoreStatus(){
+        var badge = document.getElementById('storeStatusBadge');
+        var txt = document.getElementById('storeStatusText');
+        if (!badge || !txt) return;
+        try {
+          var parts = new Intl.DateTimeFormat('en-US', {
+            timeZone: 'Asia/Seoul', weekday: 'short', hour: '2-digit', minute: '2-digit', hour12: false
+          }).formatToParts(new Date());
+          var map = {};
+          parts.forEach(function(p){ map[p.type] = p.value; });
+          var isSun = map.weekday === 'Sun';
+          var hr = parseInt(map.hour, 10) % 24;
+          var min = parseInt(map.minute, 10);
+          var nowMin = hr * 60 + min;
+          var openMin = 10 * 60;
+          var closeHour = isSun ? 19 : 20;
+          var closeMin = closeHour * 60;
+          badge.classList.remove('open', 'soon', 'closed');
+          if (nowMin >= openMin && nowMin < closeMin) {
+            badge.classList.add('open');
+            txt.textContent = '영업 중 · 오늘 ' + closeHour + ':00 마감';
+          } else if (nowMin < openMin) {
+            badge.classList.add('soon');
+            txt.textContent = '영업 전 · 오늘 10:00 오픈';
+          } else {
+            badge.classList.add('closed');
+            txt.textContent = '영업 종료 · 내일 10:00 오픈';
+          }
+        } catch (e) {
+          badge.classList.add('closed');
+          txt.textContent = '평일·토 10~20시 / 일 10~19시';
+        }
+      }
+      updateStoreStatus();
+      setInterval(updateStoreStatus, 60000);
     })();
   </script>
 </body>
