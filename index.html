@@ -4187,7 +4187,7 @@
         return `
           <div class="cmp-card${rkCls}">
             <div class="cmp-head" style="flex-wrap:wrap;gap:6px;">
-              <div class="carrier-name" style="display:flex;align-items:center;gap:7px;"><span class="dot ${dotCls}"></span>${CARRIER_LABEL[c]}${rkBadge}</div>
+              <div class="carrier-name" style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;"><span class="c-pill ${dotCls}">${CARRIER_LABEL[c]}</span>${rkBadge}</div>
               <span class="status-pill ${isCurrent ? 'pill-current' : 'pill-mnp'}">${isCurrent ? '현재 통신사 (기변)' : '통신사 이동 (번이)'}</span>
             </div>
 
