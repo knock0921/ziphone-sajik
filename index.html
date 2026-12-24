@@ -2697,6 +2697,136 @@
       margin: 0 !important;
       line-height: 1 !important;
     }
+  
+    /* === MILITARY-PRECISION TEMPLATE ROLLOUT (덕천점 기준 오와열) === */
+    table, .cmp-monthly, .cmp-mini-row, .kids-payback-big, .kids-spec-row, .best-price, .itv-monthly {
+      font-variant-numeric: tabular-nums;
+    }
+    @media (min-width: 900px) {
+      .tabs-inner, .tab-bar, .nav-tabs {
+        display: grid !important;
+        grid-template-columns: repeat(6, 1fr) !important;
+        gap: 6px !important;
+        align-items: stretch !important;
+      }
+      .tab-btn {
+        justify-content: center !important;
+        text-align: center !important;
+        white-space: nowrap !important;
+      }
+      #cmpGrid, #itvGrid, .kids-grid {
+        align-items: stretch !important;
+      }
+      #cmpGrid > .cmp-card,
+      #itvGrid > .cmp-card,
+      #panel-usim .kids-card,
+      #panel-kids .kids-card {
+        display: flex !important;
+        flex-direction: column !important;
+        height: 100% !important;
+      }
+      #cmpGrid .cmp-card > .cmp-result,
+      #itvGrid .cmp-card > .itv-result,
+      #itvGrid .cmp-card > .cmp-result {
+        margin-top: auto !important;
+      }
+      #panel-usim .kids-card > .btn,
+      #panel-usim .kids-card > a,
+      #panel-kids .kids-card > .btn,
+      #panel-kids .kids-card > a {
+        margin-top: auto !important;
+      }
+      .cmp-dates-box {
+        min-height: 92px !important;
+        display: flex !important;
+        flex-direction: column !important;
+        justify-content: flex-start !important;
+      }
+      .cmp-dates-box .cdb-row {
+        align-items: flex-start !important;
+        flex-wrap: nowrap !important;
+      }
+      .cmp-dates-box .cdb-row > span:first-child {
+        min-width: 68px !important;
+        flex-shrink: 0 !important;
+      }
+    }
+    .price-table th, .price-table td { vertical-align: middle !important; }
+    .price-table td:not(:first-child), .price-table th:not(:first-child) { text-align: center !important; }
+    .top3-grid, .best-grid { align-items: stretch !important; }
+    .best-item {
+      display: flex !important;
+      flex-direction: row !important;
+      align-items: center !important;
+      justify-content: space-between !important;
+      gap: 12px !important;
+      padding: 15px 18px !important;
+      height: 100% !important;
+      text-align: left !important;
+    }
+    .best-item .best-left {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-start !important;
+      text-align: left !important;
+      min-width: 0 !important;
+    }
+    .best-item .best-right {
+      display: flex !important;
+      flex-direction: column !important;
+      align-items: flex-end !important;
+      text-align: right !important;
+      flex-shrink: 0 !important;
+    }
+    .best-item .best-price, .best-item .best-sub {
+      text-align: right !important;
+      white-space: nowrap !important;
+    }
+    .info-list .info-item {
+      display: grid !important;
+      grid-template-columns: 92px 1fr !important;
+      align-items: baseline !important;
+      column-gap: 12px !important;
+    }
+    .info-list .info-item strong { white-space: nowrap !important; text-align: left !important; }
+    .cmp-mini-row { display: flex !important; justify-content: space-between !important; align-items: baseline !important; gap: 8px !important; }
+    .cmp-mini-row > span:last-child { text-align: right !important; white-space: nowrap !important; }
+    .kids-spec-row { display: flex !important; justify-content: space-between !important; align-items: baseline !important; gap: 10px !important; }
+    .kids-spec-row > span:first-child { flex-shrink: 0 !important; white-space: nowrap !important; }
+    .kids-spec-row > span:last-child { text-align: right !important; }
+    .cmp-result .btn, .cmp-card .btn-kakao, .kids-card .btn {
+      display: inline-flex !important;
+      align-items: center !important;
+      justify-content: center !important;
+      line-height: 1.2 !important;
+      min-height: 42px !important;
+    }
+    .cmp-dates-box {
+      margin-top: 10px;
+      padding: 9px 11px;
+      border-radius: 11px;
+      background: #fffbeb;
+      border: 1px solid #fde68a;
+      font-size: 11.5px;
+      line-height: 1.45;
+      color: #92400e;
+    }
+    .cmp-dates-box .cdb-head { font-weight: 800; font-size: 11.5px; margin-bottom: 4px; color: #d97706; }
+    .cmp-dates-box .cdb-row { display: flex; gap: 6px; align-items: baseline; flex-wrap: wrap; color: #334155; margin-top: 2px; }
+    .cmp-dates-box .cdb-row > span:first-child { font-weight: 800; color: #92400e; min-width: 56px; flex-shrink: 0; }
+    .cmp-dates-box b { color: #d97706; font-weight: 800; }
+    .cmp-dates-box small { color: #64748b; font-size: 10.5px; }
+    :root[data-theme="dark"] .cmp-dates-box {
+      background: rgba(250, 204, 21, 0.12);
+      border-color: rgba(250, 204, 21, 0.36);
+      color: #fef08a;
+    }
+    :root[data-theme="dark"] .cmp-dates-box .cdb-head { color: #facc15; }
+    :root[data-theme="dark"] .cmp-dates-box .cdb-row { color: #cbd5e1; }
+    :root[data-theme="dark"] .cmp-dates-box .cdb-row > span:first-child { color: #e2e8f0; }
+    :root[data-theme="dark"] .cmp-dates-box b { color: #facc15; }
+    :root[data-theme="dark"] .cmp-dates-box small { color: #94a3b8; }
+    /* === END TEMPLATE ROLLOUT === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -3755,6 +3885,36 @@
       const rankMap = {};
       ranked.forEach((item, idx) => { rankMap[item.carrier] = idx + 1; });
 
+
+      // Auto-calculate today's activation schedule (plan downgrade + grouped addon dates)
+      const _todayD = new Date(new Date().toLocaleString('en-US', { timeZone: 'Asia/Seoul' }));
+      const _downD = new Date(_todayD.getTime() + 186 * 86400000);
+      const _todayLbl = `${_todayD.getMonth() + 1}/${_todayD.getDate()}`;
+      const _downLbl = `${_downD.getFullYear()}.${String(_downD.getMonth() + 1).padStart(2, '0')}.${String(_downD.getDate()).padStart(2, '0')}`;
+      function _addonDatesLine(carrier) {
+        const ads = (CARRIER_ADDONS[carrier] || []).filter(ad => !(cmp.cards[carrier].addons && cmp.cards[carrier].addons[ad.id] === false));
+        if (!ads.length) return '선택된 부가서비스 없음';
+        const groups = {};
+        const order = [];
+        let validCount = 0;
+        ads.forEach(ad => {
+          const m = String(ad.periodLabel || '').match(/M\+(\d+)/);
+          if (!m) return;
+          const dt = new Date(_todayD.getFullYear(), _todayD.getMonth() + Number(m[1]) + 1, 1);
+          const key = `${dt.getFullYear()}.${String(dt.getMonth() + 1).padStart(2, '0')}.${String(dt.getDate()).padStart(2, '0')}`;
+          const sName = ad.name.replace(' (기종별 상이)', '');
+          if (!groups[key]) { groups[key] = []; order.push(key); }
+          groups[key].push(sName);
+          validCount++;
+        });
+        if (!validCount) return '해당 없음';
+        order.sort();
+        if (order.length === 1 && validCount > 1) {
+          return `전체(${validCount}개) <b>${order[0]}~</b>`;
+        }
+        return order.map(k => `${groups[k].join(' · ')} <b>${k}~</b>`).join('<br>');
+      }
+
       // Build recommendation summary banner comparing against current carrier (ONLY the single best pick)
       const bannerEl = $('cmpRankBanner');
       if (ranked.length > 0 && bannerEl) {
@@ -3931,12 +4091,17 @@
               <div class="cmp-sub">6개월 후 (${fmt(r.lowPlanBase)} 자동 하향) <strong>월 ${fmt(r.monthlyLow)}</strong></div>
 
               <div class="cmp-mini-rows">
-                <div class="cmp-mini-row"><span>시세표 기준 기기값</span><span class="${r.basePriceWon < 0 ? 'payback-txt' : ''}">${r.basePriceWon < 0 ? `+${fmt(Math.abs(r.basePriceWon))} 지원` : fmt(r.basePriceWon)}</span></div>
+                <div class="cmp-mini-row"><span>${r.basePriceWon < 0 ? '현금 지원(차비)' : '시세표 기준 기기값'}</span><span style="color:${r.basePriceWon < 0 ? 'var(--green)' : 'var(--ink)'};font-weight:800;">${r.basePriceWon < 0 ? `${fmt(Math.abs(r.basePriceWon))} 지급` : (r.basePriceWon === 0 ? '0원 (공짜폰)' : fmt(r.basePriceWon))}</span></div>
                 <div class="cmp-mini-row"><span>부가 미가입 추가금</span><span style="color:${r.ab.skipFee > 0 ? 'var(--red)' : 'var(--ink)'};">${r.ab.skipFee > 0 ? `+${fmt(r.ab.skipFee)}` : '0원'}</span></div>
                 <div class="cmp-mini-row"><span>월 단말 할부금</span><span>${cmp.months === 0 ? '0원 (현금완납)' : fmt(r.devMonthly)}</span></div>
                 <div class="cmp-mini-row"><span>초기 월 통신요금</span><span>${fmt(r.highPlanAfterDc)}</span></div>
                 <div class="cmp-mini-row"><span>월 부가서비스</span><span>${r.ab.monthly > 0 ? `+${fmt(r.ab.monthly)}` : '0원'}</span></div>
                 <div class="cmp-mini-row"><span>월 결합 할인 (초기/하향)</span><span>${r.highBundleDc > 0 ? `-${fmt(r.highBundleDc)} / -${fmt(r.lowBundleDc)}` : '0원'}</span></div>
+              </div>
+                            <div class="cmp-dates-box">
+                <div class="cdb-head">📅 오늘(${_todayLbl}) 개통 시 일정 안내</div>
+                <div class="cdb-row"><span>요금제 하향</span><b>${_downLbl}~</b> <small>(+186일)</small></div>
+                <div class="cdb-row"><span>부가 해지</span><span>${_addonDatesLine(c)}</span></div>
               </div>
               <div style="display:grid;grid-template-columns:1fr 1.35fr;gap:7px;margin-top:10px;">
                 <button type="button" class="btn btn-outline" style="padding:10px 8px;font-size:12.5px;white-space:nowrap;" onclick="copyCmpCard('${c}')">견적 복사</button>
