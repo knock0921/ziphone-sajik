@@ -2945,49 +2945,42 @@
     }
     /* === END USIM 선약 PILLS === */
   
-    /* === CARRIER PILLS IN 비교·계산 & 인터넷·TV MATCH 유심 이동 === */
+    /* === CARRIER PILLS (16px UNIFIED ACROSS 비교·계산, 인터넷·TV, 유심 이동, 키즈폰) === */
     #cmpGrid .cmp-head .carrier-name,
     #itvGrid .cmp-head .carrier-name {
+      display: inline-flex !important;
+      align-items: center !important;
+      gap: 8px !important;
+      background: none !important;
+      padding: 0 !important;
+      min-width: 0 !important;
+      border-radius: 0 !important;
+      flex-wrap: wrap !important;
+    }
+    #cmpGrid .cmp-head .carrier-name .dot,
+    #itvGrid .cmp-head .carrier-name .dot {
+      display: none !important;
+    }
+    .c-pill,
+    #panel-usim .kids-carrier,
+    #panel-kids .kids-carrier {
       display: inline-flex !important;
       align-items: center !important;
       justify-content: center !important;
       padding: 7px 16px !important;
       border-radius: 999px !important;
       font-size: 16px !important;
-      min-width: 60px !important;
       font-weight: 800 !important;
       letter-spacing: -0.01em !important;
       line-height: 1.2 !important;
+      min-width: 60px !important;
       color: #ffffff !important;
-      gap: 0 !important;
+      white-space: nowrap !important;
     }
-    #cmpGrid .cmp-head .carrier-name .dot,
-    #itvGrid .cmp-head .carrier-name .dot {
-      display: none !important;
-    }
-    #cmpGrid .cmp-head .carrier-name:has(.dot.skt),
-    #itvGrid .cmp-head .carrier-name:has(.dot.skt),
-    #cmpGrid .cmp-card:nth-child(1) .cmp-head .carrier-name,
-    #itvGrid .cmp-card:nth-child(1) .cmp-head .carrier-name {
-      background: #e11d48 !important;
-      color: #ffffff !important;
-    }
-    #cmpGrid .cmp-head .carrier-name:has(.dot.kt),
-    #itvGrid .cmp-head .carrier-name:has(.dot.kt),
-    #cmpGrid .cmp-card:nth-child(2) .cmp-head .carrier-name,
-    #itvGrid .cmp-card:nth-child(2) .cmp-head .carrier-name {
-      background: #2563eb !important;
-      color: #ffffff !important;
-    }
-    #cmpGrid .cmp-head .carrier-name:has(.dot.lg),
-    #cmpGrid .cmp-head .carrier-name:has(.dot.lgu),
-    #itvGrid .cmp-head .carrier-name:has(.dot.lg),
-    #itvGrid .cmp-head .carrier-name:has(.dot.lgu),
-    #cmpGrid .cmp-card:nth-child(3) .cmp-head .carrier-name,
-    #itvGrid .cmp-card:nth-child(3) .cmp-head .carrier-name {
-      background: #9333ea !important;
-      color: #ffffff !important;
-    }
+    .c-pill.skt { background: #e11d48 !important; color: #ffffff !important; }
+    .c-pill.kt  { background: #2563eb !important; color: #ffffff !important; }
+    .c-pill.lg,
+    .c-pill.lgu { background: #9333ea !important; color: #ffffff !important; }
     /* === END CARRIER PILLS === */
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
@@ -4149,7 +4142,7 @@
           return `
             <div class="cmp-card">
               <div class="cmp-head">
-                <div class="carrier-name"><span class="dot ${dotCls}"></span>${CARRIER_LABEL[c]}</div>
+                <div class="carrier-name"><span class="c-pill ${dotCls}">${CARRIER_LABEL[c]}</span></div>
                 <span class="status-pill ${isCurrent ? 'pill-current' : 'pill-mnp'}">${isCurrent ? '현재 (기변)' : '이동 (번이)'}</span>
               </div>
               <div style="padding:40px 12px;text-align:center;color:var(--muted);font-weight:700;">
@@ -4431,7 +4424,7 @@
         return `
           <div class="cmp-card">
             <div class="cmp-head">
-              <div class="carrier-name"><span class="dot ${item.dotCls}"></span>${item.label}</div>
+              <div class="carrier-name"><span class="c-pill ${item.dotCls}">${item.label}</span></div>
               <span class="status-pill pill-mnp">1년 유지 기준</span>
             </div>
             <div class="itv-spec">
