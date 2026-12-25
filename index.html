@@ -4537,7 +4537,7 @@
               <div class="cmp-sub">6개월 후 (${fmt(r.lowPlanBase)} 자동 하향) <strong>월 ${fmt(r.monthlyLow)}</strong></div>
 
               <div class="cmp-mini-rows">
-                <div class="cmp-mini-row"><span>${r.basePriceWon < 0 ? '현금 지원(차비)' : '시세표 기준 기기값'}</span><span style="color:${r.basePriceWon < 0 ? 'var(--green)' : 'var(--ink)'};font-weight:800;">${r.basePriceWon < 0 ? `${fmt(Math.abs(r.basePriceWon))} 지급` : (r.basePriceWon === 0 ? '0원 (공짜폰)' : fmt(r.basePriceWon))}</span></div>
+                ${(() => { const netW = r.basePriceWon + (r.ab.skipFee || 0); const lbl = netW < 0 ? '현금 지원(차비)' : (r.ab.skipFee > 0 ? '최종 기기값' : '시세표 기준 기기값'); const clr = netW < 0 ? 'var(--green)' : 'var(--ink)'; const val = netW < 0 ? `${fmt(Math.abs(netW))} 지급` : (netW === 0 ? '0원 (공짜폰)' : fmt(netW)); return `<div class="cmp-mini-row"><span>${lbl}</span><span style="color:${clr};font-weight:800;">${val}</span></div>`; })()}
                 <div class="cmp-mini-row"><span>부가 미가입 추가금</span><span style="color:${r.ab.skipFee > 0 ? 'var(--red)' : 'var(--ink)'};">${r.ab.skipFee > 0 ? `+${fmt(r.ab.skipFee)}` : '0원'}</span></div>
                 <div class="cmp-mini-row"><span>월 단말 할부금</span><span>${cmp.months === 0 ? '0원 (현금완납)' : fmt(r.devMonthly)}</span></div>
                 <div class="cmp-mini-row"><span>초기 월 통신요금</span><span>${fmt(r.highPlanAfterDc)}</span></div>
