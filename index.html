@@ -3220,6 +3220,56 @@
       border-color: rgba(168, 85, 247, 0.45) !important;
     }
 
+  
+    /* === CMP 1~4 FAMILY RECOMMEND CARDS: CARRIER COLORS (SKT RED / KT BLUE / LG U+ PURPLE) === */
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-skt {
+      background: linear-gradient(135deg, #fff1f2 0%, #ffe4e6 100%) !important;
+      border-color: rgba(225, 29, 72, 0.36) !important;
+    }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-skt .cmp-fam-size,
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-skt .cmp-fam-pick { color: #e11d48 !important; }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-skt .cmp-fam-sub { color: #881337 !important; }
+
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-kt {
+      background: linear-gradient(135deg, #eff6ff 0%, #dbeafe 100%) !important;
+      border-color: rgba(37, 99, 235, 0.36) !important;
+    }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-kt .cmp-fam-size,
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-kt .cmp-fam-pick { color: #2563eb !important; }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-kt .cmp-fam-sub { color: #1e3a8a !important; }
+
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-lgu {
+      background: linear-gradient(135deg, #faf5ff 0%, #f3e8ff 100%) !important;
+      border-color: rgba(147, 51, 234, 0.36) !important;
+    }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-lgu .cmp-fam-size,
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-lgu .cmp-fam-pick { color: #9333ea !important; }
+    :root:not([data-theme="dark"]) .cmp-fam-card.fam-lgu .cmp-fam-sub { color: #581c87 !important; }
+
+    :root[data-theme="dark"] .cmp-fam-card.fam-skt {
+      background: linear-gradient(135deg, rgba(225, 29, 72, 0.20) 0%, rgba(136, 19, 55, 0.22) 100%) !important;
+      border-color: rgba(244, 63, 94, 0.55) !important;
+    }
+    :root[data-theme="dark"] .cmp-fam-card.fam-skt .cmp-fam-size,
+    :root[data-theme="dark"] .cmp-fam-card.fam-skt .cmp-fam-pick { color: #fb7185 !important; }
+    :root[data-theme="dark"] .cmp-fam-card.fam-skt .cmp-fam-sub { color: #ffe4e6 !important; }
+
+    :root[data-theme="dark"] .cmp-fam-card.fam-kt {
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.20) 0%, rgba(30, 58, 138, 0.22) 100%) !important;
+      border-color: rgba(59, 130, 246, 0.55) !important;
+    }
+    :root[data-theme="dark"] .cmp-fam-card.fam-kt .cmp-fam-size,
+    :root[data-theme="dark"] .cmp-fam-card.fam-kt .cmp-fam-pick { color: #60a5fa !important; }
+    :root[data-theme="dark"] .cmp-fam-card.fam-kt .cmp-fam-sub { color: #dbeafe !important; }
+
+    :root[data-theme="dark"] .cmp-fam-card.fam-lgu {
+      background: linear-gradient(135deg, rgba(147, 51, 234, 0.20) 0%, rgba(88, 28, 135, 0.22) 100%) !important;
+      border-color: rgba(168, 85, 247, 0.55) !important;
+    }
+    :root[data-theme="dark"] .cmp-fam-card.fam-lgu .cmp-fam-size,
+    :root[data-theme="dark"] .cmp-fam-card.fam-lgu .cmp-fam-pick { color: #c084fc !important; }
+    :root[data-theme="dark"] .cmp-fam-card.fam-lgu .cmp-fam-sub { color: #f3e8ff !important; }
+
   </style>
   <link rel="manifest" href="manifest.json?v=3" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png?v=3" />
@@ -4234,7 +4284,7 @@
           const sub = isCur
             ? '현재 통신사 유지 유리'
             : (adv > 0 ? `기변 대비 약 ${fmt(adv)} 유리` : '지원금·차비 포함 유리');
-          return `<div class="cmp-fam-card">
+          return `<div class="cmp-fam-card fam-${cls}">
             <span class="cmp-fam-size">${sz}인 결합</span>
             <span class="cmp-fam-pick ${cls}">${CARRIER_LABEL[best.carrier]} ${isCur ? '기변' : '이동'} 추천</span>
             <span class="cmp-fam-sub">${sub}</span>
